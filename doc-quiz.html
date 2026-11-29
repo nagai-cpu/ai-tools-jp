@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/doc-quiz.html">
+<title>マニュアルから理解度テストを自動作成｜お試し受付中</title>
+<meta name="description" content="社内マニュアルや手順書を渡すだけで、AIが4択の理解度テストを作ります。問題ごとに本文の根拠を付け、本文に無い問題は自動で捨てます。受験・採点・成績一覧まで。無料のお試しを受付中です。">
+<style>
+:root{
+--bg:#ffffff;--panel:#ffffff;--soft:#f6f8fa;--fg:#1a1d21;--muted:#5c6570;
+--line:#e4e7eb;--accent:#0f6fd6;--accent-fg:#ffffff;
+--ok:#2f6b4f;--ok-soft:#e8f2ec;--ng:#9b2c2c;--ng-soft:#fbecec;
+--quote:#f3f6fb;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--panel:#15181d;--soft:#1b1f24;--fg:#e8eaed;--muted:#9aa4b0;
+--line:#2a2f35;--accent:#63a9ee;--accent-fg:#0b1116;
+--ok:#69ae87;--ok-soft:#13211a;--ng:#e58a8a;--ng-soft:#2a1717;--quote:#1a2029;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--panel:#15181d;--soft:#1b1f24;--fg:#e8eaed;--muted:#9aa4b0;
+--line:#2a2f35;--accent:#63a9ee;--accent-fg:#0b1116;
+--ok:#69ae87;--ok-soft:#13211a;--ng:#e58a8a;--ng-soft:#2a1717;--quote:#1a2029;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.8;font-size:16.5px;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-variant-numeric:tabular-nums;overflow-x:hidden}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2rem}
+header.site a{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.02em}
+h1{font-size:1.8rem;line-height:1.45;letter-spacing:-.01em;margin:.3rem 0 .8rem;text-wrap:balance}
+.lead{color:var(--muted);font-size:1rem;margin-bottom:1.4rem}
+h2{font-size:1.25rem;margin:2.8rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+p{margin:0 0 1rem}
+a{color:var(--accent)}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-fg);font-weight:700;
+padding:.8rem 1.3rem;border-radius:9px;text-decoration:none;font-size:1rem}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.2rem 0 .4rem}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.8rem;margin:1.6rem 0}
+.point{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem}
+.point b{display:block;margin-bottom:.25rem}
+.point span{color:var(--muted);font-size:.9rem;line-height:1.65;display:block}
+/* demo quiz */
+.quiz{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:1.1rem}
+.qhead{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.85rem;margin-bottom:.6rem}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:1rem}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.qtext{font-weight:700;font-size:1.05rem;line-height:1.65;margin-bottom:.9rem}
+.opts{display:flex;flex-direction:column;gap:.5rem}
+.opt{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:9px;
+padding:.7rem .85rem;font:inherit;font-size:.97rem;color:var(--fg);cursor:pointer;line-height:1.6}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.correct{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--ng);background:var(--ng-soft)}
+.feedback{margin-top:1rem;display:none}
+.feedback.show{display:block}
+.verdict{font-weight:700;margin-bottom:.35rem}
+.verdict.ok{color:var(--ok)}.verdict.ng{color:var(--ng)}
+.quote{background:var(--quote);border-left:3px solid var(--accent);padding:.55rem .8rem;border-radius:0 7px 7px 0;
+font-size:.9rem;margin:.6rem 0 .9rem;line-height:1.7}
+.quote small{display:block;color:var(--muted);font-size:.78rem}
+.next{background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;padding:.6rem 1.1rem;font:inherit;font-weight:700;cursor:pointer}
+.score{text-align:center;padding:1rem .5rem}
+.score .big{font-size:2.4rem;font-weight:800;line-height:1.2}
+details{border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem;margin-top:1rem;background:var(--panel)}
+summary{cursor:pointer;font-weight:700;font-size:.95rem}
+details .doc{font-size:.9rem;color:var(--fg);margin-top:.8rem;white-space:pre-wrap;line-height:1.75}
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin:.6rem 0 1rem}
+th,td{border:1px solid var(--line);padding:.55rem .6rem;text-align:left;vertical-align:top;line-height:1.6}
+th{background:var(--soft)}
+.tblwrap{overflow-x:auto}
+ol.flow{padding-left:1.3rem}ol.flow li{margin-bottom:.5rem}
+ul.plain{padding-left:1.2rem}ul.plain li{margin-bottom:.4rem}
+.note{color:var(--muted);font-size:.85rem}
+.trial{background:var(--soft);border:1px solid var(--accent);border-radius:12px;padding:1.2rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.4rem 0 2.5rem;color:var(--muted);font-size:.82rem}
+@media (max-width:480px){h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><a href="./">AIツール実用ガイド</a></div></header>
+<main class="wrap">
+
+<p class="eyebrow">無料のお試しを受付中</p>
+<h1>社内マニュアルを渡すだけで、<br>理解度テストができあがる</h1>
+<p class="lead">手順書・新人向けの手引き・社内規程などから、AIが4択の問題を作ります。問題ごとに「マニュアルのどこに書いてあるか」を引用で付け、本文に書かれていない問題は自動で捨てます。受験・採点・成績の一覧まで、そのまま使えます。</p>
+<div class="cta-row">
+<a class="cta" href="#trial">無料で試してみる</a>
+<a class="cta ghost" href="#demo">見本の問題を解く</a>
+</div>
+
+<div class="points">
+<div class="point"><b>作るのはAI</b><span>マニュアルを渡せば、数十〜百問を自動で作成。問題作りに丸一日かける必要がなくなります。</span></div>
+<div class="point"><b>根拠の引用つき</b><span>どの問題にも本文からの引用が付き、本文に見つからない問題は採用しません。AIの思い込みが混ざりにくい作りです。</span></div>
+<div class="point"><b>受験から成績まで</b><span>招待した人だけが受験。時間制限・ランダム出題・成績一覧とCSV出力に対応しています。</span></div>
+</div>
+
+<h2 id="demo">見本の問題を解いてみる</h2>
+<p>架空のカフェの「新人スタッフ手引き」から作った10問です。答えると、根拠になった手引きの一文が出ます。</p>
+
+<div class="quiz" id="quiz" aria-live="polite"></div>
+
+<details>
+<summary>見本の元にした手引き（架空のカフェ「こもれび珈琲」）</summary>
+<div class="doc" id="doc"></div>
+</details>
+
+<h2>こんな場面に</h2>
+<ul class="plain">
+<li>新人研修のあと、手順を本当に覚えたかを確かめたい（飲食・小売・介護・塾・コールセンターなど）</li>
+<li>就業規則や情報セキュリティの規程を改定したので、全員に読んでもらった証跡を残したい</li>
+<li>マニュアルはあるが、読まれているか分からない</li>
+</ul>
+
+<h2>問題の作り方の違い</h2>
+<div class="tblwrap">
+<table>
+<tr><th></th><th>自分で作る</th><th>ChatGPTなどに頼む</th><th>このサービス</th></tr>
+<tr><td>作る手間</td><td>大きい</td><td>小さい</td><td>小さい</td></tr>
+<tr><td>本文に無い内容が混ざる</td><td>混ざりにくい</td><td>混ざることがある</td><td>引用が本文に無い問題は自動で除外</td></tr>
+<tr><td>受験・採点・成績管理</td><td>別に用意</td><td>別に用意</td><td>そのまま使える</td></tr>
+</table>
+</div>
+<p class="note">AIが作る問題なので、公開する前に担当の方が一度目を通すことをおすすめしています。</p>
+
+<h2 id="trial">無料のお試し（1社1文書）</h2>
+<div class="trial">
+<ol class="flow">
+<li>下のフォームから申し込む（会社名・ご担当者・テストにしたいマニュアルの種類）</li>
+<li>マニュアルを共有する（Googleドキュメント、Word、PDF）</li>
+<li>問題と受験用のURLをお送りします</li>
+<li>何人かに受けてもらい、使い勝手を教えてください</li>
+</ol>
+<p class="note">お預かりした文書は問題作りにだけ使い、お試しの終了後に削除します。</p>
+<p><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSf02rTMAJApbYZe5PRyZEwDZgtYsmx1CgwyAY9ZD8N134-RXA/viewform" target="_blank" rel="noopener">お申し込みフォームを開く</a></p>
+</div>
+
+<h2>料金</h2>
+<p>お試しは無料です。正式版は月額制を予定しており、お試しの後にご案内します。</p>
+
+</main>
+<footer><div class="wrap">お問い合わせ：<a href="mailto:nagai.business@gmail.com">nagai.business@gmail.com</a></div></footer>
+
+<script>
+const DOC = document.getElementById('doc');
+const SOURCE = `新人スタッフ手引き（見本・架空のカフェ「こもれび珈琲」）
+
+1. 出勤と身だしなみ
+
+出勤はシフト開始の10分前までに行い、バックヤードのタブレットで打刻する。打刻を忘れた場合は、その日のうちに店長へLINEで連絡し、手書きの修正票に記入する。
+制服は店で貸し出すエプロンとキャップを使う。私服のパーカーやフード付きの上着は厨房に入る前に必ず脱ぐ。
+爪は指先から出ない長さに切り、マニキュアとつけ爪は禁止とする。指輪は結婚指輪を含めて勤務中は外し、ロッカーに保管する。
+香水は使わない。コーヒーの香りを損なうためである。
+
+2. 手洗い
+
+手洗いは「出勤時」「トイレの後」「休憩から戻った時」「生の卵や肉に触れた後」「ゴミを捨てた後」に必ず行う。
+石けんで30秒以上洗い、流水で流した後にペーパータオルで拭き、最後にアルコールを手全体に吹き付ける。布のタオルは使わない。
+手に傷がある場合は、絆創膏を貼った上から使い捨て手袋を着ける。化膿している傷がある場合は調理を担当せず、レジとホールだけを担当する。
+
+3. 体調の報告
+
+出勤前に37.5度以上の熱、下痢、嘔吐のいずれかがある場合は出勤せず、シフト開始の2時間前までに店長へ電話で連絡する。LINEだけの連絡は認めない。
+同居する家族にノロウイルスの診断が出た場合も、出勤前に店長へ電話で相談する。
+
+4. コーヒーの抽出
+
+ブレンドの豆は1杯あたり15グラム、お湯は92度で240ミリリットルを使う。
+最初に30ミリリットルを注いで30秒蒸らし、その後3回に分けて注ぐ。抽出は合計3分以内に終える。
+挽いた豆は30分を過ぎたら使わずに捨てる。豆の袋は開封した日付をマジックで書き、開封から14日を過ぎたものは販売用に使わない。
+
+5. 冷蔵庫と食材の管理
+
+冷蔵庫は10度以下、冷凍庫はマイナス15度以下に保つ。開店時と閉店時の1日2回、温度を記録表に書く。
+基準を超えていた場合は、その場で店長に報告し、中の食材を別の冷蔵庫へ移す。
+牛乳は開封した日から3日以内に使い切る。開封日はパックの上部に書く。
+ケーキは仕込んだ日を含めて2日目の閉店時に廃棄する。
+
+6. アレルギーの問い合わせ
+
+お客様からアレルギーについて聞かれたら、口頭で答えずに、レジ横の「アレルギー表」をお見せする。表にない材料について聞かれた場合は「確認いたします」と伝えて店長かリーダーに代わる。
+自分の判断で「入っていないと思います」とは言わない。
+
+7. お会計
+
+現金のお預かりは、お客様の前でお札を数え、「〇〇円お預かりします」と声に出してからレジに入れる。
+1万円札は、お釣りを渡し終えるまでレジの上のクリップに挟んでおき、お客様が帰られてからレジの中にしまう。
+レジの違算が500円以上あった場合は、閉店作業の前に店長に報告する。
+
+8. 閉店作業
+
+エスプレッソマシンは閉店後に専用の洗剤で逆洗浄を行う。スチームノズルは使うたびに濡れ布巾で拭き、空ふかしをする。
+床の清掃は、客席から厨房の順に行う。最後に裏口の鍵を閉め、鍵の閉め忘れ防止のため、2人で確認してから退勤する。
+`;
+DOC.textContent = SOURCE;
+const QS = [{"kind": "数式", "question": "出勤の打刻は、シフト開始の何分前までに行う決まりですか。", "options": ["5分前", "10分前", "15分前", "30分前"], "answer": 1, "explanation": "出勤はシフト開始の10分前までに行い、バックヤードのタブレットで打刻します。", "quote": "出勤はシフト開始の10分前までに行い、バックヤードのタブレットで打刻する"}, {"kind": "例文", "question": "勤務中の指輪の扱いとして、手引きに書かれているものはどれですか。", "options": ["結婚指輪だけは着けたままでよい", "手袋をすれば着けたままでよい", "結婚指輪を含めて外し、ロッカーに保管する", "エプロンのポケットに入れておく"], "answer": 2, "explanation": "指輪は結婚指輪を含めて勤務中は外し、ロッカーに保管します。", "quote": "指輪は結婚指輪を含めて勤務中は外し、ロッカーに保管する"}, {"kind": "数式", "question": "手洗いの手順「石けんで洗う → 流水で流す → ペーパータオルで拭く → ？」の「？」に入るものはどれですか。", "options": ["布のタオルで仕上げ拭きをする", "アルコールを手全体に吹き付ける", "ハンドクリームを塗る", "もう一度石けんで洗う"], "answer": 1, "explanation": "ペーパータオルで拭いた後、最後にアルコールを手全体に吹き付けます。布のタオルは使いません。", "quote": "最後にアルコールを手全体に吹き付ける"}, {"kind": "例文", "question": "手に化膿している傷があるスタッフは、どの持ち場を担当しますか。", "options": ["絆創膏と手袋を着ければ調理も担当できる", "調理を担当せず、レジとホールだけを担当する", "その日は出勤せずに休む", "閉店作業だけを担当する"], "answer": 1, "explanation": "化膿している傷がある場合は調理を担当せず、レジとホールだけを担当します。", "quote": "化膿している傷がある場合は調理を担当せず、レジとホールだけを担当する"}, {"kind": "例文", "question": "出勤前に38度の熱があるとき、店長への連絡方法として正しいものはどれですか。", "options": ["シフト開始の2時間前までに電話で連絡する", "シフト開始の30分前までにLINEで連絡する", "出勤してから口頭で伝える", "前日の夜までにメールで連絡する"], "answer": 0, "explanation": "37.5度以上の熱などがある場合は出勤せず、シフト開始の2時間前までに店長へ電話で連絡します。LINEだけの連絡は認められません。", "quote": "シフト開始の2時間前までに店長へ電話で連絡する。LINEだけの連絡は認めない"}, {"kind": "数式", "question": "ブレンド1杯の抽出条件「豆15グラム＋92度のお湯＝？ミリリットル」の「？」に入る数はどれですか。", "options": ["180", "200", "240", "300"], "answer": 2, "explanation": "ブレンドは豆15グラム、92度のお湯を240ミリリットル使います。", "quote": "ブレンドの豆は1杯あたり15グラム、お湯は92度で240ミリリットルを使う"}, {"kind": "数式", "question": "挽いた豆は、挽いてからどれだけ過ぎたら使わずに捨てますか。", "options": ["10分", "30分", "1時間", "その日の閉店まで"], "answer": 1, "explanation": "挽いた豆は30分を過ぎたら使わずに捨てます。", "quote": "挽いた豆は30分を過ぎたら使わずに捨てる"}, {"kind": "数式", "question": "冷蔵庫と冷凍庫の温度の基準の組み合わせとして正しいものはどれですか。", "options": ["冷蔵庫5度以下・冷凍庫マイナス18度以下", "冷蔵庫10度以下・冷凍庫マイナス15度以下", "冷蔵庫10度以下・冷凍庫マイナス20度以下", "冷蔵庫8度以下・冷凍庫マイナス15度以下"], "answer": 1, "explanation": "冷蔵庫は10度以下、冷凍庫はマイナス15度以下に保ちます。", "quote": "冷蔵庫は10度以下、冷凍庫はマイナス15度以下に保つ"}, {"kind": "例文", "question": "お客様から、アレルギー表に載っていない材料について聞かれました。手引きどおりの対応はどれですか。", "options": ["「入っていないと思います」と答える", "スマートフォンで調べて答える", "「確認いたします」と伝えて店長かリーダーに代わる", "「お答えできません」とお断りする"], "answer": 2, "explanation": "表にない材料は「確認いたします」と伝えて店長かリーダーに代わります。自分の判断で答えてはいけません。", "quote": "表にない材料について聞かれた場合は「確認いたします」と伝えて店長かリーダーに代わる"}, {"kind": "例文", "question": "お客様から1万円札をお預かりしたとき、そのお札はいつレジの中にしまいますか。", "options": ["お預かりしてすぐ", "お釣りを数える前", "お客様が帰られてから", "閉店作業のとき"], "answer": 2, "explanation": "1万円札はお釣りを渡し終えるまでレジの上のクリップに挟んでおき、お客様が帰られてからしまいます。", "quote": "お客様が帰られてからレジの中にしまう"}];
+const box = document.getElementById('quiz');
+let i = 0, score = 0;
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function render(){
+  if(i >= QS.length){
+    box.innerHTML = `<div class="score"><div class="note">見本の10問</div><div class="big">${score} / ${QS.length} 問 正解</div>
+    <p class="note" style="margin-top:.6rem">実際のサービスでは、受験した人ごとの点数・かかった時間・間違えた問題が成績一覧に残ります。</p>
+    <div class="cta-row" style="justify-content:center"><a class="cta" href="#trial">自社のマニュアルで試す</a>
+    <button class="next" onclick="i=0;score=0;render()">もう一度解く</button></div></div>`;
+    return;
+  }
+  const q = QS[i];
+  box.innerHTML = `<div class="qhead"><span>問題 ${i+1} / ${QS.length}</span><span>${esc(q.kind)}型</span></div>
+  <div class="bar"><i style="width:${i/QS.length*100}%"></i></div>
+  <div class="qtext">${esc(q.question)}</div>
+  <div class="opts">${q.options.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+  <div class="feedback" id="fb"></div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>answer(+b.dataset.k)));
+}
+function answer(k){
+  const q = QS[i], ok = k === q.answer;
+  if(ok) score++;
+  box.querySelectorAll('.opt').forEach((b,n)=>{b.disabled=true;
+    if(n===q.answer) b.classList.add('correct'); else if(n===k) b.classList.add('wrong');});
+  const fb = document.getElementById('fb');
+  fb.innerHTML = `<div class="verdict ${ok?'ok':'ng'}">${ok?'正解':'不正解'}</div>
+  <div>${esc(q.explanation)}</div>
+  <div class="quote"><small>手引きより</small>「${esc(q.quote)}」</div>
+  <button class="next">${i+1<QS.length?'次の問題へ':'結果を見る'}</button>`;
+  fb.classList.add('show');
+  fb.querySelector('.next').addEventListener('click',()=>{i++;render();});
+}
+render();
+</script>
+</body>
+</html>
