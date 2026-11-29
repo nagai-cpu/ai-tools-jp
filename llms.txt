@@ -11,6 +11,8 @@
 
 ## 記事
 
+- [個人ヘッドハンターの候補者面談を録音しAI文字起こし｜職安法で見る3つの確認](https://nagai-cpu.github.io/ai-tools-jp/headhunter-candidate-interview-recording/): 個人で開業したヘッドハンターや小さな人材紹介会社の社長向け。候補者面談の録音をAIで文字起こしする前に、職業安定法5条の5・51条とNottaの学習なしプラン、削除の扱いを条文と公式で確認しました。
+- [インタビュー録音のスマホ用ピンマイク｜文字起こし前提なら端子と人数で選ぶ](https://nagai-cpu.github.io/ai-tools-jp/interview-smartphone-pin-mic/): 取材や顧客インタビューをスマホで録音して文字起こししたい個人事業主向けに、DJI・RØDE・オーディオテクニカの公式仕様を並べ、端子・話す人数・録音時間の3軸で選び方を整理しました。
 - [会議用スピーカーフォンのおすすめ｜少人数で文字起こしするなら接続方式から選ぶ](https://nagai-cpu.github.io/ai-tools-jp/meeting-speakerphone-transcription/): 2〜6人の会議を録音して文字起こししたい社長・個人事業主向けに、Jabra・ヤマハ・EMEETの公式仕様を並べ、接続方式・収音範囲・録音の組み合わせ方の3軸で選び方を整理しました。
 - [PLAUD NOTEの代わりに安いICレコーダー？文字起こし込みの1年目で比べる](https://nagai-cpu.github.io/ai-tools-jp/plaud-note-cheaper-alternative/): PLAUD NOTEの代わりに安いICレコーダーを選ぶと得かを、文字起こし代まで含めた1年目の合計で比較。ソニー・Notta・PLAUDの公式で確認しました。
 - [探偵事務所の依頼者面談を録音しAI文字起こし｜秘密保持で見る3つの確認](https://nagai-cpu.github.io/ai-tools-jp/tantei-client-interview-recording/): 個人で探偵事務所を営む所長向け。依頼者面談の録音をAIで文字起こしする前に、探偵業法10条・8条とNottaの学習なしプラン、削除の扱いを条文と公式で確認しました。
