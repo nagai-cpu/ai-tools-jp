@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [フリーカメラマンの撮影打ち合わせを録音しAI議事録に｜条件明示と照合する](https://nagai-cpu.github.io/ai-tools-jp/photographer-client-meeting-minutes/): 個人で受けるフリーカメラマン向け。撮影前の打ち合わせを録音してAIで議事録にする方法を、Nottaの無料プランとプレミアムの違い、フリーランス法3条の取引条件の明示とあわせて公式と条文で確認しました。
 - [ネットショップの顧客電話を録音しAI文字起こし｜個人情報で決める3つ](https://nagai-cpu.github.io/ai-tools-jp/ec-shop-customer-call-transcription/): 小さなネットショップの店長向け。お客さまの電話を録音してAIで文字起こしする前に、録音の伝え方・個人情報の扱い・学習設定を個人情報保護委員会とNottaの公式で確認しました。
 - [ICレコーダーの電池は長時間会議で何時間もつ？公式の数字と見落とす条件](https://nagai-cpu.github.io/ai-tools-jp/ic-recorder-long-meeting-battery/): 半日〜終日の会議や研修を録る人向けに、ソニーとOM SYSTEMのICレコーダーの電池持続時間を公式仕様で並べ、数字どおりにいかない条件と文字起こしまでの注意点を整理しました。
 - [税理士事務所のAI文字起こしツールの選び方｜職員と使うなら学習なしと人数](https://nagai-cpu.github.io/ai-tools-jp/zeirishi-office-tool-choice/): 職員のいる小さな税理士事務所の所長向けに、AI文字起こしツールを学習の扱い・職員の人数と料金の形・文字起こしの量の3点で、NottaとLINE WORKS AiNoteを比較。
