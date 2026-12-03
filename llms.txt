@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [行政書士の補助金ヒアリング録音をAI学習させない｜Notta3つの選び方](https://nagai-cpu.github.io/ai-tools-jp/gyoseishoshi-subsidy-hearing-recording/): 補助金の申請サポートで事業者の事業計画を聞き取る行政書士向けに、録音をAIで文字起こしするとき音声を学習に使わせない選び方を、行政書士法とNottaの公式ページで整理しました。
 - [本の要約サービス比較｜ビジネス書を選ぶならflierとBookPilotのどちらか](https://nagai-cpu.github.io/ai-tools-jp/book-summary-service-compare/): ビジネス書の要約サービスflierとBookPilotを、料金・無料体験の終わり方・収録数・読み方で比較。公式の料金ページで確認した条件から、月に読む冊数別の選び方を整理。
 - [BookPilotの評判と料金｜月580円・14日間無料トライアルで確かめること](https://nagai-cpu.github.io/ai-tools-jp/bookpilot-review-price/): 本の要約サービスBookPilot（ブックパイロット）の料金・無料トライアル・解約と返金の条件を公式の料金ページと特商法表記で確認。flierとの違いと向く人も整理。
 - [児童発達支援の保護者面談を録音しAI文字起こし｜個人情報で見る3つの確認](https://nagai-cpu.github.io/ai-tools-jp/jihatsu-parent-interview-recording/): 児童発達支援の事業所を個人や小さな法人で営む管理者向け。保護者面談の録音をAIで文字起こしする前に、指定基準の秘密保持・要配慮個人情報とNottaの学習なしプランを確認しました。
