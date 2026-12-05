@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [フリーライターの取材録音をAI文字起こし｜取材相手の発言を学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/freelance-writer-interview-transcription/): 取材の録音をAIで文字起こしするフリーライター向けに、取材相手の発言を学習に使わせないNottaのプランと、録音の断り方、音源を消す時期をNottaの公式ページで整理しました。
+- [美容室のカウンセリングを録音しAI文字起こし｜個人オーナーの顧客情報の守り方](https://nagai-cpu.github.io/ai-tools-jp/hair-salon-owner-counseling-recording/): 個人で美容室を営むオーナー向け。カウンセリングを録音してAIで文字にするとき、ドライヤー音の対策、カルテとの紐づけ、お客さまへの伝え方、消す時期とNottaのプランを公式情報で整理しました。
+- [個人ピアノ教室のレッスン録音をAI文字起こし｜保護者の同意と文字になる範囲](https://nagai-cpu.github.io/ai-tools-jp/piano-teacher-lesson-recording/): 個人でピアノ教室を開いている先生が、レッスンを録音してAIで文字起こしするときに、保護者へ何を伝えるか、演奏は文字にならないこと、Nottaのどのプランで足りるかを公式の記載で整理しました。
 - [AIで営業資料のスライドを自動作成｜MiriCanvasとイルシルを無料で比べる](https://nagai-cpu.github.io/ai-tools-jp/ai-slide-maker-compare-sales-deck/): 営業資料をAIで自動作成したい個人事業主・小さな会社向けに、MiriCanvasとイルシルの無料枠・PowerPoint出力・入力データの扱いを2026年12月5日の公式ページで比べました。
 - [占い師の鑑定を録音してAI文字起こし｜相談者の秘密を学習させない3つの選び方](https://nagai-cpu.github.io/ai-tools-jp/fortune-teller-session-recording/): 個人で鑑定をしている占い師向けに、鑑定の録音をAIで文字起こしするとき、相談者の話を学習に使わせない選び方と、先に決める3点をNottaの公式ページで整理しました。
 - [MiriCanvasのAIプレゼンの使い方と評判｜無料でどこまで作れるか](https://nagai-cpu.github.io/ai-tools-jp/miricanvas-ai-presentation-review/): MiriCanvasのAIプレゼンを無料で試したい人向けに、使い方6ステップと無料の上限、PowerPoint書き出し、入力データの扱いを公式ページで確認しました。
