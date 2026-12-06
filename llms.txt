@@ -12,6 +12,7 @@
 ## 記事
 
 - [AIで作ったチラシをそのまま印刷入稿できるか｜個人事業主がつまずく3点と頼み方](https://nagai-cpu.github.io/ai-tools-jp/ai-flyer-print-order/): AIやCanvaで作ったチラシを印刷に出したい個人事業主向けに、色・解像度・塗り足しの直し方と、Officeのまま出す場合の費用を公式ページで整理しました。
+- [個人の家庭教師が保護者面談を録音してAI文字起こし｜学習させない設定とプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/private-tutor-parent-meeting-recording/): 個人で家庭教師をしている人が保護者面談を録音してAIで文字起こしするときに、学習に使わせない条件と、Nottaのどのプランで足りるかを公式の記載で整理しました。
 - [フリーライターの取材録音をAI文字起こし｜取材相手の発言を学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/freelance-writer-interview-transcription/): 取材の録音をAIで文字起こしするフリーライター向けに、取材相手の発言を学習に使わせないNottaのプランと、録音の断り方、音源を消す時期をNottaの公式ページで整理しました。
 - [美容室のカウンセリングを録音しAI文字起こし｜個人オーナーの顧客情報の守り方](https://nagai-cpu.github.io/ai-tools-jp/hair-salon-owner-counseling-recording/): 個人で美容室を営むオーナー向け。カウンセリングを録音してAIで文字にするとき、ドライヤー音の対策、カルテとの紐づけ、お客さまへの伝え方、消す時期とNottaのプランを公式情報で整理しました。
 - [個人ピアノ教室のレッスン録音をAI文字起こし｜保護者の同意と文字になる範囲](https://nagai-cpu.github.io/ai-tools-jp/piano-teacher-lesson-recording/): 個人でピアノ教室を開いている先生が、レッスンを録音してAIで文字起こしするときに、保護者へ何を伝えるか、演奏は文字にならないこと、Nottaのどのプランで足りるかを公式の記載で整理しました。
