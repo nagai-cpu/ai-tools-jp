@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [鍼灸院のカルテを音声入力・AI文字起こし｜患者の個人情報を学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/acupuncture-voice-chart/): 1人で開業している鍼灸院の院長向け。カルテを音声入力やAI文字起こしで書くとき、病歴の扱い、音声が学習に使われるプランと使われないプラン、録音を消す時期を公式情報で整理しました。
+- [ネット印刷のチラシを安く比較｜小さな店が送料・納期・最小部数で選ぶ4社](https://nagai-cpu.github.io/ai-tools-jp/online-flyer-printing-compare/): 一人で発注を決める小さな店のオーナー向けに、ネット印刷4社のチラシの送料・最短発送・最小部数・Office入稿を公式ページで確かめて、条件別の選び方をまとめました。
+- [個人経営の飲食店で店長ミーティングを録音しAI議事録に｜残す範囲と同意](https://nagai-cpu.github.io/ai-tools-jp/restaurant-owner-staff-meeting-minutes/): 個人経営の飲食店で、スタッフとのミーティングを録音してAI議事録にしたいオーナー向け。無料で足りる範囲、Nottaのプランの選び方、スタッフと決めておくことを整理しました。
 - [AIで作ったチラシをそのまま印刷入稿できるか｜個人事業主がつまずく3点と頼み方](https://nagai-cpu.github.io/ai-tools-jp/ai-flyer-print-order/): AIやCanvaで作ったチラシを印刷に出したい個人事業主向けに、色・解像度・塗り足しの直し方と、Officeのまま出す場合の費用を公式ページで整理しました。
 - [個人エステサロンのカウンセリングを録音してAI文字起こし｜肌や体調の話の扱い方](https://nagai-cpu.github.io/ai-tools-jp/esthe-salon-counseling-recording/): 個人でエステサロンを営むオーナーが、カウンセリングを録音してAIで文字にするときに、肌や体調の話をどこまで録るか、Nottaのどのプランで足りるかを公式の記載で整理しました。
 - [個人の家庭教師が保護者面談を録音してAI文字起こし｜学習させない設定とプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/private-tutor-parent-meeting-recording/): 個人で家庭教師をしている人が保護者面談を録音してAIで文字起こしするときに、学習に使わせない条件と、Nottaのどのプランで足りるかを公式の記載で整理しました。
