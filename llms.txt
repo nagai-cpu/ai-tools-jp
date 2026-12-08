@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [ネイルサロンのカウンセリング録音をAIで文字に｜個人オーナーの顧客情報の扱い方](https://nagai-cpu.github.io/ai-tools-jp/nail-salon-owner-counseling-recording/): 1人で営むネイルサロンのオーナー向け。カウンセリングを録音してAIで文字にするとき、マシン音の対策、爪や肌の話の扱い、お客さまへの伝え方、消す時期とNottaのプランを公式情報で整理しました。
 - [鍼灸院のカルテを音声入力・AI文字起こし｜患者の個人情報を学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/acupuncture-voice-chart/): 1人で開業している鍼灸院の院長向け。カルテを音声入力やAI文字起こしで書くとき、病歴の扱い、音声が学習に使われるプランと使われないプラン、録音を消す時期を公式情報で整理しました。
 - [ネット印刷のチラシを安く比較｜小さな店が送料・納期・最小部数で選ぶ4社](https://nagai-cpu.github.io/ai-tools-jp/online-flyer-printing-compare/): 一人で発注を決める小さな店のオーナー向けに、ネット印刷4社のチラシの送料・最短発送・最小部数・Office入稿を公式ページで確かめて、条件別の選び方をまとめました。
 - [個人経営の飲食店で店長ミーティングを録音しAI議事録に｜残す範囲と同意](https://nagai-cpu.github.io/ai-tools-jp/restaurant-owner-staff-meeting-minutes/): 個人経営の飲食店で、スタッフとのミーティングを録音してAI議事録にしたいオーナー向け。無料で足りる範囲、Nottaのプランの選び方、スタッフと決めておくことを整理しました。
