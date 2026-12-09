@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [個人ペットサロンのカウンセリング録音をAI文字起こし｜学習させないプランは要る？](https://nagai-cpu.github.io/ai-tools-jp/pet-salon-owner-counseling-recording/): 1人で営むペットサロンのオーナー向け。受付の聞き取りを録音してAIで文字にするとき、音声を学習させないプランが要るのか、録らない運用やプレミアムで足りるのかを公式情報で整理しました。
+- [社労士の障害年金ヒアリング録音をAI学習させない｜Nottaのプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/sharoushi-disability-pension-hearing-recording/): 障害年金の申請代行で病歴や障害の状態を聞き取る社労士向けに、録音をAIで文字起こしするとき音声を学習に使わせないプランの選び方を、社労士法・個人情報保護法とNottaの公式ページで整理しました。
+- [結婚式司会の新郎新婦打ち合わせをAI議事録に｜名前の読みと進行表への反映](https://nagai-cpu.github.io/ai-tools-jp/wedding-mc-couple-meeting-minutes/): フリーランスの結婚式司会者向け。新郎新婦との打ち合わせを録音してAI議事録にするとき、名前の読みの確かめ方、進行表への写し方、Nottaの無料と有料の分かれ目を整理。
 - [ネイルサロンのカウンセリング録音をAIで文字に｜個人オーナーの顧客情報の扱い方](https://nagai-cpu.github.io/ai-tools-jp/nail-salon-owner-counseling-recording/): 1人で営むネイルサロンのオーナー向け。カウンセリングを録音してAIで文字にするとき、マシン音の対策、爪や肌の話の扱い、お客さまへの伝え方、消す時期とNottaのプランを公式情報で整理しました。
 - [鍼灸院のカルテを音声入力・AI文字起こし｜患者の個人情報を学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/acupuncture-voice-chart/): 1人で開業している鍼灸院の院長向け。カルテを音声入力やAI文字起こしで書くとき、病歴の扱い、音声が学習に使われるプランと使われないプラン、録音を消す時期を公式情報で整理しました。
 - [ネット印刷のチラシを安く比較｜小さな店が送料・納期・最小部数で選ぶ4社](https://nagai-cpu.github.io/ai-tools-jp/online-flyer-printing-compare/): 一人で発注を決める小さな店のオーナー向けに、ネット印刷4社のチラシの送料・最短発送・最小部数・Office入稿を公式ページで確かめて、条件別の選び方をまとめました。
