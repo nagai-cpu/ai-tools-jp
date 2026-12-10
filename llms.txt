@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [フリーのウェディングプランナー打ち合わせ録音をAI学習させない｜Nottaの選び方](https://nagai-cpu.github.io/ai-tools-jp/freelance-wedding-planner-meeting-recording/): 新郎新婦との見積・演出・業者手配の打ち合わせを録音してAIで文字にしたいフリーランスのプランナー向け。音声を学習に使わせない選択肢2つと、費用・要約の使える範囲の違いを公式ページで整理。
+- [行政書士の相続・遺言相談の録音をAI学習させない｜Nottaのプランと消す時期](https://nagai-cpu.github.io/ai-tools-jp/gyoseishoshi-inheritance-will-recording/): 遺言書作成や遺産分割協議書の相談を録音してAIで文字起こししたい個人事務所の行政書士向けに、音声を学習に使わせないNottaのプランと、録音を消す時期の決め方を公式ページと条文で整理しました。
+- [片付けアドバイザーの訪問ヒアリングを録音してAI文字起こし｜家の事情の扱い](https://nagai-cpu.github.io/ai-tools-jp/organizing-advisor-hearing-recording/): 個人で開業している整理収納・片付けアドバイザー向け。自宅訪問のヒアリングを録音してAIで文字にするとき、何を録って何を録らないか、Nottaのどのプランで足りるかを公式情報で整理しました。
 - [個人ペットサロンのカウンセリング録音をAI文字起こし｜学習させないプランは要る？](https://nagai-cpu.github.io/ai-tools-jp/pet-salon-owner-counseling-recording/): 1人で営むペットサロンのオーナー向け。受付の聞き取りを録音してAIで文字にするとき、音声を学習させないプランが要るのか、録らない運用やプレミアムで足りるのかを公式情報で整理しました。
 - [社労士の障害年金ヒアリング録音をAI学習させない｜Nottaのプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/sharoushi-disability-pension-hearing-recording/): 障害年金の申請代行で病歴や障害の状態を聞き取る社労士向けに、録音をAIで文字起こしするとき音声を学習に使わせないプランの選び方を、社労士法・個人情報保護法とNottaの公式ページで整理しました。
 - [結婚式司会の新郎新婦打ち合わせをAI議事録に｜名前の読みと進行表への反映](https://nagai-cpu.github.io/ai-tools-jp/wedding-mc-couple-meeting-minutes/): フリーランスの結婚式司会者向け。新郎新婦との打ち合わせを録音してAI議事録にするとき、名前の読みの確かめ方、進行表への写し方、Nottaの無料と有料の分かれ目を整理。
