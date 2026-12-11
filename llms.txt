@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [司法書士の相続登記の相談録音をAI学習させない｜Nottaのプランと消す時期](https://nagai-cpu.github.io/ai-tools-jp/shihoshoshi-inheritance-registration-recording/): 相続登記の相談を録音してAIで文字起こししたい個人事務所の司法書士向けに、音声を学習に使わせないNottaのプランと、登記が終わった後に録音を消す時期の決め方を、公式ページと条文で整理しました。
+- [個人ヨガ教室の体験レッスン録音をAI文字起こし｜学習させないプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/yoga-studio-owner-counseling-recording/): 個人でヨガ教室を営むオーナー向け。体験レッスンのカウンセリングを録音してAIで文字にするとき、持病やケガの話の扱い、録る場面の絞り方、音声を学習させないNottaのプランを公式情報で整理しました。
+- [個人税理士の相続税申告の相談録音をAI文字起こし｜Nottaで学習させないプラン](https://nagai-cpu.github.io/ai-tools-jp/zeirishi-inheritance-tax-consultation-recording/): 一人で事務所を回す個人の税理士が、相続税申告の相談を録音してAIで文字起こしするときに、音声を学習に使わせないNottaのプランと、録音を残す期間の決め方を公式ページと条文で整理しました。
 - [フリーのウェディングプランナー打ち合わせ録音をAI学習させない｜Nottaの選び方](https://nagai-cpu.github.io/ai-tools-jp/freelance-wedding-planner-meeting-recording/): 新郎新婦との見積・演出・業者手配の打ち合わせを録音してAIで文字にしたいフリーランスのプランナー向け。音声を学習に使わせない選択肢2つと、費用・要約の使える範囲の違いを公式ページで整理。
 - [行政書士の相続・遺言相談の録音をAI学習させない｜Nottaのプランと消す時期](https://nagai-cpu.github.io/ai-tools-jp/gyoseishoshi-inheritance-will-recording/): 遺言書作成や遺産分割協議書の相談を録音してAIで文字起こししたい個人事務所の行政書士向けに、音声を学習に使わせないNottaのプランと、録音を消す時期の決め方を公式ページと条文で整理しました。
 - [片付けアドバイザーの訪問ヒアリングを録音してAI文字起こし｜家の事情の扱い](https://nagai-cpu.github.io/ai-tools-jp/organizing-advisor-hearing-recording/): 個人で開業している整理収納・片付けアドバイザー向け。自宅訪問のヒアリングを録音してAIで文字にするとき、何を録って何を録らないか、Nottaのどのプランで足りるかを公式情報で整理しました。
