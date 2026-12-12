@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [弁護士の依頼者面談をAI文字起こし｜秘匿特権は及ぶか、Nottaのプランで見る3点](https://nagai-cpu.github.io/ai-tools-jp/attorney-client-privilege-ai-transcription/): 依頼者との面談をAIで文字起こしする個人の法律事務所の弁護士向けに、日本の秘匿特権の範囲、押収拒絶権の条文、Nottaの学習と保管の扱いを公式ページと条文で確認して整理しました。
 - [司法書士の相続登記の相談録音をAI学習させない｜Nottaのプランと消す時期](https://nagai-cpu.github.io/ai-tools-jp/shihoshoshi-inheritance-registration-recording/): 相続登記の相談を録音してAIで文字起こししたい個人事務所の司法書士向けに、音声を学習に使わせないNottaのプランと、登記が終わった後に録音を消す時期の決め方を、公式ページと条文で整理しました。
 - [個人ヨガ教室の体験レッスン録音をAI文字起こし｜学習させないプランの選び方](https://nagai-cpu.github.io/ai-tools-jp/yoga-studio-owner-counseling-recording/): 個人でヨガ教室を営むオーナー向け。体験レッスンのカウンセリングを録音してAIで文字にするとき、持病やケガの話の扱い、録る場面の絞り方、音声を学習させないNottaのプランを公式情報で整理しました。
 - [個人税理士の相続税申告の相談録音をAI文字起こし｜Nottaで学習させないプラン](https://nagai-cpu.github.io/ai-tools-jp/zeirishi-inheritance-tax-consultation-recording/): 一人で事務所を回す個人の税理士が、相続税申告の相談を録音してAIで文字起こしするときに、音声を学習に使わせないNottaのプランと、録音を残す期間の決め方を公式ページと条文で整理しました。
