@@ -12,6 +12,7 @@
 ## 記事
 
 - [個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い](https://nagai-cpu.github.io/ai-tools-jp/auto-repair-shop-explanation-recording/): 個人の自動車整備工場向けに、整備内容と見積もりの説明を録音するときの断り方、Nottaのプランの選び方、事故修理の話を録るときの注意を、公式ページと条文で整理しました。
+- [海事代理士の依頼者相談を録音しAI文字起こし｜守秘義務と学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/maritime-agent-consultation-recording/): 一人で事務所を営む海事代理士向けに、依頼者との相談を録音してAIで文字にするときの守秘義務の条文、録音を学習に使わせないNottaのプラン、記録に残す範囲を、公式ページと条文で整理しました。
 - [個人の測量事務所で境界立会いを録音しAI文字起こし｜学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/surveyor-boundary-meeting-recording/): 一人で測量・土地家屋調査士事務所を営む方向けに、境界立会いで隣地の方の発言を録るときの断り方、録音を学習に使わせないNottaのプラン、記録に残す範囲を、公式ページと条文で整理しました。
 - [個人料理教室の生徒との打ち合わせを録音しAI文字起こし｜顧客情報の扱い方](https://nagai-cpu.github.io/ai-tools-jp/cooking-class-owner-student-meeting-recording/): 一人で料理教室を主宰する方向けに、生徒との打ち合わせを録音してAIで文字にするときの、利用目的の伝え方とアレルギーの話の扱い、Nottaのプランを整理しました。
 - [フリー記者の取材録音をAI文字起こしする前に｜情報源の秘匿とNottaのプラン](https://nagai-cpu.github.io/ai-tools-jp/journalist-interview-source-protection/): 取材の録音をAIで文字起こししたいフリーランスの記者・ライター向けに、個人情報保護法の報道の適用除外、証言拒絶の条文、録音を学習に使わせないNottaのプランを公式ページと条文で整理しました。
