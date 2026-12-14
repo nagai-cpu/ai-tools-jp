@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い｜AIツール実用ガイド</title>
+<meta name="description" content="個人の自動車整備工場向けに、整備内容と見積もりの説明を録音するときの断り方、Nottaのプランの選び方、事故修理の話を録るときの注意を、公式ページと条文で整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/auto-repair-shop-explanation-recording/">
+<meta property="og:title" content="個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い｜AIツール実用ガイド">
+<meta property="og:description" content="個人の自動車整備工場向けに、整備内容と見積もりの説明を録音するときの断り方、Nottaのプランの選び方、事故修理の話を録るときの注意を、公式ページと条文で整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い", "description": "個人の自動車整備工場向けに、整備内容と見積もりの説明を録音するときの断り方、Nottaのプランの選び方、事故修理の話を録るときの注意を、公式ページと条文で整理しました。", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/auto-repair-shop-explanation-recording/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い</h1><p class="meta">2026-12-15 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、個人の自動車整備工場で整備内容や見積もりの説明を録音してAIで文字起こしするなら、<strong>事故修理の話を録るかどうか</strong>で選ぶプランが変わります。車検や点検の見積もり、交換部品の説明だけを録るなら、お客様に一言断ったうえで、個人向けのNotta プレミアム（年14,220円・税込）で足ります。事故の相手や保険、ケガの話まで録るなら、学習に使わない環境があるビジネスPlus（年64,800円・税抜）も候補に入ります。説明は録らず、見積書と作業指示書に書いて渡す選び方もあります。</p>
+<div class="cta"><div class="cta-h">Notta<span class="pr">PR</span></div><p class="cta-b">日本語の精度が高いAI文字起こし。Zoom/Teams/Meetに同席して自動で議事録にする</p><p class="cta-f">月120分まで無料</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=autorepairshopexplanationrecording" target="_blank" rel="sponsored nofollow noopener">Nottaを無料で試す（月120分まで・公式サイト）</a></div>
+<h2 id="録らない選択も含めた比較表">録らない選択も含めた比較表</h2>
+<p>2026年12月15日に、<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=autorepairshopexplanationrecording" target="_blank" rel="sponsored nofollow noopener">Notta</a>の料金ページ、法人向け料金ページ、セキュリティページ、利用規約を確認しました。個人向けの価格は税込、法人向けの価格は税抜です。</p>
+<div class="tw"><table><thead><tr><th>やり方</th><th>費用</th><th>音声の学習の扱い（公式の記載）</th><th>1回の文字起こし</th><th>向いている工場</th></tr></thead><tbody><tr><td>録音せず見積書と作業指示書で残す</td><td>0円</td><td>外に預けない</td><td>なし</td><td>説明が短い、常連のお客様が中心</td></tr><tr><td>Notta フリー<br><a class="aff tl" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=autorepairshopexplanationrecording" target="_blank" rel="sponsored nofollow noopener">公式サイトを見る</a><span class="pr">PR</span></td><td>0円</td><td>利用規約は「ご利用のプランに応じて」学習に使う場合があると記載</td><td>3分まで（月120分）</td><td>操作を試すだけ</td></tr><tr><td>Notta プレミアム</td><td>年14,220円（税込）</td><td>「AI学習なし」の記載なし</td><td>5時間まで（月1800分）</td><td>見積もりと交換部品の説明を録る</td></tr><tr><td>Notta ビジネスPlus</td><td>年64,800円（税抜）</td><td>学習に使わない環境と記載</td><td>5時間まで（時間は無制限）</td><td>事故修理の経緯や保険の話まで録る</td></tr></tbody></table></div>
+<p>フリープランは1回3分までです。車検の見積もりで交換を勧める部品を一つずつ説明すると、3分では収まらないことが多いはずです。ビジネスPlusは法人向け料金ページで「AI学習なし」が書かれているプランで、ひとつ下のビジネス（年27,360円・税抜）にはこの記載がありません。</p>
+<h2 id="判断軸1-何のために録るのかを決める">判断軸1｜何のために録るのかを決める</h2>
+<p>整備工場で録音が役に立つのは、ほとんどが「説明した・聞いていない」のすれ違いを防ぐ場面です。</p>
+<ul><li><strong>見積もりの説明</strong>：今回交換する部品と、次回でもよい部品の線引き。「勧められた」「聞いていない」になりやすい話です</li><li><strong>作業後の説明</strong>：何を直したか、追加で見つかった不具合、次に見るべき時期。お客様が家族に伝え直すときに、言葉が変わりやすい話です</li><li><strong>事故修理の打ち合わせ</strong>：事故の経緯、相手の有無、保険の使い方。整備と直接関係のない事情まで出てきます</li></ul>
+<p>見積もりと作業後の説明だけなら、録る中身は車と部品の話が中心です。事故修理の打ち合わせまで録ると、預ける情報の重さが一段上がります。</p>
+<h2 id="判断軸2-お客様に断ってから録る">判断軸2｜お客様に断ってから録る</h2>
+<p>録音には、お客様の名前や電話番号、車の使い方などが入ります。</p>
+<p>個人情報保護法の第21条第1項は、個人情報を取得した場合は、あらかじめ利用目的を公表している場合を除き、速やかに利用目的を本人に通知し、又は公表しなければならない、としています。第23条は安全管理のための措置を、第25条は取り扱いを委託する場合の委託先の監督を求めています（2026年12月15日にe-Gov法令検索で確認）。</p>
+<p>受付で「説明の聞き漏らしを防ぐために録音してよいですか」と一言聞き、受付の壁に録音の目的を貼っておくのが無難です。断られたお客様の説明は録らず、見積書に書き込んで渡せば足ります。</p>
+<p>そのうえで、見積もりと作業後の説明だけを録るなら、プレミアムが現実的です。月1800分あれば、1件10分の説明を月に100件以上文字にできます。</p>
+<div class="cta"><div class="cta-h">Notta<span class="pr">PR</span></div><p class="cta-b">日本語の精度が高いAI文字起こし。Zoom/Teams/Meetに同席して自動で議事録にする</p><p class="cta-f">月120分まで無料</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=autorepairshopexplanationrecording" target="_blank" rel="sponsored nofollow noopener">Nottaを無料で試す（月120分まで・公式サイト）</a></div>
+<h2 id="判断軸3-事故修理の話は分けて考える">判断軸3｜事故修理の話は分けて考える</h2>
+<p>事故修理の打ち合わせでは、事故の相手、保険会社とのやりとり、ケガの有無といった話が出ます。お客様本人だけでなく、その場にいない人の情報も入ります。</p>
+<p>こうした話まで録るなら、声を学習に回さない環境のあるビジネスPlusも候補に入ります。プレミアムとの差は大きく、税込に直すと年に5万円以上上がります。事故修理の件数が少ないなら、その打ち合わせだけは録らず、作業指示書に要点を書く運用のほうが費用に見合うかもしれません。</p>
+<p>似た「現場で言った言わないを防ぐ」考え方は、<a href="../reform-contractor-site-meeting-recording/">個人のリフォーム店の現地打ち合わせ録音</a>や<a href="../surveyor-boundary-meeting-recording/">個人の測量事務所の境界立会い録音</a>でも整理しています。</p>
+<h2 id="記録に残す範囲">記録に残す範囲</h2>
+<p>AIの要約は、話した言葉を強めに言い換えることがあります。「次の車検までに替えたほうがいいかもしれません」が「次の車検で交換が必要」と要約されると、お客様に渡した説明と食い違います。</p>
+<p>要約をお客様に渡したり作業記録に写したりする前に、交換の要否と金額は見積書と突き合わせて読み直してください。録音そのものは、要約を確かめたら消すと決めておくと、預けておく量も減ります。消し方は<a href="../transcription-data-deletion-proof/">AI文字起こしの解約後データ削除を証明する方法</a>が参考になります。</p>
+<h2 id="正直なデメリット">正直なデメリット</h2>
+<ul><li><strong>録音せず見積書と作業指示書で残す</strong>：書く手間が残ります。説明の言い回しまでは残りません</li><li><strong>Notta フリー</strong>：1回3分までで、見積もりの説明には足りません。学習の扱いもプラン次第と規約に書かれています</li><li><strong>Notta プレミアム</strong>：「AI学習なし」の記載がありません。事故の経緯や保険の話まで録るには向きません</li><li><strong>Notta ビジネスPlus</strong>：年64,800円（税抜）の年払いで、個人の工場には負担が軽くありません。法人向けのプランなので、個人事業主で申し込めるかは見積もり依頼の際に確かめてください</li><li><strong>AI文字起こし全般</strong>：コンプレッサーやインパクトレンチの音が入ると誤認識しやすいです。説明は作業場から離れた受付で録ってください</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="お客様への説明を録音するとき-断りは要りますか">お客様への説明を録音するとき、断りは要りますか？</h3>
+<p>個人情報保護法の第21条第1項は、取得した個人情報の利用目的を本人に通知するか公表することを求めています。受付で一言聞くか、録音の目的を掲示しておくのが無難です。断られたら録らずに書面で残します。</p>
+<h3 id="Nottaの無料プランで足りますか">Nottaの無料プランで足りますか？</h3>
+<p>フリープランは1回3分まで、月120分までです。見積もりの説明には短く、学習の扱いもプランに応じて変わると規約に書かれています。試しに操作を覚える用途にとどめるのが現実的です。</p>
+<h3 id="録音のデータはどこに保存されますか">録音のデータはどこに保存されますか？</h3>
+<p>Nottaのセキュリティページは、データはAWS東京リージョンに保存され、自分で削除しない限りクラウドに保管され続けると説明しています。管理者が自動削除を設定している場合は、その設定に従って削除されるとも書かれています。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>見積もりと作業後の説明だけなら、お客様に断ったうえでプレミアム（年14,220円・税込）で足りる</li><li>事故の相手や保険の話まで録るなら、学習に使わない環境のあるビジネスPlus（年64,800円・税抜）も候補。件数が少なければその打ち合わせだけ録らない手もある</li><li>要約は見積書と突き合わせてから使い、確かめたら録音は消す</li></ul>
+<h3 id="確認した公式情報-2026年12月15日">確認した公式情報（2026年12月15日）</h3>
+<ul><li>Notta 料金ページ（個人向け）、法人向け料金ページ、セキュリティページ、利用規約</li><li>e-Gov法令検索「個人情報の保護に関する法律」第21条第1項・第23条・第25条</li></ul>
+<p>※本記事は、2026年12月15日に Notta の料金ページ・法人向け料金ページ・セキュリティページ・利用規約と、e-Gov法令検索の個人情報保護法を確認して整理したもので、法律の助言ではありません。</p><div class="cta"><div class="cta-h">録音の道具を探す<span class="pr">PR</span></div><p class="cta-b">文字起こしの元になるのは録音した音声です。対面の会議や面談を録るならICレコーダー、Web会議ならマイクを、価格と口コミを見比べて選べます。</p><ul><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIC%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC" target="_blank" rel="sponsored nofollow noopener">AmazonでICレコーダーを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810052&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F" target="_blank" rel="sponsored nofollow noopener">楽天市場でICレコーダーを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DWeb%25E4%25BC%259A%25E8%25AD%25B0%2520%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF" target="_blank" rel="sponsored nofollow noopener">AmazonでWeb会議用マイクを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810052&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E4%25BC%259A%25E8%25AD%25B0%2520%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2F" target="_blank" rel="sponsored nofollow noopener">楽天市場でWeb会議用マイクを探す</a></li></ul><p class="cta-f">※リンク先はAmazon・楽天市場の検索結果です（もしもアフィリエイト経由）。</p></div></article><div class="note-follow"><p><strong>この記事の内容を、もう少し体系立てて読みたい方へ（筆者がKindleで書いた本です）</strong></p><p>『人事が面談・評価の記録をAIで書く前に読む本』（Kindle・500円）：1on1・評価面談・相談の記録や録音を生成AIに渡す前に、社員の情報の扱い、社内規程、本人への説明をまとめた本です。 Kindle Unlimited の会員は追加料金なしで読めます（2026年10月時点）。</p><p><a href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0HPZGYZ18" rel="sponsored noopener" target="_blank">Amazonで内容を見る →</a></p><p style="font-size:.8rem">※Amazonへのリンクはアフィリエイトリンク（もしもアフィリエイト経由・PR）です。</p></div><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../amazon-transcribe-ai-optout/">Amazon Transcribeの学習オプトアウト｜AWSの設定と残る確認</a></li><li><a href="../yakuzaishi-medication-recording/">薬剤師の服薬指導を録音・AI文字起こし｜患者情報と記録義務の3論点</a></li><li><a href="../readai-training-data/">Read AIが勝手に会議に入る理由｜既定は全予定に参加、止めても他人のReadは入れる</a></li><li><a href="../surveyor-boundary-meeting-recording/">個人の測量事務所で境界立会いを録音しAI文字起こし｜学習させない選び方</a></li><li><a href="../cooking-class-owner-student-meeting-recording/">個人料理教室の生徒との打ち合わせを録音しAI文字起こし｜顧客情報の扱い方</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../auto-repair-shop-explanation-recording/">個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い</a></li><li><a href="../surveyor-boundary-meeting-recording/">個人の測量事務所で境界立会いを録音しAI文字起こし｜学習させない選び方</a></li><li><a href="../cooking-class-owner-student-meeting-recording/">個人料理教室の生徒との打ち合わせを録音しAI文字起こし｜顧客情報の扱い方</a></li><li><a href="../journalist-interview-source-protection/">フリー記者の取材録音をAI文字起こしする前に｜情報源の秘匿とNottaのプラン</a></li><li><a href="../relaxation-salon-owner-counseling-recording/">個人リラクゼーションサロンのカウンセリング録音をAI文字起こし｜学習させない選び方</a></li><li><a href="../attorney-client-privilege-ai-transcription/">弁護士の依頼者面談をAI文字起こし｜秘匿特権は及ぶか、Nottaのプランで見る3点</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
