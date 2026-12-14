@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [個人料理教室の生徒との打ち合わせを録音しAI文字起こし｜顧客情報の扱い方](https://nagai-cpu.github.io/ai-tools-jp/cooking-class-owner-student-meeting-recording/): 一人で料理教室を主宰する方向けに、生徒との打ち合わせを録音してAIで文字にするときの、利用目的の伝え方とアレルギーの話の扱い、Nottaのプランを整理しました。
 - [フリー記者の取材録音をAI文字起こしする前に｜情報源の秘匿とNottaのプラン](https://nagai-cpu.github.io/ai-tools-jp/journalist-interview-source-protection/): 取材の録音をAIで文字起こししたいフリーランスの記者・ライター向けに、個人情報保護法の報道の適用除外、証言拒絶の条文、録音を学習に使わせないNottaのプランを公式ページと条文で整理しました。
 - [個人リラクゼーションサロンのカウンセリング録音をAI文字起こし｜学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/relaxation-salon-owner-counseling-recording/): 一人でリラクゼーションサロンを営むオーナー向けに、カウンセリングで出る持病や通院の話の扱い、録音を学習に使わせないNottaのプラン、記録に残す言葉の選び方を、公式ページと条文で整理しました。
 - [弁護士の依頼者面談をAI文字起こし｜秘匿特権は及ぶか、Nottaのプランで見る3点](https://nagai-cpu.github.io/ai-tools-jp/attorney-client-privilege-ai-transcription/): 依頼者との面談をAIで文字起こしする個人の法律事務所の弁護士向けに、日本の秘匿特権の範囲、押収拒絶権の条文、Nottaの学習と保管の扱いを公式ページと条文で確認して整理しました。
