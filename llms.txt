@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [フリー記者の取材録音をAI文字起こしする前に｜情報源の秘匿とNottaのプラン](https://nagai-cpu.github.io/ai-tools-jp/journalist-interview-source-protection/): 取材の録音をAIで文字起こししたいフリーランスの記者・ライター向けに、個人情報保護法の報道の適用除外、証言拒絶の条文、録音を学習に使わせないNottaのプランを公式ページと条文で整理しました。
 - [弁護士の依頼者面談をAI文字起こし｜秘匿特権は及ぶか、Nottaのプランで見る3点](https://nagai-cpu.github.io/ai-tools-jp/attorney-client-privilege-ai-transcription/): 依頼者との面談をAIで文字起こしする個人の法律事務所の弁護士向けに、日本の秘匿特権の範囲、押収拒絶権の条文、Nottaの学習と保管の扱いを公式ページと条文で確認して整理しました。
 - [保険代理店の営業会議の録音をAI学習させない｜Nottaのプランと3つの線引き](https://nagai-cpu.github.io/ai-tools-jp/insurance-agency-owner-meeting-recording/): 営業会議の録音をAIで文字起こししたい保険代理店の社長向けに、保険業法施行規則の顧客情報の規定と、音声を学習に使わせないNottaのプラン、消す時期の決め方を公式ページと条文で整理しました。
 - [リフォーム店の現地打ち合わせを録音してAI文字起こし｜言った言わないを防ぐ3つの使い方](https://nagai-cpu.github.io/ai-tools-jp/reform-contractor-site-meeting-recording/): 現地打ち合わせの「言った言わない」を減らしたい個人のリフォーム店向けに、録音を文字起こしして変更の書面につなげる手順と、Nottaのどのプランで足りるかを公式ページと建設業法の条文で整理しました。
