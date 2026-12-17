@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [仏壇仏具店の法要相談を録音してAI文字起こし｜店主が使う3つの場面](https://nagai-cpu.github.io/ai-tools-jp/butsudan-shop-consultation-recording/): 個人で営む仏壇仏具店の店主向けに、法要や位牌の相談を録音・文字起こしして聞き違いを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
+- [花屋のウェディング装花の打ち合わせを録音してAI文字起こし｜3つの場面](https://nagai-cpu.github.io/ai-tools-jp/florist-wedding-meeting-recording/): 個人で営む花屋のオーナー向けに、ウェディング装花の打ち合わせを録音・文字起こししてイメージの食い違いを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
+- [石材店のお墓の相談を録音してAI文字起こし｜個人の石材店が使う3つの場面](https://nagai-cpu.github.io/ai-tools-jp/stone-mason-grave-consultation-recording/): 個人で営む石材店向けに、お墓の建立や彫刻の相談を録音・文字起こしして言った言わないを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
 - [ハウスクリーニングの作業前打ち合わせを録音してAI文字起こし｜個人事業で使う3つの場面](https://nagai-cpu.github.io/ai-tools-jp/house-cleaning-briefing-recording/): 一人で回すハウスクリーニングの個人事業向けに、作業前の打ち合わせを録音・文字起こしして食い違いを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
 - [個人の自動車整備工場で整備内容の説明を録音しAI文字起こし｜顧客情報の扱い](https://nagai-cpu.github.io/ai-tools-jp/auto-repair-shop-explanation-recording/): 個人の自動車整備工場向けに、整備内容と見積もりの説明を録音するときの断り方、Nottaのプランの選び方、事故修理の話を録るときの注意を、公式ページと条文で整理しました。
 - [海事代理士の依頼者相談を録音しAI文字起こし｜守秘義務と学習させない選び方](https://nagai-cpu.github.io/ai-tools-jp/maritime-agent-consultation-recording/): 一人で事務所を営む海事代理士向けに、依頼者との相談を録音してAIで文字にするときの守秘義務の条文、録音を学習に使わせないNottaのプラン、記録に残す範囲を、公式ページと条文で整理しました。
