@@ -100,7 +100,7 @@
 - [Lark議事録（Minutes・AIノート）はAI学習に使われる？規約と設定の確認点](https://nagai-cpu.github.io/ai-tools-jp/lark-minutes-training/): LarkのMinutesやAIノートの会議データはAI学習に使われるのかを、規約・プライバシーポリシー・ヘルプで確認。共有の初期設定と、学習なしが明記されたNottaとの違いも整理。
 - [医療安全のインシデント振り返り会議を録音してAI文字起こし｜学習と識別の3点](https://nagai-cpu.github.io/ai-tools-jp/medical-safety-incident-meeting-recording/): インシデントや医療事故の振り返り会議・事情聴取を録音し、AIで文字起こしして記録を作りたい医療安全管理者向けに、医療法施行規則、厚労省ガイドラインQ&A、Nottaの学習なしの条件を整理しました。
 - [生活保護ケースワーカーの面接記録にAI文字起こしを使う前に｜個人情報の3点](https://nagai-cpu.github.io/ai-tools-jp/welfare-caseworker-interview-recording/): 生活保護の面接や家庭訪問の記録をAI文字起こしで効率化したいケースワーカー・査察指導員向けに、地方公務員法・社会福祉法・個人情報保護法と委員会の注意喚起、Nottaの学習なしの条件を整理しました。
-- [Dropboxの文字起こしはAI学習に使われる？公式の記載と上限を確認](https://nagai-cpu.github.io/ai-tools-jp/dropbox-ai-transcription-training/): Dropboxの動画・音声の文字起こしを仕事で使いたい人向け。AI原則とプライバシーのFAQで学習の扱い、上限の長さ、残り方を確認し、Nottaと比べました。
+- [Dropboxの文字起こし｜AI学習に使われるか・上限・残る場所を公式で確認](https://nagai-cpu.github.io/ai-tools-jp/dropbox-ai-transcription-training/): Dropboxの動画・音声の文字起こしを仕事で使いたい人向け。AI原則とプライバシーのFAQで学習の扱い、上限の長さ、残り方を確認し、Nottaと比べました。
 - [Granolaの議事録はAI学習に使われる？法人向けに公式の記載を確認](https://nagai-cpu.github.io/ai-tools-jp/granola-training-data/): Granolaを法人で使う担当者向け。公式の料金・セキュリティ・ポリシーで学習の初期設定と止め方、文字起こしの保存、日本語対応を確認し、Nottaと比べました。
 - [Zoho Meetingの文字起こしは日本語で使える？AI学習とデータの扱いを確認](https://nagai-cpu.github.io/ai-tools-jp/zoho-meeting-transcription-training/): Zoho Meetingの文字起こしを法人で使いたい人向け。対応言語、日本データセンターでの提供、OpenAIへ送るデータ、Zohoの学習の扱いを公式で確認し、Nottaと比べました。
 - [成年後見の面談を録音してAI文字起こしにしてよい？本人情報の守り方](https://nagai-cpu.github.io/ai-tools-jp/guardianship-interview-recording/): 成年後見人が本人や関係者との面談を録音し、AI文字起こしで記録する前に確認したい点を、民法858条・863条、士業の秘密保持義務、Nottaの規約と学習なしプランの条件から整理します。
@@ -121,7 +121,7 @@
 - [公認心理師の面接録音をAI文字起こし｜守秘義務と同意・記録で確かめること](https://nagai-cpu.github.io/ai-tools-jp/koninshinrishi-session-record/): 公認心理師が面接を録音してAIで文字起こしする前に、公認心理師法の秘密保持義務、職能団体の倫理綱領にある録音の同意と記録の保存、ツールのAI学習条件を公式資料で確認。
 - [Perplexityの入力データは学習される？法人が見る設定とEnterpriseの条件](https://nagai-cpu.github.io/ai-tools-jp/perplexity-data-training-setting/): Perplexityに入力した質問やファイルがAI学習に使われるかを公式ヘルプとプライバシー通知で確認。個人プランの設定手順、Enterpriseの保持期間、法人で決めておくことまで。
 - [債務整理の相談を録音しAI文字起こし｜守秘義務と面談義務の3つの確認](https://nagai-cpu.github.io/ai-tools-jp/debt-consultation-recording/): 債務整理の面談を録音し、AIで記録にしたい弁護士・司法書士事務所と相談者向け。職務基本規程、債務整理の規律、行為規範、法テラスの相談時間を公式資料で整理しました。
-- [Dialpadの通話はAI学習に使われる？文字起こしの設定と保持期間](https://nagai-cpu.github.io/ai-tools-jp/dialpad-ai-training/): Dialpadの通話音声や文字起こしがAI学習に使われるかを公式のポリシーで確認。学習設定の変更、保持期間、日本の料金とプランごとの差まで。
+- [Dialpadの文字起こし｜AI学習の設定と通話の保持期間を公式で確認](https://nagai-cpu.github.io/ai-tools-jp/dialpad-ai-training/): Dialpadの通話音声や文字起こしがAI学習に使われるかを公式のポリシーで確認。学習設定の変更、保持期間、日本の料金とプランごとの差まで。
 - [監査役のヒアリングを録音しAI文字起こし｜監査調書と機密の3つの確認](https://nagai-cpu.github.io/ai-tools-jp/kansayaku-hearing-recording/): 監査役が取締役や従業員へのヒアリングを録音し、AIで文字にして監査調書に使いたい人向け。会社法、監査役監査基準、実施要領の記録の定めと、音声の置き場の選び方を整理。
 - [交通事故の示談交渉を録音しAI文字起こし｜弁護士に渡す前の3つの確認](https://nagai-cpu.github.io/ai-tools-jp/accident-settlement-recording/): 保険会社との電話を録音し、文字にして弁護士に相談したい被害者向け。録音が禁止の手続、相談時間、保険会社側の録音、音声の置き場を公式資料で整理しました。
 - [Azure Speechの音声データは保存・学習される？標準は残らず例外は3つ](https://nagai-cpu.github.io/ai-tools-jp/azure-speech-data-privacy/): Azure Speechの音声が保存・学習されるかを確かめたい開発・情シス向け。公式文書から、残らない経路と残る3つの例外、消し方、文書の不一致を整理しました。
@@ -163,7 +163,7 @@
 - [個人情報保護委員会の生成AI注意喚起と文字起こし｜音声認識と要約で分けて読む](https://nagai-cpu.github.io/ai-tools-jp/ppc-generative-ai-transcription/): AI文字起こしを社内で使う担当者向け。個人情報保護委員会の生成AI注意喚起の原文を、事業者・行政機関等・一般利用者ごとに読み、音声認識と要約に分けてNottaの条件と照らしました。
 - [Microsoft Streamの文字起こしは学習される？既定オンと閲覧権限](https://nagai-cpu.github.io/ai-tools-jp/stream-transcript-training/): SharePointに置いた動画の文字起こしを法人で使う管理者向け。既定で自動生成される条件、閲覧できる人、消え方、学習に関するMicrosoftの文言の範囲を整理。
 - [懲戒の弁明の機会を録音・AI文字起こしする前に｜社外秘の記録で決める3点](https://nagai-cpu.github.io/ai-tools-jp/disciplinary-hearing-recording/): 懲戒処分の弁明の機会を録音しAIで文字起こししたい人事担当者向け。労働契約法15条、厚労省のモデル就業規則、労働委員会の事例と、Nottaの学習・閲覧権限・削除の仕様を整理。
-- [社内調査のヒアリング録音をAI文字起こし｜秘密保持で先に決める3点](https://nagai-cpu.github.io/ai-tools-jp/internal-investigation-hearing-recording/): 不正・ハラスメントの社内調査でヒアリングをAI文字起こしする担当者向け。公益通報者保護法と消費者庁の指針、日弁連ガイドラインから記録の持ち主・閲覧範囲・保管を整理。
+- [内部通報・社内調査のヒアリングをAI文字起こし｜第三者委員会でも先に決める3点](https://nagai-cpu.github.io/ai-tools-jp/internal-investigation-hearing-recording/): 不正・ハラスメントの社内調査でヒアリングをAI文字起こしする担当者向け。公益通報者保護法と消費者庁の指針、日弁連ガイドラインから記録の持ち主・閲覧範囲・保管を整理。
 - [人事評価面談の録音をAI文字起こし｜社外秘の評価情報を置く前の3点](https://nagai-cpu.github.io/ai-tools-jp/performance-review-interview-recording/): 評価結果を伝えるフィードバック面談を録音してAIで文字起こししたい人事・管理職向け。パワハラ指針、個人情報保護法、個人情報保護委員会の生成AIへの注意喚起から、記録の持ち方と置き場所を整理。
 - [製薬MRの医師面談を録音してAI文字起こし｜コンプライアンスで見る3点](https://nagai-cpu.github.io/ai-tools-jp/pharma-mr-meeting-recording/): 医師との面談をAIで文字起こししたいMRと販売情報提供の監督部門向け。厚労省ガイドラインとQ&A、製薬協コード、個人情報保護法の原文から、業務記録・同意・患者情報の扱いを整理。
 - [要配慮個人情報をAI文字起こしで取り扱う｜委託・同意・漏えい報告の3点](https://nagai-cpu.github.io/ai-tools-jp/sensitive-personal-info-transcription/): 病歴や障害など要配慮個人情報が入る面談をAIで文字起こししたい担当者向け。個人情報保護法と委員会のQ&Aで同意・委託・漏えい報告の分かれ目と、Nottaのプラン条件を整理。
@@ -188,7 +188,7 @@
 - [DeepL Voiceは会議データを学習する？法人が確かめる保存先と議事録の残り方](https://nagai-cpu.github.io/ai-tools-jp/deepl-voice-training/): 社内の会議でDeepL Voiceを使ってよいか確認したい担当者向け。学習しないという公式の記載、文字起こしがどこに何日残るか、議事録用途との違いを公式ヘルプで整理。
 - [相続相談の録音をAIで文字起こし｜士業4法の守秘義務と、他士業へ渡すときの設定](https://nagai-cpu.github.io/ai-tools-jp/inheritance-consultation-recording/): 税理士・司法書士・弁護士・行政書士が相続相談の録音をAI文字起こしするときに、4つの士業法の守秘義務条文と、他の士業へ共有するときの文字起こしツールの設定を整理。
 - [看護師の申し送りを録音してAI文字起こし｜保助看法の守秘義務と看護記録の2年](https://nagai-cpu.github.io/ai-tools-jp/nurse-handover-recording/): 病棟の申し送りを録音・AI文字起こしして負担を減らしたい看護管理者向け。保助看法42条の2の守秘義務、看護記録の保存、文字起こしツールの学習と端末の扱いを公式で整理。
-- [AI文字起こしの個人アカウントを法人へ移行｜Nottaでデータを寄せられるプラン](https://nagai-cpu.github.io/ai-tools-jp/personal-to-business-account-migration/): 社員が個人のNottaで録った議事録を会社の管理下に移したい管理者向け。データ統合の公式手順がどのプランにあるか、ビジネスでできる代わりの方法をヘルプで整理。
+- [Nottaのデータ移行｜個人アカウントから法人ワークスペースへ寄せる方法とプラン](https://nagai-cpu.github.io/ai-tools-jp/personal-to-business-account-migration/): 社員が個人のNottaで録った議事録を会社の管理下に移したい管理者向け。データ統合の公式手順がどのプランにあるか、ビジネスでできる代わりの方法をヘルプで整理。
 - [精神科の診察を録音してAI文字起こし｜刑法より重い守秘の罰則と学習しないプラン](https://nagai-cpu.github.io/ai-tools-jp/psychiatry-consultation-recording/): 精神科の医師・医療機関が診察の録音をAI文字起こししたいときに、刑法134条と精神保健福祉法53条の違い、診療録の保存、文字起こしツールの学習と権限の設定を公式で整理。
 - [株主総会の議事録をAI文字起こしで作る｜本番より準備会議に未公表情報が集まる](https://nagai-cpu.github.io/ai-tools-jp/shareholder-meeting-minutes-ai/): 株主総会の事務局がAI文字起こしで議事録を作りたいときに、会社法318条と施行規則72条が求める内容、未公表の重要事実が話される準備会議の扱い、ツールの学習設定を整理。
 - [Wordの文字起こし機能は学習される？法人で使う前に見る保存先と月300分](https://nagai-cpu.github.io/ai-tools-jp/word-transcribe-training/): Microsoft Wordの「トランスクリプト」を社内の会議や面談に使ってよいか確かめたい人向け。音声の保存先、月の上限、学習に関する公式の記載がどこにあるかを整理。
@@ -281,7 +281,7 @@
 - [Pマーク企業のAI文字起こし｜委託先管理の前に「学習に使うか」を確認](https://nagai-cpu.github.io/ai-tools-jp/pmark-ai-transcription/): Pマークを持つ会社がAI文字起こしを使うときの確認点を、個人情報保護委員会の注意喚起とQ&Aで整理。委託か否かの判断基準、学習に使われる場合の注意、Nottaのプラン差まで。
 - [Rimo Voiceのデータは学習に使われる？全プラン学習なし、残る論点は保管期間](https://nagai-cpu.github.io/ai-tools-jp/rimo-voice-data/): Rimo Voiceで録音や文字起こしがAI学習に使われるかを利用規約と料金表で確認。学習なしの範囲、プランごとの保管期間、認証、法人で確かめる点、Nottaとの違いまで。
 - [Slackハドルの文字起こしはAI学習に使われる？生成AIは不使用、別の学習は既定オン](https://nagai-cpu.github.io/ai-tools-jp/slack-huddle-transcription/): SlackハドルのAI議事録と文字起こしが学習に使われるかを公式で確認。生成AIと予測モデルの違い、オプトアウトの方法、閲覧できる人の範囲まで。
-- [Webexで文字起こしする前に｜AI学習の扱いと例外の多言語翻訳を公式で確認](https://nagai-cpu.github.io/ai-tools-jp/webex-transcription-training/): Webexの文字起こしを使う前に、録画・文字起こし・字幕がAI学習に使われるかをCiscoの公式開示文書で確認。例外の多言語翻訳、オプトアウト、保存期間、無料版の注意まで。
+- [Webexの文字起こし｜AI学習の扱いと多言語翻訳の例外を公式で確認](https://nagai-cpu.github.io/ai-tools-jp/webex-transcription-training/): Webexの文字起こしを使う前に、録画・文字起こし・字幕がAI学習に使われるかをCiscoの公式開示文書で確認。例外の多言語翻訳、オプトアウト、保存期間、無料版の注意まで。
 - [Whisperをローカルで動かせば学習されない？API版との違いと導入の壁](https://nagai-cpu.github.io/ai-tools-jp/whisper-local-no-training/): OpenAIのWhisperをローカルで使う場合とAPIで使う場合の、学習・保持の扱いを公式のREADMEとOpenAIのプライバシーページで確認。必要なメモリ、導入の手間、Nottaとの比較まで。
 - [AIツール利用申請のセキュリティチェックシート｜Nottaを7項目で埋めた](https://nagai-cpu.github.io/ai-tools-jp/ai-tool-security-checklist/): 社内でAIツールの利用申請を出す人向け。セキュリティ担当が見る7項目を、Nottaの公式セキュリティページ・規約・ヘルプの文言で埋めたチェックシートとプラン条件をまとめました。
 - [AI文字起こしが社内規程で禁止｜4ツールの規約原文で説明する](https://nagai-cpu.github.io/ai-tools-jp/ai-transcription-company-policy/): 社内規程でAI文字起こしが止まったとき何をどう説明するか。Zoom・Microsoft・Google・Nottaの規約原文を並べ、明言されている範囲と確認できなかった点を分けました。
