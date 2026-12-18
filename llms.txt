@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [DMM 生成AI CAMP 無料セミナーの内容｜参加前に確認する3つ](https://nagai-cpu.github.io/ai-tools-jp/dmm-aicamp-free-seminar/): DMM 生成AI CAMPの60分の無料セミナーで紹介される内容と、参加前に決めておくこと・確かめること、入会後の返金と自動更新の決まりを公式サイトと利用規約で確認して整理しました。
 - [仏壇仏具店の法要相談を録音してAI文字起こし｜店主が使う3つの場面](https://nagai-cpu.github.io/ai-tools-jp/butsudan-shop-consultation-recording/): 個人で営む仏壇仏具店の店主向けに、法要や位牌の相談を録音・文字起こしして聞き違いを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
 - [花屋のウェディング装花の打ち合わせを録音してAI文字起こし｜3つの場面](https://nagai-cpu.github.io/ai-tools-jp/florist-wedding-meeting-recording/): 個人で営む花屋のオーナー向けに、ウェディング装花の打ち合わせを録音・文字起こししてイメージの食い違いを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
 - [石材店のお墓の相談を録音してAI文字起こし｜個人の石材店が使う3つの場面](https://nagai-cpu.github.io/ai-tools-jp/stone-mason-grave-consultation-recording/): 個人で営む石材店向けに、お墓の建立や彫刻の相談を録音・文字起こしして言った言わないを減らす手順と、Nottaのどのプランで足りるかを公式ページで整理しました。
