@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>自治体の会議録をAI文字起こしする要件｜ISMAPと総務省ガイドラインの3点｜AIツール実用ガイド</title>
+<title>自治体の議事録AI｜会議録の文字起こしで確認するISMAPと総務省ガイドライン｜AIツール実用ガイド</title>
 <meta name="description" content="議会や審議会の会議録をAIで文字起こししたい自治体職員向け。総務省ガイドライン（令和8年3月版）のクラウド利用とISMAPの記載、ISMAPリストの確認結果、Nottaの条件を整理しました。">
 <meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
 <link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/local-government-minutes/">
-<meta property="og:title" content="自治体の会議録をAI文字起こしする要件｜ISMAPと総務省ガイドラインの3点｜AIツール実用ガイド">
+<meta property="og:title" content="自治体の議事録AI｜会議録の文字起こしで確認するISMAPと総務省ガイドライン｜AIツール実用ガイド">
 <meta property="og:description" content="議会や審議会の会議録をAIで文字起こししたい自治体職員向け。総務省ガイドライン（令和8年3月版）のクラウド利用とISMAPの記載、ISMAPリストの確認結果、Nottaの条件を整理しました。">
 <meta property="og:type" content="article">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "自治体の会議録をAI文字起こしする要件｜ISMAPと総務省ガイドラインの3点", "description": "議会や審議会の会議録をAIで文字起こししたい自治体職員向け。総務省ガイドライン（令和8年3月版）のクラウド利用とISMAPの記載、ISMAPリストの確認結果、Nottaの条件を整理しました。", "datePublished": "2026-10-25", "dateModified": "2026-10-25", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/local-government-minutes/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "自治体の議事録AI｜会議録の文字起こしで確認するISMAPと総務省ガイドライン", "description": "議会や審議会の会議録をAIで文字起こししたい自治体職員向け。総務省ガイドライン（令和8年3月版）のクラウド利用とISMAPの記載、ISMAPリストの確認結果、Nottaの条件を整理しました。", "datePublished": "2026-10-25", "dateModified": "2026-10-25", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/local-government-minutes/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -95,7 +95,7 @@ footer.site a{color:var(--muted)}
 <span class="tag">公式情報を確かめた記録</span>
 </div></header>
 <div class="wrap">
-<h1 class="title">自治体の会議録をAI文字起こしする要件｜ISMAPと総務省ガイドラインの3点</h1><p class="meta">2026-10-25 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、自治体が会議録の作成にAI文字起こしを使うなら、ツールを比べる前に<strong>「その会議の情報が自治体機密性2以上に当たるか」</strong>を決めるのが先です。総務省のガイドライン（令和8年3月版）は、機密性2以上の情報を扱うクラウドサービスに選定基準や許可手続を求め、第三者認証はISMSに加えてISMAPかISO/IEC 27017等の取得を確認する必要があるとしています。さらにWeb会議では、機密性2以上なら議事録作成機能を「可能な限り使用しないこと」とまで書いています。</p>
+<h1 class="title">自治体の議事録AI｜会議録の文字起こしで確認するISMAPと総務省ガイドライン</h1><p class="meta">2026-10-25 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、自治体が会議録の作成にAI文字起こしを使うなら、ツールを比べる前に<strong>「その会議の情報が自治体機密性2以上に当たるか」</strong>を決めるのが先です。総務省のガイドライン（令和8年3月版）は、機密性2以上の情報を扱うクラウドサービスに選定基準や許可手続を求め、第三者認証はISMSに加えてISMAPかISO/IEC 27017等の取得を確認する必要があるとしています。さらにWeb会議では、機密性2以上なら議事録作成機能を「可能な限り使用しないこと」とまで書いています。</p>
 <div class="cta"><div class="cta-h">Notta（法人・上位プラン）<span class="pr">PR</span></div><p class="cta-b">「AI学習なし」が機能として明記された法人向けプラン。ビジネス Plus（年64,800円・税抜）はWebから申し込め、エンタープライズと士業向け特別プランは問い合わせで条件を確認する（2026年11月時点・公式サイトで確認）</p><p class="cta-f">下位プランは音声認識の学習に使われる場合あり（AI要約などは全プラン学習なしと公式ヘルプに記載）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=localgovernmentminutes" target="_blank" rel="sponsored nofollow noopener">Nottaの公式サイトで法人向けの料金プランを確かめる</a></div>
 <h2 id="会議録の文字起こしに関わる一次資料を並べる">会議録の文字起こしに関わる一次資料を並べる</h2>
 <p>2026年10月25日に、総務省「地方公共団体における情報セキュリティポリシーに関するガイドライン」（令和8年3月27日改定）と改定ポイントの資料、e-Govの地方自治法、ISMAPポータルのISMAPクラウドサービスリストとISMAP-LIUクラウドサービスリスト、Nottaの料金ページ・法人向けページ・セキュリティページ・利用規約（2025年8月1日改訂）・ヘルプセンターで確認した内容です。</p>
