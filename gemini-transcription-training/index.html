@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Geminiの文字起こしは学習に使われる？声と文字で設定が別だった｜AIツール実用ガイド</title>
-<meta name="description" content="Geminiで音声・Live・音声ファイルの文字起こしが学習に使われる条件を公式で確認。止める設定、オフでも残る保存、仕事用アカウントとの違いまで。">
+<title>Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定｜AIツール実用ガイド</title>
+<meta name="description" content="Geminiで音声・動画ファイルを文字起こしする手順と、無料と有料の上限（音声10分・3時間）を公式ヘルプで確認。NotebookLM（Gemini Notebook）での文字起こし、AI学習に使われる条件と止める設定まで。">
 <meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
 <link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/">
-<meta property="og:title" content="Geminiの文字起こしは学習に使われる？声と文字で設定が別だった｜AIツール実用ガイド">
-<meta property="og:description" content="Geminiで音声・Live・音声ファイルの文字起こしが学習に使われる条件を公式で確認。止める設定、オフでも残る保存、仕事用アカウントとの違いまで。">
+<meta property="og:title" content="Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定｜AIツール実用ガイド">
+<meta property="og:description" content="Geminiで音声・動画ファイルを文字起こしする手順と、無料と有料の上限（音声10分・3時間）を公式ヘルプで確認。NotebookLM（Gemini Notebook）での文字起こし、AI学習に使われる条件と止める設定まで。">
 <meta property="og:type" content="article">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Geminiの文字起こしは学習に使われる？声と文字で設定が別だった", "description": "Geminiで音声・Live・音声ファイルの文字起こしが学習に使われる条件を公式で確認。止める設定、オフでも残る保存、仕事用アカウントとの違いまで。", "datePublished": "2026-10-19", "dateModified": "2026-10-19", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定", "description": "Geminiで音声・動画ファイルを文字起こしする手順と、無料と有料の上限（音声10分・3時間）を公式ヘルプで確認。NotebookLM（Gemini Notebook）での文字起こし、AI学習に使われる条件と止める設定まで。", "datePublished": "2026-10-19", "dateModified": "2026-10-19", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -95,8 +95,19 @@ footer.site a{color:var(--muted)}
 <span class="tag">公式情報を確かめた記録</span>
 </div></header>
 <div class="wrap">
-<h1 class="title">Geminiの文字起こしは学習に使われる？声と文字で設定が別だった</h1><p class="meta">2026-10-19 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、Geminiで<strong>学習に使われうるのは「声」より「文字起こしと共有したファイル」の方</strong>です。公式のプライバシーハブには、音声とGemini Liveの映像・画面共有は「デフォルトでは Google サービスの改善に使用されません」と書かれています。一方、Liveの会話の文字起こしやアップロードしたファイルは「アクティビティの保存」の設定に従い、オンのままなら人間のレビューを含めて改善に使われます。個人のGoogleアカウントならこの設定をオフにすれば止まり、仕事用・学校用のWorkspaceアカウントでは、許可なく学習に使わないと明記されています。</p>
+<h1 class="title">Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定</h1><p class="meta">2026-10-19 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、Geminiで<strong>学習に使われうるのは「声」より「文字起こしと共有したファイル」の方</strong>です。公式のプライバシーハブには、音声とGemini Liveの映像・画面共有は「デフォルトでは Google サービスの改善に使用されません」と書かれています。一方、Liveの会話の文字起こしやアップロードしたファイルは「アクティビティの保存」の設定に従い、オンのままなら人間のレビューを含めて改善に使われます。個人のGoogleアカウントならこの設定をオフにすれば止まり、仕事用・学校用のWorkspaceアカウントでは、許可なく学習に使わないと明記されています。</p>
+<p>先に、Geminiで音声を文字にする手順と上限をまとめます。学習の扱いは次の節以降で確認します。</p>
 <div class="cta"><div class="cta-h">Notta（法人・上位プラン）<span class="pr">PR</span></div><p class="cta-b">「AI学習なし」が機能として明記された法人向けプラン。ビジネス Plus（年64,800円・税抜）はWebから申し込め、エンタープライズと士業向け特別プランは問い合わせで条件を確認する（2026年11月時点・公式サイトで確認）</p><p class="cta-f">下位プランは音声認識の学習に使われる場合あり（AI要約などは全プラン学習なしと公式ヘルプに記載）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=geminitranscriptiontraining" target="_blank" rel="sponsored nofollow noopener">Nottaの公式サイトで法人向けの料金プランを確かめる</a></div>
+<h2 id="Geminiで文字起こしするやり方-2026年12月18日時点">Geminiで文字起こしするやり方（2026年12月18日時点）</h2>
+<p>2026年12月18日に、Gemini アプリ ヘルプ「ファイルをアップロードして分析する」と NotebookLM ヘルプのソースの説明で確認した内容です。Geminiには「文字起こし」という名前のボタンはなく、<strong>音声や動画のファイルを添付して、文字に起こすよう頼む</strong>使い方になります。</p>
+<h3 id="Geminiアプリに音声ファイルを渡す-パソコン">Geminiアプリに音声ファイルを渡す（パソコン）</h3>
+<ol><li>gemini.google.com を開く</li><li>入力欄に「この音声を文字起こしして、話者ごとに分けて」のように頼みたいことを書く</li><li>入力欄の追加アイコンから「ファイルをアップロード」（またはドライブから追加）を選び、音声・動画ファイルを選ぶ</li><li>送信する</li></ol>
+<h3 id="無料と有料で違う上限">無料と有料で違う上限</h3>
+<div class="tw"><table><thead><tr><th>項目</th><th>無料</th><th>Google AI Pro／Ultra</th></tr></thead><tbody><tr><td>音声の長さ</td><td>合計10分まで</td><td>合計3時間まで</td></tr><tr><td>動画の長さ</td><td>合計5分まで</td><td>合計1時間まで</td></tr><tr><td>1回に添付できるファイル</td><td>最大10個</td><td>最大10個</td></tr><tr><td>ファイルサイズ</td><td>動画は1ファイル2GBまで、そのほかは100MBまで</td><td>同じ</td></tr></tbody></table></div>
+<p>無料のままだと、1時間の会議の録音は一度に渡せません。</p>
+<h3 id="長い録音はNotebookLM-Gemini-Notebook-のソースにする">長い録音はNotebookLM（Gemini Notebook）のソースにする</h3>
+<p>NotebookLMのヘルプ（ページ上の表記は Gemini Notebook）には、音声ファイルは「インポート時に文字起こし」され、そのテキストがソースとして保存されると書かれています。MP3、WAV、M4Aなどに対応し、1ファイル200MBまで、ソースあたり50万語まで、無料ユーザーは1つのノートブックに50ソースまでです。発話が入っていない音声には対応していません。YouTubeは、字幕付きの公開動画の字幕だけを取り込めます。</p>
+<p>どちらも個人アカウントで使う場合は、このあと説明する「アクティビティの保存」の設定によっては、文字起こしやファイルがGoogleのサービスの改善に使われます。会議の録音を毎回きちんと残したいなら、会議に同席して記録する<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4B82L4+7OULUI+5988+5ZEMQ&amp;id1=geminitranscriptiontraining" target="_blank" rel="sponsored nofollow noopener">Notta</a>のような専用ツールも候補です。</p>
 <h2 id="声・文字起こし・ファイルで扱いが違う">声・文字起こし・ファイルで扱いが違う</h2>
 <p>2026年10月19日に、Googleの「Gemini アプリのプライバシー ハブ」（最終更新日2026年10月13日）と「Google Workspace の生成 AI に関するプライバシー ハブ」で確認した内容を、データの種類ごとに並べます。</p>
 <div class="tw"><table><thead><tr><th>データ</th><th>個人アカウントの初期状態</th><th>止める設定</th><th>オフにしても残るもの</th></tr></thead><tbody><tr><td>音声・Gemini Liveの映像と画面共有</td><td>改善に使われない（許可した場合のみ使われる）</td><td>Gemini アプリ アクティビティの音声・Live の許可をオフのまま</td><td>応答と安全性の確保には引き続き使われる</td></tr><tr><td>Liveの会話の文字起こし</td><td>「アクティビティの保存」に従う＝オンなら改善に使われる</td><td>アクティビティの保存をオフ</td><td>72時間はアカウントに保持</td></tr><tr><td>アップロードした音声ファイル・資料</td><td>「アクティビティの保存」に従う</td><td>アクティビティの保存をオフ</td><td>72時間の保持、フィードバック送信時は収集される</td></tr><tr><td>人間のレビュアーが確認したチャット</td><td>―</td><td>削除しても消えない</td><td>アカウントから切り離して最長3年保存</td></tr><tr><td>仕事用・学校用（Workspace）アカウント</td><td>人間のレビューなし・許可なく学習に使わない</td><td>組織の契約で決まる</td><td>管理者の設定と組織の契約に従う</td></tr></tbody></table></div>

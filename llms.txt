@@ -274,8 +274,8 @@
 - [Windowsの音声認識はデータを送信する？音声入力はAzureへ、字幕は端末内で完結](https://nagai-cpu.github.io/ai-tools-jp/windows-speech-data/): Windows 11の音声入力とライブキャプションで音声がMicrosoftのクラウドに送られるかを公式サポートで確認。会議の記録に使えるかと、社外秘を扱うときの選び方まで。
 - [Zoom AI Companionのデータは学習に使われる？公式の一文と管理者の設定](https://nagai-cpu.github.io/ai-tools-jp/zoom-ai-companion-no-training/): ZoomのAI機能（AI Companion／ZoomMate）で会議の音声や文字起こしがAI学習に使われるかを公式の説明で確認。外部モデルの扱い、管理者の設定、無料Basicの回数制限まで。
 - [Copilotの会話アクティビティのトレーニングを止める方法｜職場用と個人用で扱いが逆](https://nagai-cpu.github.io/ai-tools-jp/copilot-meeting-no-training/): Copilotの「会話アクティビティに関するトレーニング」を止める場所と、会議の内容が学習に使われるかを公式ドキュメントで確認。職場・学校と個人アカウントの違い、音声側の設定、Nottaとの比較まで。
-- [Geminiの文字起こしは学習に使われる？声と文字で設定が別だった](https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/): Geminiで音声・Live・音声ファイルの文字起こしが学習に使われる条件を公式で確認。止める設定、オフでも残る保存、仕事用アカウントとの違いまで。
-- [Google Meetの文字起こしとGeminiのメモはAI学習に使われる？](https://nagai-cpu.github.io/ai-tools-jp/google-meet-transcription-training/): Google Meetの文字起こしと自動メモ生成がAI学習に使われるかを公式ヘルプで確認。学習の扱い、例外になる使い方、保存先と共有範囲、Nottaとの違いまで。
+- [Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定](https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/): Geminiで音声・動画ファイルを文字起こしする手順と、無料と有料の上限（音声10分・3時間）を公式ヘルプで確認。NotebookLM（Gemini Notebook）での文字起こし、AI学習に使われる条件と止める設定まで。
+- [Google Meetの文字起こしのやり方｜使えるプラン・保存先とAI学習の扱い](https://nagai-cpu.github.io/ai-tools-jp/google-meet-transcription-training/): Google Meetで文字起こしを始める手順と止め方、自動メモ生成（Gemini）の使い方を公式ヘルプで確認。使えるプラン、保存先、日本語対応、AI学習に使われるか、共有範囲の注意まで。
 - [ISMS取得企業のAI文字起こし承認基準｜認証の「範囲」と学習の扱いを見る](https://nagai-cpu.github.io/ai-tools-jp/isms-ai-transcription/): ISMS認証を取得している会社がAI文字起こしツールを承認するときの確認項目を、ISMS-ACの制度説明とNottaの公開情報で整理。認証番号の調べ方、クラウド認証とAIMS、学習の扱いまで。
 - [LINE WORKS AiNoteの料金と学習の関係｜無料は学習あり、ソロ以上は学習なし](https://nagai-cpu.github.io/ai-tools-jp/lineworks-ainote-training/): LINE WORKS AiNoteの料金プランごとに、録音が学習に使われるかを公式の料金表と規約で確認。フリーとソロ以上の違い、保管期間、無料で録った分の扱い、Nottaとの費用差まで。
 - [Pマーク企業のAI文字起こし｜委託先管理の前に「学習に使うか」を確認](https://nagai-cpu.github.io/ai-tools-jp/pmark-ai-transcription/): Pマークを持つ会社がAI文字起こしを使うときの確認点を、個人情報保護委員会の注意喚起とQ&Aで整理。委託か否かの判断基準、学習に使われる場合の注意、Nottaのプラン差まで。
