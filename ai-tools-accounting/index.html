@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか｜AIツール実用ガイド</title>
+<meta name="description" content="ChatGPTなどAIツールの月額料金を経費にするときの勘定科目（通信費・支払手数料など）と、海外のサービスで消費税の控除を受けるための条件を、個人事業主向けに弥生と国税庁の記載で整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/ai-tools-accounting/">
+<meta property="og:title" content="AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか｜AIツール実用ガイド">
+<meta property="og:description" content="ChatGPTなどAIツールの月額料金を経費にするときの勘定科目（通信費・支払手数料など）と、海外のサービスで消費税の控除を受けるための条件を、個人事業主向けに弥生と国税庁の記載で整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか", "description": "ChatGPTなどAIツールの月額料金を経費にするときの勘定科目（通信費・支払手数料など）と、海外のサービスで消費税の控除を受けるための条件を、個人事業主向けに弥生と国税庁の記載で整理しました。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/ai-tools-accounting/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか</h1><p class="meta">2026-12-20 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、ChatGPTなどAIツールの月額料金の勘定科目に<strong>法律上の決まりはなく、「通信費」か「支払手数料」で処理するのが一般的</strong>です。大事なのは、一度決めた科目を毎年同じように使い続けること。消費税を納めている事業者は、海外のAIサービスの請求書に<strong>登録番号があるか</strong>も確かめてください。控除できるかどうかが、そこで変わります。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=aitoolsaccounting" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<h2 id="AIツールの料金に使われる勘定科目">AIツールの料金に使われる勘定科目</h2>
+<p>2026年12月20日に、弥生の解説記事「システム利用料の勘定科目」と、国税庁の質疑応答事例で確認しました。</p>
+<div class="tw"><table><thead><tr><th>勘定科目</th><th>どんな支払いに使うか</th><th>AIツールでの例</th></tr></thead><tbody><tr><td>通信費</td><td>電話・郵便・インターネット利用料など</td><td>毎月払うクラウド型のサービス</td></tr><tr><td>支払手数料</td><td>事務委託手数料、サポート料など</td><td>クラウド型のサービス、サポート料</td></tr><tr><td>消耗品費</td><td>取得価額10万円未満のソフトなど</td><td>買い切りのソフト（10万円未満）</td></tr><tr><td>ソフトウェア</td><td>取得価額10万円以上のソフト</td><td>買い切りで10万円以上のもの</td></tr></tbody></table></div>
+<p>弥生の解説には、システム利用料にどの勘定科目を使うかは「法的な定めはありません」と書かれています。クラウド型の会計ソフトのシステム利用料は通信費として仕訳するケースが一般的で、支払手数料で処理することもある、という説明です。ChatGPTのような毎月払うAIサービスも、同じ考え方で通信費か支払手数料のどちらかにそろえれば足ります。</p>
+<h2 id="仕訳で迷わないための判断軸は3つ">仕訳で迷わないための判断軸は3つ</h2>
+<h3 id="1-毎月払うか-一度だけ買うか">1. 毎月払うか、一度だけ買うか</h3>
+<p>毎月・毎年払い続けるクラウド型のサービスは、通信費か支払手数料です。一度だけ代金を払って手元にソフトが残る買い切り型は、弥生の解説では取得価額10万円未満なら消耗品費、10万円以上ならソフトウェア（無形固定資産）として扱い、原則として減価償却が必要と書かれています。</p>
+<p>AIツールの多くは月額か年額のサブスクなので、まず「通信費か支払手数料のどちらにそろえるか」だけ決めれば、ほとんどの支払いは迷わず入力できます。</p>
+<h3 id="2-一度決めた科目を使い続けられるか">2. 一度決めた科目を使い続けられるか</h3>
+<p>弥生の解説は、一度設定した勘定科目は、その後も統一して使い続ける必要があると書いています。去年は通信費、今年は支払手数料、とばらばらにすると、年ごとの比較ができなくなり、見直すときにも迷います。</p>
+<p>AIツールを何本も契約しているなら、「AIのサブスクは全部〇〇」と1行メモにして、帳簿の摘要に「ChatGPT 月額」のようにサービス名を残しておくと、あとで探しやすくなります。会計ソフトに同じ取引を覚えさせておくと、毎月の入力も同じ科目で並びます。</p>
+<h3 id="3-消費税を納めているか">3. 消費税を納めているか</h3>
+<p>ここだけは、消費税の課税事業者かどうかで話が変わります。国税庁の質疑応答事例は、国外の事業者からインターネットで受けた「消費者向け電気通信利用役務の提供」について、2023年10月1日以降は、<strong>適格請求書発行事業者の登録を受けている国外事業者</strong>から受けたものに限り、適格請求書と帳簿の保存で仕入税額控除ができると説明しています。</p>
+<p>同じ事例には、登録していない国外事業者からの分は、一定割合を控除できる経過措置（80％・70％・50％・30％）を使えないとも書かれています。一方で、一定規模以下の事業者が2029年9月30日までに行う<strong>税込1万円未満</strong>の課税仕入れは、帳簿の保存だけで控除できる「少額特例」が使えるとあります。</p>
+<p>海外のAIサービスの請求書・領収書に、日本の登録番号（Tから始まる番号）が書かれているかを確かめてください。どの取引がどれに当たるかは事業の状況で変わるので、迷ったら税務署か税理士に確認してください。</p>
+<h2 id="会計ソフトで毎月の入力を減らす">会計ソフトで毎月の入力を減らす</h2>
+<p>AIツールのサブスクは、金額も科目も毎月ほぼ同じです。<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=aitoolsaccounting" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンライン</a>の公式ページには、セルフプランとベーシックプランは初年度0円のキャンペーン中で、すべての機能が使え、AIによる記帳の自動化ができると書かれています。セルフプランの次年度は年11,800円（税抜）で、契約終了月の前月末日までキャンセルできるとあります。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=aitoolsaccounting" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<p>セルフとベーシックの違いは<a href="../yayoi-blue-first-year-free/">やよいの青色申告オンライン セルフとベーシックの違い</a>、白色申告の場合は<a href="../yayoi-white-free-plan/">やよいの白色申告オンライン フリープランはどこまで無料か</a>にまとめています。</p>
+<h2 id="正直なデメリット・注意点">正直なデメリット・注意点</h2>
+<ul><li><strong>科目の正解は1つではない</strong>。通信費でも支払手数料でもよい分、自分で決めて続ける手間が残ります</li><li><strong>会計ソフトは科目を決めてくれるわけではない</strong>。最初の1回は自分で科目を選び、それを覚えさせる形です</li><li><strong>弥生のキャンペーンは自動更新の登録が要る</strong>。公式ページには、キャンペーンの利用に口座振替かクレジットカードの登録が必要と書かれています。次年度に使わないなら、期限までにキャンセルしてください</li><li><strong>仕事と私用で同じアカウントを使っている場合</strong>、どこまでを経費にするかの線引きは自分で説明できる形にしておく必要があります。迷うなら税理士に相談してください</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="ChatGPTの料金は経費にできますか">ChatGPTの料金は経費にできますか？</h3>
+<p>事業で使うためのシステム利用料は経費として計上できると、弥生の解説に書かれています。勘定科目は通信費か支払手数料が一般的です。私用と兼ねている場合の扱いは事業の状況によるため、迷うときは税理士に確認してください。</p>
+<h3 id="海外のAIサービスでも消費税の控除はできますか">海外のAIサービスでも消費税の控除はできますか？</h3>
+<p>国税庁の質疑応答事例では、適格請求書発行事業者の登録を受けている国外事業者から受けたものは、適格請求書と帳簿の保存で控除できると説明しています。登録していない事業者からの分は、一定割合を控除する経過措置を使えません。請求書に登録番号があるかを確かめてください。</p>
+<h3 id="勘定科目を途中で変えてもよいですか">勘定科目を途中で変えてもよいですか？</h3>
+<p>法的な決まりはありませんが、弥生の解説は、一度決めた科目は統一して使い続ける必要があると書いています。変えるなら年の途中ではなく区切りのよいところで、理由をメモに残しておくと後で迷いません。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>AIツールの月額料金は、通信費か支払手数料にそろえて使い続ける</li><li>買い切りで10万円以上ならソフトウェアとして減価償却が原則</li><li>消費税を納めているなら、海外サービスの請求書に登録番号があるかを確かめる</li></ul></article><div class="note-follow"><p><strong>この記事の内容を、もう少し体系立てて読みたい方へ（筆者がKindleで書いた本です）</strong></p><p>『ChatGPTとClaudeで仕事を自動化する教科書』（Kindle・500円）：日々の定型業務をChatGPTとClaudeに任せるためのプロンプトをまとめた本です。 Kindle Unlimited の会員は追加料金なしで読めます（2026年10月時点）。</p><p><a href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0H9BP8XPK" rel="sponsored noopener" target="_blank">Amazonで内容を見る →</a></p><p style="font-size:.8rem">※Amazonへのリンクはアフィリエイトリンク（もしもアフィリエイト経由・PR）です。</p></div><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../yayoi-blue-first-year-free/">やよいの青色申告オンライン セルフとベーシックの違い｜初年度0円</a></li><li><a href="../freelance-benefits-compare/">フリーランスの福利厚生サービス比較｜優待・賠償保険・年額で3つを選ぶ</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../ai-tools-accounting/">AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか</a></li><li><a href="../nocode-lp-tool-ai-compare/">ノーコードLP作成ツール比較｜AIで文章を作ってそのまま公開する前に</a></li><li><a href="../scrix-pricing-signup/">Scrixの料金と申し込み方法｜4プランの違いと前払い・解約の条件</a></li><li><a href="../dmm-aicamp-free-seminar/">DMM 生成AI CAMP 無料セミナーの内容｜参加前に確認する3つ</a></li><li><a href="../yayoi-blue-first-year-free/">やよいの青色申告オンライン セルフとベーシックの違い｜初年度0円</a></li><li><a href="../yayoi-white-free-plan/">やよいの白色申告オンライン フリープランはどこまで無料か</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
