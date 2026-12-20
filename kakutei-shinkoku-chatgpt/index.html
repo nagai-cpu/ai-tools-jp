@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報｜AIツール実用ガイド</title>
+<meta name="description" content="個人事業主が確定申告でChatGPTを使うときの使い方と注意点を整理。学習に使われる設定、任せてよい作業と任せない作業を、OpenAIと国税庁の公式ページで2026年12月21日に確認しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/kakutei-shinkoku-chatgpt/">
+<meta property="og:title" content="確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報｜AIツール実用ガイド">
+<meta property="og:description" content="個人事業主が確定申告でChatGPTを使うときの使い方と注意点を整理。学習に使われる設定、任せてよい作業と任せない作業を、OpenAIと国税庁の公式ページで2026年12月21日に確認しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報", "description": "個人事業主が確定申告でChatGPTを使うときの使い方と注意点を整理。学習に使われる設定、任せてよい作業と任せない作業を、OpenAIと国税庁の公式ページで2026年12月21日に確認しました。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/kakutei-shinkoku-chatgpt/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報</h1><p class="meta">2026-12-21 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、確定申告で<strong>ChatGPTに任せてよいのは「言葉の意味を調べる」「書類の下書きを整える」まで</strong>で、<strong>数字の計算と、経費にしてよいかの最終判断は任せない</strong>のが安全です。また、無料・Plus・Proの個人向けプランは、初期設定で会話がモデルの学習に使われます。取引先名や金額、マイナンバーを入れる前に、設定の「Improve the model for everyone」をオフにしてください（OpenAIのヘルプによる）。帳簿と申告書そのものは、確定申告ソフトで作るほうが計算の間違いを減らせます。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=kakuteishinkokuchatgpt" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<h2 id="ChatGPTと確定申告ソフトの役割の比較">ChatGPTと確定申告ソフトの役割の比較</h2>
+<p>2026年12月21日に、OpenAIのヘルプ・公式ページと、国税庁のタックスアンサー、弥生の公式の製品ページで確認しました。</p>
+<div class="tw"><table><thead><tr><th>作業</th><th>ChatGPT</th><th>確定申告ソフト（例：やよいの青色申告 オンライン）</th><th>公式の情報</th></tr></thead><tbody><tr><td>用語の意味を調べる</td><td>向いている（裏取りは要る）</td><td>―</td><td>国税庁のタックスアンサー</td></tr><tr><td>帳簿づけ・仕訳</td><td>向かない（入力が学習に使われる設定に注意）</td><td>銀行・カードの明細を取り込んで仕訳</td><td>―</td></tr><tr><td>申告書の作成・e-Tax</td><td>申告書の作成やe-Taxでの送信の機能は、OpenAIの公式ページに書かれていない</td><td>確定申告書の作成とe-Taxに対応</td><td>国税庁の要件</td></tr><tr><td>経費にしてよいかの判断</td><td>参考まで</td><td>―</td><td>国税庁のタックスアンサー・税務署</td></tr><tr><td>料金</td><td>無料プランあり</td><td>青色はセルフ・ベーシックが初年度0円</td><td>―</td></tr></tbody></table></div>
+<h2 id="使い方と注意点を決める3つの軸">使い方と注意点を決める3つの軸</h2>
+<h3 id="1-入力する内容が-学習に使われてよいか">1. 入力する内容が、学習に使われてよいか</h3>
+<p>OpenAIのヘルプ「Data controls in ChatGPT」には、個人のワークスペースで使うChatGPT Free・Plus・Proは、データの共有が<strong>初期設定で有効</strong>だと書かれています。設定から「Improve the model for everyone」をオフにすると、チャットの履歴を残したまま学習への利用を止められます。OpenAIの日本語のページにも、使用停止にすると新しい対話は学習に使われなくなる、とあります。</p>
+<p>一方、OpenAIの企業向けのページでは、BusinessやEnterpriseなどの業務向けのデータは、初期設定では学習に使わないとしています。個人事業主が個人のプランで使うなら、まず設定を確かめるのが先です。</p>
+<p>設定をオフにしたあとも、<strong>マイナンバー、口座番号、取引先の個人名</strong>は入れないほうが安全です。「売上がおよそ〇〇万円の場合」のように、ぼかした形で聞いても答えの質はあまり変わりません。</p>
+<h3 id="2-数字の計算と-最終判断を誰がするか">2. 数字の計算と、最終判断を誰がするか</h3>
+<p>ChatGPTの答えは、もっともらしく間違うことがあります。確定申告では、控除の金額や期限を1つ間違えるだけで、受けられるはずの控除を逃します。</p>
+<p>たとえば青色申告特別控除について、国税庁のタックスアンサー（No.2072）は、正規の簿記で記帳し、決算書を付けて期限内に申告すると55万円、そのうえでe-Taxで送るか電子帳簿で保存すると65万円としています。期限は翌年3月15日です。ChatGPTに聞いた答えは、こうした<strong>国税庁のページで1つずつ確かめる</strong>前提で使ってください。経費にしてよいか迷うものは、税務署や税理士に聞いてください。</p>
+<h3 id="3-帳簿と申告書を何で作るか">3. 帳簿と申告書を何で作るか</h3>
+<p>ChatGPTで申告書を作ってe-Taxで送る機能は、OpenAIの公式ページでは確認できませんでした。帳簿づけと申告書の作成は、確定申告ソフトに任せたほうが、計算の間違いが減ります。</p>
+<p><a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=kakuteishinkokuchatgpt" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンライン</a>の公式ページでは、銀行明細やクレジットカードの取引データを取り込んでAIが自動で仕訳し、確定申告書の作成とe-Taxまで対応しているとしています。セルフプランとベーシックプランは初年度0円で、2年目からセルフが年11,800円、ベーシックが年22,800円（税抜）です。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=kakuteishinkokuchatgpt" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<p>白色と青色のどちらで出すかから決めたい人は、<a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か</a>で比べています。</p>
+<h2 id="ChatGPTの上手な使い方-3つ">ChatGPTの上手な使い方（3つ）</h2>
+<ol><li><strong>用語を言い換えてもらう</strong>：「減価償却を、初めての個人事業主にわかるように説明して」。答えはタックスアンサーで確かめる</li><li><strong>書類の下書きを整える</strong>：税務署への問い合わせ文や、家族に事業の手伝いを頼むときのメモなど、数字を含まない文章の下書き</li><li><strong>確認リストを作ってもらう</strong>：「確定申告の前に用意する書類のリストを作って」。リストの項目は国税庁のページで照らし合わせる</li></ol>
+<h2 id="正直なデメリット">正直なデメリット</h2>
+<ul><li><strong>ChatGPT</strong>：答えが間違っていても気づきにくい。個人向けプランは初期設定で学習に使われる。申告書の作成やe-Taxでの送信の機能は公式ページに書かれていない</li><li><strong>確定申告ソフト（やよいの青色申告 オンライン）</strong>：0円は1年目だけで、2年目から料金がかかる。e-Taxにはマイナンバーカードとスマートフォンの準備が要ると公式ページに書かれている</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="ChatGPTで確定申告書を作れますか">ChatGPTで確定申告書を作れますか？</h3>
+<p>申告書の文章や数字を下書きさせることはできても、申告書の作成とe-Taxでの送信の機能は、OpenAIの公式ページでは確認できませんでした。申告書は国税庁の仕組みや確定申告ソフトで作ります。ChatGPTは用語の説明や文章の下書きまでにとどめてください。</p>
+<h3 id="ChatGPTに入れた売上や経費は-学習に使われますか">ChatGPTに入れた売上や経費は、学習に使われますか？</h3>
+<p>OpenAIのヘルプによると、個人向けのFree・Plus・Proは初期設定で学習への利用が有効です。設定の「Improve the model for everyone」をオフにすれば、新しい会話は学習に使われなくなります。</p>
+<h3 id="ChatGPTの答えどおりに申告して間違っていたら">ChatGPTの答えどおりに申告して間違っていたら？</h3>
+<p>申告の責任は申告した本人にあります。控除の金額や期限など大事な数字は、国税庁のタックスアンサーで確かめてから使ってください。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>ChatGPTは用語の説明と、数字を含まない文章の下書きまでに使う</li><li>入力する前に「Improve the model for everyone」をオフにし、マイナンバーや口座番号は入れない</li><li>帳簿づけと申告書・e-Taxは確定申告ソフトで行い、大事な数字は国税庁のページで確かめる</li></ul>
+<p>AIで経理の手間を減らす方法は<a href="../ai-tools-accounting/">経理に使えるAIツール</a>、白色申告の無料プランは<a href="../yayoi-white-free-plan/">やよいの白色申告オンライン フリープランはどこまで無料か</a>でもまとめています。</p></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方</a></li><li><a href="../ai-tools-accounting/">AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか</a></li><li><a href="../yayoi-blue-first-year-free/">やよいの青色申告オンライン セルフとベーシックの違い｜初年度0円</a></li><li><a href="../freelance-benefits-compare/">フリーランスの福利厚生サービス比較｜優待・賠償保険・年額で3つを選ぶ</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../kakutei-shinkoku-chatgpt/">確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報</a></li><li><a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方</a></li><li><a href="../ai-tools-accounting/">AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか</a></li><li><a href="../nocode-lp-tool-ai-compare/">ノーコードLP作成ツール比較｜AIで文章を作ってそのまま公開する前に</a></li><li><a href="../scrix-pricing-signup/">Scrixの料金と申し込み方法｜4プランの違いと前払い・解約の条件</a></li><li><a href="../dmm-aicamp-free-seminar/">DMM 生成AI CAMP 無料セミナーの内容｜参加前に確認する3つ</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
