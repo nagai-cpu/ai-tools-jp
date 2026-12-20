@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方](https://nagai-cpu.github.io/ai-tools-jp/kakutei-software-free-compare/): 個人事業主が確定申告ソフトを無料で使うとき、白色と青色で何が違うかを比較。弥生の公式料金と国税庁の要件を2026年12月21日に確認し、今年と来年の選び方を整理しました。
 - [AIツールの経費の勘定科目｜個人事業主はChatGPTなどをどう仕訳するか](https://nagai-cpu.github.io/ai-tools-jp/ai-tools-accounting/): ChatGPTなどAIツールの月額料金を経費にするときの勘定科目（通信費・支払手数料など）と、海外のサービスで消費税の控除を受けるための条件を、個人事業主向けに弥生と国税庁の記載で整理しました。
 - [ノーコードLP作成ツール比較｜AIで文章を作ってそのまま公開する前に](https://nagai-cpu.github.io/ai-tools-jp/nocode-lp-tool-ai-compare/): AIで書いたLPの文章をノーコードツールで公開したい個人事業主・店主向けに、ScrixとペライチとチャットAIの3つのやり方を、料金・契約・公開後の改善で比べました。公開前の確認点も。
 - [Scrixの料金と申し込み方法｜4プランの違いと前払い・解約の条件](https://nagai-cpu.github.io/ai-tools-jp/scrix-pricing-signup/): ノーコードでLPを作れるScrixの料金（ミニ・シングル・スタンダード・アドバンス）と、初回3か月分の前払い・解約の条件を、自分で申し込む店主・個人事業主向けに公式の記載で整理しました。
