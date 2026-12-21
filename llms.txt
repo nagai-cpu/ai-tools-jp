@@ -286,7 +286,7 @@
 - [Geminiで文字起こしするやり方｜音声は無料10分まで・AI学習を止める設定](https://nagai-cpu.github.io/ai-tools-jp/gemini-transcription-training/): Geminiで音声・動画ファイルを文字起こしする手順と、無料と有料の上限（音声10分・3時間）を公式ヘルプで確認。NotebookLM（Gemini Notebook）での文字起こし、AI学習に使われる条件と止める設定まで。
 - [Google Meetの文字起こしのやり方｜使えるプラン・保存先とAI学習の扱い](https://nagai-cpu.github.io/ai-tools-jp/google-meet-transcription-training/): Google Meetで文字起こしを始める手順と止め方、自動メモ生成（Gemini）の使い方を公式ヘルプで確認。使えるプラン、保存先、日本語対応、AI学習に使われるか、共有範囲の注意まで。
 - [ISMS取得企業のAI文字起こし承認基準｜認証の「範囲」と学習の扱いを見る](https://nagai-cpu.github.io/ai-tools-jp/isms-ai-transcription/): ISMS認証を取得している会社がAI文字起こしツールを承認するときの確認項目を、ISMS-ACの制度説明とNottaの公開情報で整理。認証番号の調べ方、クラウド認証とAIMS、学習の扱いまで。
-- [LINE WORKS AiNoteの料金と学習の関係｜無料は学習あり、ソロ以上は学習なし](https://nagai-cpu.github.io/ai-tools-jp/lineworks-ainote-training/): LINE WORKS AiNoteの料金プランごとに、録音が学習に使われるかを公式の料金表と規約で確認。フリーとソロ以上の違い、保管期間、無料で録った分の扱い、Nottaとの費用差まで。
+- [LINE WORKS AiNoteの料金プランと文字起こし時間｜無料は学習あり](https://nagai-cpu.github.io/ai-tools-jp/lineworks-ainote-training/): LINE WORKS AiNoteの料金プランごとの月の文字起こし時間と、録音が学習に使われるかを公式の料金表と規約で確認。無料とソロ以上の違い、保管期間、Nottaとの費用差まで。
 - [Pマーク企業のAI文字起こし｜委託先管理の前に「学習に使うか」を確認](https://nagai-cpu.github.io/ai-tools-jp/pmark-ai-transcription/): Pマークを持つ会社がAI文字起こしを使うときの確認点を、個人情報保護委員会の注意喚起とQ&Aで整理。委託か否かの判断基準、学習に使われる場合の注意、Nottaのプラン差まで。
 - [Rimo Voiceのデータは学習に使われる？全プラン学習なし、残る論点は保管期間](https://nagai-cpu.github.io/ai-tools-jp/rimo-voice-data/): Rimo Voiceで録音や文字起こしがAI学習に使われるかを利用規約と料金表で確認。学習なしの範囲、プランごとの保管期間、認証、法人で確かめる点、Nottaとの違いまで。
 - [Slackハドルの文字起こしはAI学習に使われる？生成AIは不使用、別の学習は既定オン](https://nagai-cpu.github.io/ai-tools-jp/slack-huddle-transcription/): SlackハドルのAI議事録と文字起こしが学習に使われるかを公式で確認。生成AIと予測モデルの違い、オプトアウトの方法、閲覧できる人の範囲まで。
