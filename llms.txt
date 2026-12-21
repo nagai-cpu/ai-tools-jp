@@ -11,6 +11,7 @@
 
 ## 記事
 
+- [小さな会社のAI導入は何から始める？｜無料で試せる3つの入口と順番](https://nagai-cpu.github.io/ai-tools-jp/small-business-ai-start/): 社長が自分で決める小さな会社が、お金をかけずにAIを試すときの始め方。会議の文字起こし・資料作成・使い方の学習の3つの入口を、公式ページで確認した無料枠と止まる場所で比べました。
 - [確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報](https://nagai-cpu.github.io/ai-tools-jp/kakutei-shinkoku-chatgpt/): 個人事業主が確定申告でChatGPTを使うときの使い方と注意点を整理。学習に使われる設定、任せてよい作業と任せない作業を、OpenAIと国税庁の公式ページで2026年12月21日に確認しました。
 - [確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方](https://nagai-cpu.github.io/ai-tools-jp/kakutei-software-free-compare/): 個人事業主が確定申告ソフトを無料で使うとき、白色と青色で何が違うかを比較。弥生の公式料金と国税庁の要件を2026年12月21日に確認し、今年と来年の選び方を整理しました。
 - [Notta オフラインで録音できない？電波がない場所での対処2つ](https://nagai-cpu.github.io/ai-tools-jp/notta-offline-recording/): 電波がない現場でNottaの録音が不安な人へ。端末の録音アプリ＋取り込みと、Notta Memoの2つの対処を公式ページで確認して比べました。
