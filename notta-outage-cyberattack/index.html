@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認｜AIツール実用ガイド</title>
+<meta name="description" content="Nottaは2026年12月20日から外部からの攻撃で停止し、22日に復旧しました。顧客データへの影響は調査中です。いま分かっていることと、利用者が先にやることを整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/notta-outage-cyberattack/">
+<meta property="og:title" content="Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認｜AIツール実用ガイド">
+<meta property="og:description" content="Nottaは2026年12月20日から外部からの攻撃で停止し、22日に復旧しました。顧客データへの影響は調査中です。いま分かっていることと、利用者が先にやることを整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認", "description": "Nottaは2026年12月20日から外部からの攻撃で停止し、22日に復旧しました。顧客データへの影響は調査中です。いま分かっていることと、利用者が先にやることを整理しました。", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/notta-outage-cyberattack/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認</h1><p class="meta">2026-12-23 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、Nottaは<strong>2026年12月22日の早朝に復旧しており、停止前に保存した録音や文字起こしも確認できる</strong>と公式に告知されています。ただし、<strong>顧客データへの影響は調査中で、漏えいがあったかどうかはまだ発表されていません</strong>（12月23日朝の時点）。すぐ使う必要がある人は復旧後の画面でデータが残っているかを確かめ、社外秘や個人情報を預けている人は、<strong>何を入れていたかの一覧を先に作っておく</strong>のが現実的な備えです。</p>
+<p>当サイトはNottaのアフィリエイトリンクを他の記事に載せています。この記事では申し込みのリンクを置かず、確認できた事実だけを書きます。</p>
+<h2 id="いま分かっていること・分かっていないこと">いま分かっていること・分かっていないこと</h2>
+<p>2026年12月23日に、Nottaの公式サイトの告知と、ITmedia NEWS・Impress Watchの報道で確認した内容です。</p>
+<div class="tw"><table><thead><tr><th>項目</th><th>状況</th><th>確認した先</th></tr></thead><tbody><tr><td>停止の始まり</td><td>12月20日</td><td>公式サイトの告知</td></tr><tr><td>止まった範囲</td><td>Web版・スマートフォンアプリ・デスクトップアプリ</td><td>ITmedia・Impress Watch</td></tr><tr><td>原因</td><td>外部からの攻撃を検知し、安全の確認を優先して停止</td><td>ITmedia・Impress Watch</td></tr><tr><td>復旧</td><td>12月22日の午前5時24分。通常どおり利用できる</td><td>公式サイトの告知・ITmedia</td></tr><tr><td>停止前の録音・文字起こし</td><td>これまでどおり確認できる</td><td>公式サイトの告知</td></tr><tr><td>顧客データへの影響</td><td><strong>調査中</strong>。確認でき次第公表する</td><td>ITmedia</td></tr><tr><td>有料プランの利用者への対応</td><td><strong>検討中</strong>。決まり次第案内する</td><td>ITmedia</td></tr><tr><td>再発防止策</td><td>後日、メール・公式X・公式サイトで説明する</td><td>ITmedia</td></tr></tbody></table></div>
+<p>公式ヘルプセンターにもお知らせのページがありますが、本記事の確認方法では本文を読めませんでした。最新の状況は、Nottaから届くメールと公式サイトで確かめてください。</p>
+<h2 id="復旧後もNottaが使えないときに試すこと">復旧後もNottaが使えないときに試すこと</h2>
+<p>全体の障害は復旧したと告知されています。それでも動かないときは、手元の環境の問題かどうかを分けて考えます。</p>
+<ol><li><strong>別の入口で開く</strong>：アプリで動かなければWeb版、Web版で動かなければアプリで開く</li><li><strong>アプリを更新して、ログインし直す</strong>：パスワードが分からないまま先にログアウトしない</li><li><strong>停止中に録った音声を確認する</strong>：録音機器の「Notta Memo」シリーズで停止中に録ったデータは、アプリに同期すれば確認できると報じられている</li><li><strong>それでも動かなければ公式に問い合わせる</strong>：起きた時刻と画面の表示を控えておくと話が早い</li></ol>
+<p>1・2・4は一般的な切り分けの手順で、Nottaが今回の障害について案内したものではありません。</p>
+<h2 id="利用者が先に決めておく3つのこと">利用者が先に決めておく3つのこと</h2>
+<h3 id="1-預けていた録音に何が含まれているか">1. 預けていた録音に何が含まれているか</h3>
+<p>調査の結果が発表されたとき、最初に困るのは「自社の何が入っていたか分からない」状態です。会議名・日付・相手先・個人情報の有無だけでよいので、一覧にしておきます。お客さんの個人情報や、秘密保持契約の対象になる会話が入っていた場合、連絡が要るかどうかを早く判断できます。</p>
+<h3 id="2-新しい機密の録音を-いま入れるか">2. 新しい機密の録音を、いま入れるか</h3>
+<p>判断が分かれるところです。社内の定例会議のように漏れても影響が小さいものは再開し、<strong>顧客の個人情報や未公開の情報を含む録音は、調査結果が出るまで入れるのを待つ</strong>、という分け方なら仕事を止めずに済みます。クラウドに送らない方法は<a href="../on-device-offline-transcription/">端末の中だけで文字起こしする方法</a>で整理しています。</p>
+<h3 id="3-同じパスワードを使い回していないか">3. 同じパスワードを使い回していないか</h3>
+<p>パスワードが漏れたという発表はありません。それでも、ほかのサービスと同じパスワードを使っていたなら、この機会に変えておいて損はありません。</p>
+<h2 id="止まっても困らない録音のしかた">止まっても困らない録音のしかた</h2>
+<p>今回の停止で影響が大きかったのは、締め切り前に文字起こしを1つのサービスだけに頼っていた場合です。ITmediaによると、Nottaも停止中、重要な録音には別の録音手段を使うよう呼び掛けていました。</p>
+<ul><li><strong>音声の元データを手元に残す。</strong> スマホの標準アプリやICレコーダーで同時に録っておけば、別のサービスでも文字にできる。機器の選び方は<a href="../ic-recorder-for-transcription/">文字起こし用ICレコーダーの記事</a>へ</li><li><strong>必要な文字起こしは書き出しておく。</strong> 月に1回、残したいものだけ手元のファイルに保存する</li><li><strong>代わりのサービスを1つ決めておく。</strong> たとえばLINE WORKS AiNoteのフリーは月300分・1回60分まで使える（12月23日に公式の料金表で確認）。ただしフリーは「学習利用あり」と書かれているので、機密の会議には向かない。詳しくは<a href="../lineworks-ainote-training/">LINE WORKS AiNoteの料金プランと学習の扱い</a>へ</li></ul>
+<h2 id="正直に書いておくこと">正直に書いておくこと</h2>
+<ul><li>当サイトの記事には、機密を扱う人向けにNottaの上位プランを紹介しているものがあります。「AI学習に使わない」という条件と、「外部からの攻撃を受けない」ことは別の話です。<strong>今回の調査結果が出るまで、機密目的での新しい契約は待つ</strong>ほうが安全だと考えています。</li><li>攻撃の手口や影響の範囲は公表されていません。「漏れた」「漏れていない」のどちらも、現時点では根拠がありません。</li><li>クラウドの文字起こしサービスである以上、乗り換え先でも同じ種類のリスクは残ります。</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="Nottaはいま使えますか">Nottaはいま使えますか？</h3>
+<p>公式サイトの告知では、復旧して通常どおり利用できるとされています。</p>
+<h3 id="録音データは消えましたか">録音データは消えましたか？</h3>
+<p>公式サイトの告知では、停止前に保存された録音や文字起こしは、これまでどおり確認できるとされています。自分のデータがそろっているかは、画面を開いて確かめてください。</p>
+<h3 id="個人情報は漏れましたか">個人情報は漏れましたか？</h3>
+<p>まだ分かりません。顧客データへの影響は調査中で、確認でき次第公表すると報じられています。</p>
+<h3 id="停止していた間の料金は返ってきますか">停止していた間の料金は返ってきますか？</h3>
+<p>有料プランの利用者への対応は検討中で、詳細が決まり次第案内すると報じられています。返金があるかどうかは発表されていません。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>Nottaは<strong>12月20日に停止、22日早朝に復旧</strong>。保存済みのデータは確認できる</li><li><strong>顧客データへの影響は調査中</strong>。預けていた録音の一覧を先に作っておく</li><li>機密の録音は調査結果を待ち、元の音声は手元にも残す</li></ul>
+<p>調査結果が公表されたら、この記事を更新します。</p>
+<p>確認したページ：<a href="https://www.notta.ai/pricing" target="_blank" rel="noopener">Notta 公式サイトの告知（料金ページ上部）</a>／<a href="https://www.itmedia.co.jp/news/article/2612/21/2000004260/" target="_blank" rel="noopener">ITmedia NEWS 12月21日</a>／<a href="https://news.yahoo.co.jp/articles/0326c0a3ab36a88325440400abc91c7733b74c7f" target="_blank" rel="noopener">ITmedia NEWS 復旧の記事（Yahoo!ニュース）</a>／<a href="https://www.watch.impress.co.jp/docs/news/2166537.html" target="_blank" rel="noopener">Impress Watch 12月21日</a></p><div class="cta"><div class="cta-h">録音の道具を探す<span class="pr">PR</span></div><p class="cta-b">文字起こしの元になるのは録音した音声です。対面の会議や面談を録るならICレコーダー、Web会議ならマイクを、価格と口コミを見比べて選べます。</p><ul><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIC%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC" target="_blank" rel="sponsored nofollow noopener">AmazonでICレコーダーを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810052&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F" target="_blank" rel="sponsored nofollow noopener">楽天市場でICレコーダーを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810057&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DWeb%25E4%25BC%259A%25E8%25AD%25B0%2520%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF" target="_blank" rel="sponsored nofollow noopener">AmazonでWeb会議用マイクを探す</a></li><li><a class="aff" href="https://af.moshimo.com/af/c/click?a_id=5810052&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E4%25BC%259A%25E8%25AD%25B0%2520%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2F" target="_blank" rel="sponsored nofollow noopener">楽天市場でWeb会議用マイクを探す</a></li></ul><p class="cta-f">※リンク先はAmazon・楽天市場の検索結果です（もしもアフィリエイト経由）。</p></div></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../notta-outage-cyberattack/">Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認</a></li><li><a href="../yayoi-blue-etax-65man/">やよいの青色申告オンラインでe-Tax｜65万円控除のやり方と準備</a></li><li><a href="../small-business-ai-start/">小さな会社のAI導入は何から始める？｜無料で試せる3つの入口と順番</a></li><li><a href="../kakutei-shinkoku-chatgpt/">確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報</a></li><li><a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方</a></li><li><a href="../notta-offline-recording/">Notta オフラインで録音できない？電波がない場所での対処2つ</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
