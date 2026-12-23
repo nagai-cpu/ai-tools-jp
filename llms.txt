@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [AIで日報を分析するツールの比較｜小さな会社は人数で選ぶ](https://nagai-cpu.github.io/ai-tools-jp/ai-daily-report-tool-compare/): 小さな会社の日報ツールを、AIの分析があるCooBase、日報専用のgamba!、無料のLINE WORKSで比較。公式ページで確認した料金と、人数ごとの損益の分かれ目を整理しました。
+- [CooBaseの料金と無料デモの申し込み方法｜AI日報を試す前の確認](https://nagai-cpu.github.io/ai-tools-jp/coobase-pricing-demo/): AI日報ツールCooBaseの6つの料金プラン、AIの利用枠、解約の条件と、無料デモの申し込み手順を公式ページで確認して整理しました。30日間無料の枠の使い方も紹介します。
+- [やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点](https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-to-blue-switch/): やよいの白色申告 オンラインから青色申告 オンラインへ切り替える手続きと税務署への届け出の期限、料金、切り替えた後は戻せない点を、弥生と国税庁の公式ページで確認しました。
 - [Nottaが使えない時の対処｜12月20日の攻撃・復旧の状況とデータの確認](https://nagai-cpu.github.io/ai-tools-jp/notta-outage-cyberattack/): Nottaは2026年12月20日から外部からの攻撃で停止し、22日に復旧しました。顧客データへの影響は調査中です。いま分かっていることと、利用者が先にやることを整理しました。
 - [やよいの青色申告オンラインでe-Tax｜65万円控除のやり方と準備](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-etax-65man/): やよいの青色申告 オンラインからe-Taxで送り、65万円控除を受けるまでの手順を公式ページで確認。必要なもの5つ、スマホ署名の流れ、止まりやすい場所を整理しました。
 - [小さな会社のAI導入は何から始める？｜無料で試せる3つの入口と順番](https://nagai-cpu.github.io/ai-tools-jp/small-business-ai-start/): 社長が自分で決める小さな会社が、お金をかけずにAIを試すときの始め方。会議の文字起こし・資料作成・使い方の学習の3つの入口を、公式ページで確認した無料枠と止まる場所で比べました。
