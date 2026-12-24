@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [SocialDogでXの予約投稿を設定する手順｜無料は同時に10件まで](https://nagai-cpu.github.io/ai-tools-jp/socialdog-scheduled-post-setup/): SocialDogでXの予約投稿を設定する手順を公式ヘルプで確認。連携、日時の指定、予約枠の使い分け、投稿されないときの原因と、無料プランの件数の注意点を整理しました。
+- [やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-bank-sync-setup/): やよいの青色申告 オンラインに銀行口座とクレジットカードを連携する手順を弥生の公式ヘルプで確認。取り込みが始まらない原因、過去の明細をさかのぼれる範囲も整理しました。
+- [やよいの青色申告オンライン 家事按分の設定とやり方｜入力は全額が先](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-home-expense-allocation/): やよいの青色申告 オンラインで家賃や電気代を家事按分する手順を、弥生と国税庁の公式ページで確認。全額で入力してから割合を設定する流れと、雑費など例外も整理しました。
 - [AIで日報を分析するツールの比較｜小さな会社は人数で選ぶ](https://nagai-cpu.github.io/ai-tools-jp/ai-daily-report-tool-compare/): 小さな会社の日報ツールを、AIの分析があるCooBase、日報専用のgamba!、無料のLINE WORKSで比較。公式ページで確認した料金と、人数ごとの損益の分かれ目を整理しました。
 - [CooBaseの料金と無料デモの申し込み方法｜AI日報を試す前の確認](https://nagai-cpu.github.io/ai-tools-jp/coobase-pricing-demo/): AI日報ツールCooBaseの6つの料金プラン、AIの利用枠、解約の条件と、無料デモの申し込み手順を公式ページで確認して整理しました。30日間無料の枠の使い方も紹介します。
 - [やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点](https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-to-blue-switch/): やよいの白色申告 オンラインから青色申告 オンラインへ切り替える手続きと税務署への届け出の期限、料金、切り替えた後は戻せない点を、弥生と国税庁の公式ページで確認しました。

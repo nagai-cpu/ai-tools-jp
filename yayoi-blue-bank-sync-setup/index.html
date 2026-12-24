@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点｜AIツール実用ガイド</title>
+<meta name="description" content="やよいの青色申告 オンラインに銀行口座とクレジットカードを連携する手順を弥生の公式ヘルプで確認。取り込みが始まらない原因、過去の明細をさかのぼれる範囲も整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-bank-sync-setup/">
+<meta property="og:title" content="やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点｜AIツール実用ガイド">
+<meta property="og:description" content="やよいの青色申告 オンラインに銀行口座とクレジットカードを連携する手順を弥生の公式ヘルプで確認。取り込みが始まらない原因、過去の明細をさかのぼれる範囲も整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点", "description": "やよいの青色申告 オンラインに銀行口座とクレジットカードを連携する手順を弥生の公式ヘルプで確認。取り込みが始まらない原因、過去の明細をさかのぼれる範囲も整理しました。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-bank-sync-setup/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点</h1><p class="meta">2026-12-25 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、やよいの青色申告 オンラインの口座連携は、<strong>①金融機関を登録する、②サービスの取得設定をする、③取り込まれた取引を確認して登録する</strong>の3段階です。①だけで終えると、取引は帳簿に入ってきません。また、<strong>取得できるのは、ネットバンキングの画面で見られる期間の明細だけ</strong>です。1年分を申告の直前に取り込もうとしても、古い月は間に合わないことがあります。確定申告のために使うなら、年内か1月のうちにつないでおくのが安全です。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=yayoibluebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<h2 id="銀行とカードで違うところ">銀行とカードで違うところ</h2>
+<p>2026年12月25日に、<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=yayoibluebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンライン</a>の公式サイトとサポートページで確認しました。</p>
+<div class="tw"><table><thead><tr><th>項目</th><th>銀行口座</th><th>クレジットカード</th></tr></thead><tbody><tr><td>先に必要なもの</td><td>ネットバンキングのID（残高と入出金明細が見られること）</td><td>カード会社の会員サイトのID</td></tr><tr><td>取り込まれる明細</td><td>口座の入出金</td><td>請求が確定したもの</td></tr><tr><td>さかのぼれる範囲</td><td>金融機関のサイトで照会できる期間</td><td>請求の期間を月で指定して取得</td></tr><tr><td>自動更新</td><td>週2回（時間は選べない）</td><td>週2回（時間は選べない）</td></tr><tr><td>気をつけたい人</td><td>ネットバンキングを申し込んでいない人</td><td>今月使った分をすぐ帳簿に入れたい人</td></tr></tbody></table></div>
+<p>弥生の製品ページでは、2,500以上の金融機関と連携できると案内されています。自分の銀行が対応しているかは、公式の「対応金融機関一覧」で先に確かめてください。</p>
+<h2 id="始める前に用意するもの">始める前に用意するもの</h2>
+<ul><li><strong>ネットバンキングの利用登録</strong>。残高と入出金明細を見られないIDでは連携できません</li><li><strong>普通口座か当座口座</strong>。定期・貯蓄・外貨は登録できても残高が出るだけで、明細は取れません</li><li><strong>銀行ごとの専用ID</strong>。千葉銀行の「ちばぎんID」や伊予銀行の「いよぎんID」のように、個人の口座でも別の申し込みが要る銀行があります</li></ul>
+<p>ここが済んでいないと、設定の途中で止まります。地方銀行を使っている人は、先に弥生の「金融機関と連携するための準備」のページで、自分の銀行の名前を探してください。</p>
+<h2 id="手順1-金融機関を登録する">手順1：金融機関を登録する</h2>
+<ol><li>「スマート取引取込」を開き、「口座連携の設定」を押す</li><li>「新規口座登録」を押し、銀行やカードの名前を探して選ぶ</li><li>「クラウド版（金融機関公式連携）」と「クラウド版」のどちらかで進む</li><li>登録する口座を選んで「口座登録」を押す</li><li>「明細取得へ」から「明細取得開始」を押す</li></ol>
+<p>「金融機関公式連携」は、銀行のサイトに移って自分で認証する方式です。もう一方の「クラウド版」は、銀行のIDとパスワードを弥生側の画面に入力します。</p>
+<h2 id="手順2-サービスの取得設定をする">手順2：サービスの取得設定をする</h2>
+<p>抜けやすいのがここです。金融機関を登録しただけでは、取引は流れてきません。設定メニューの「サービスの連携」を開き、口座ごとに次の3つを決めます。</p>
+<ul><li><strong>取引手段</strong>：帳簿のどの口座として記録するか。自動で選ばれた科目が違っていたら直す</li><li><strong>取得開始取引日</strong>：いつの分から取り込むか</li><li><strong>主な用途</strong>：事業用か、個人用か</li></ul>
+<p>「取得開始取引日」は、<strong>設定した後に変更できません</strong>（変えるには、連携を解除してデータを削除し、つなぎ直すことになります）。すでに手入力した期間がある人は、「日付指定」で入力済みの翌日から始めます。「すべて」を選ぶと、手で入れた取引と同じものがもう一度入り、二重になるおそれがあります。どちらを選んでも、対象は前年の1月1日以降の取引です。</p>
+<h2 id="手順3-取り込まれた取引を確認して登録する">手順3：取り込まれた取引を確認して登録する</h2>
+<p>取引は「未確定の取引」に入ります。この時点では、まだ帳簿に載っていません。科目と摘要を見て、正しいものを選んで登録すると、「かんたん取引入力」に反映されます。</p>
+<p>プライベートの買い物が混ざるカードでは、ここで分ける作業が毎回出ます。事業用のカードを1枚に決めてから連携すると、確認にかかる時間が大きく変わります。</p>
+<p>記帳の手間を減らすのが目的なら、連携が使える青色申告 オンラインは、初年度0円のうちに試しておく価値があります。</p>
+<div class="cta"><div class="cta-h">やよいの青色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">青色申告の帳簿づけと決算書・申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">セルフプラン・ベーシックプランは初年度0円（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+609HU&amp;id1=yayoibluebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの青色申告 オンラインの初年度0円プランを公式サイトで見る</a></div>
+<h2 id="連携するか-手で入力するかの3つの軸">連携するか、手で入力するかの3つの軸</h2>
+<h3 id="1-月の取引が何件あるか">1. 月の取引が何件あるか</h3>
+<p>月に数件なら、手入力のほうが早いこともあります。家賃・通信費・仕入れなどで毎月20件を超えるなら、連携の設定に使う時間を取り返しやすくなります。</p>
+<h3 id="2-明細を何か月さかのぼれるか">2. 明細を何か月さかのぼれるか</h3>
+<p>弥生のヘルプは例として、りそな銀行の法人向けネットバンキングの照会期間を「最大2か月分」と紹介しています。期間は銀行ごとに違います。まず自分の銀行にログインし、いちばん古い明細の日付を見てください。足りない月は、CSVファイルの取り込みか手入力になります。</p>
+<h3 id="3-事業用と個人用が分かれているか">3. 事業用と個人用が分かれているか</h3>
+<p>1つの口座を両方に使っていても連携はできます。ただ、確認の手間は増えます。家賃や電気代のように両方にかかる支出は、<a href="../yayoi-blue-home-expense-allocation/">家事按分の設定とやり方</a>で割合を決めて処理します。</p>
+<h2 id="取引が出てこないときに見る順番">取引が出てこないときに見る順番</h2>
+<ol><li>「未確定の取引」の<strong>絞り込みの日付</strong>。期間の外の取引は表示されません</li><li>「口座連携の設定」に<strong>明細があるか</strong>。無ければ手動で更新します</li><li>「サービスの連携」の<strong>取得設定</strong>。「取引の取得に必要な準備が完了していません」と出ていれば、手順2が終わっていません</li><li><strong>認証の期限切れ</strong>。公式連携の認証は一定期間で切れます。「認証情報更新」から入り直します</li></ol>
+<p>カードの明細が出ない場合は、請求が確定する前の可能性があります。カード会社のサイトに表示されていても、確定するまでは取り込まれません。</p>
+<h2 id="正直な短所">正直な短所</h2>
+<ul><li><strong>自動更新は週2回だけ。</strong> 毎日の残高を追いたい人には向きません。すぐ見たい日は、手動で取得します</li><li><strong>認証の更新が要る。</strong> 公式連携では、切れる7日前などにメールが届きます。放っておくと取り込みが止まります</li><li><strong>ワンタイムパスワードが要る銀行は、自動更新できない場合がある。</strong> 「クラウド版」の方式では自動更新の対象外と書かれています</li><li><strong>2年目からは料金がかかる。</strong> セルフプランは年11,800円、ベーシックプランは年22,800円です（税別）。違いは<a href="../yayoi-blue-first-year-free/">セルフとベーシックの比較</a>で整理しています</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="過去1年分の明細を-まとめて取り込めますか">過去1年分の明細を、まとめて取り込めますか？</h3>
+<p>銀行のサイトで1年分を照会できるなら、取り込める可能性があります。照会できない期間の明細は取得できません。</p>
+<h3 id="ほかの弥生の製品にも-同じ銀行を登録できますか">ほかの弥生の製品にも、同じ銀行を登録できますか？</h3>
+<p>公式連携の銀行では、有効な認証は1つだけです。後から登録したほうが有効になり、先に登録したほうは切れます。</p>
+<h3 id="連携すれば-仕訳は全部自動で終わりますか">連携すれば、仕訳は全部自動で終わりますか？</h3>
+<p>終わりません。取り込んだ取引を確認し、登録する作業が残ります。取り込みは、入力を減らす機能だと考えてください。</p>
+<p>e-Taxで出すところまで進める人は、<a href="../yayoi-blue-etax-65man/">65万円控除のやり方と準備</a>も早めに見ておくと、3月に慌てずに済みます。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>連携は「登録」「取得設定」「確認して登録」の3段階。2つ目を飛ばすと取引が入らない</li><li>取得開始取引日は後から変えられない。手入力した期間があるなら日付を指定する</li><li>古い明細は取れなくなる。銀行の照会期間を見て、早めにつなぐ</li></ul></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../yayoi-blue-home-expense-allocation/">やよいの青色申告オンライン 家事按分の設定とやり方｜入力は全額が先</a></li><li><a href="../yayoi-white-to-blue-switch/">やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点</a></li><li><a href="../yayoi-blue-etax-65man/">やよいの青色申告オンラインでe-Tax｜65万円控除のやり方と準備</a></li><li><a href="../kakutei-shinkoku-chatgpt/">確定申告にChatGPTを使う個人事業主の注意点｜使い方と入れてはいけない情報</a></li><li><a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../socialdog-scheduled-post-setup/">SocialDogでXの予約投稿を設定する手順｜無料は同時に10件まで</a></li><li><a href="../yayoi-blue-bank-sync-setup/">やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点</a></li><li><a href="../yayoi-blue-home-expense-allocation/">やよいの青色申告オンライン 家事按分の設定とやり方｜入力は全額が先</a></li><li><a href="../ai-daily-report-tool-compare/">AIで日報を分析するツールの比較｜小さな会社は人数で選ぶ</a></li><li><a href="../coobase-pricing-demo/">CooBaseの料金と無料デモの申し込み方法｜AI日報を試す前の確認</a></li><li><a href="../yayoi-white-to-blue-switch/">やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
