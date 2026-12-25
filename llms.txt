@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [電子帳簿保存法のスキャナ保存｜個人事業主のスキャナーの選び方](https://nagai-cpu.github.io/ai-tools-jp/denchoho-scanner-choice/): 領収書の紙を捨てるためのスキャナ保存の条件を、国税庁の資料で確認。200dpi・カラー・7営業日などのルールと、個人事業主がスキャナーを選ぶ順番をまとめました。
+- [レシート・領収書スキャナーの選び方｜個人事業主の確定申告向け](https://nagai-cpu.github.io/ai-tools-jp/receipt-scanner-sole-proprietor/): 個人事業主がレシートや領収書を読み取るスキャナーを、公式サイトの価格・枚数・対応サイズで比較。スマホで足りる人と、買ったほうがよい人の境目も整理しました。
+- [やよいの青色申告オンライン 固定資産の登録と減価償却のやり方](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-depreciation-entry/): やよいの青色申告 オンラインでパソコンなどを固定資産に登録し、減価償却する手順を公式ページで確認。2026年4月から40万円未満に広がった特例の選び方も整理しました。
 - [SocialDogでXの予約投稿を設定する手順｜無料は同時に10件まで](https://nagai-cpu.github.io/ai-tools-jp/socialdog-scheduled-post-setup/): SocialDogでXの予約投稿を設定する手順を公式ヘルプで確認。連携、日時の指定、予約枠の使い分け、投稿されないときの原因と、無料プランの件数の注意点を整理しました。
 - [やよいの青色申告オンライン 銀行口座とカードの連携設定｜順番と注意点](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-bank-sync-setup/): やよいの青色申告 オンラインに銀行口座とクレジットカードを連携する手順を弥生の公式ヘルプで確認。取り込みが始まらない原因、過去の明細をさかのぼれる範囲も整理しました。
 - [やよいの青色申告オンライン 家事按分の設定とやり方｜入力は全額が先](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-home-expense-allocation/): やよいの青色申告 オンラインで家賃や電気代を家事按分する手順を、弥生と国税庁の公式ページで確認。全額で入力してから割合を設定する流れと、雑費など例外も整理しました。
