@@ -11,6 +11,9 @@
 
 ## 記事
 
+- [放課後等デイサービス 請求ソフト比較 小規模な事業所の料金](https://nagai-cpu.github.io/ai-tools-jp/houkago-day-billing-software-compare/): 放課後等デイサービスの請求ソフトを、公式サイトに料金が載っている3つで比較。1〜3事業所の月額と年額、無料で試せる期間、小さな事業所が選ぶ前に確かめる点をまとめました。
+- [個別支援計画のAI作成ソフト 放デイ・児発が無料体験で見る所](https://nagai-cpu.github.io/ai-tools-jp/kobetsu-shien-keikaku-ai-software/): 放課後等デイサービス・児童発達支援の小さな事業所向けに、個別支援計画をAIで下書きできるソフトの使い方、別にかかる費用、30日間の無料体験で確かめる点を公式情報で整理しました。
+- [やよいの青色申告オンライン 開業費の登録と償却 0円にする方法](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-opening-cost-entry/): やよいの青色申告 オンラインで開業費を登録する手順と、今年は経費にせず0円にする方法を公式ページで確認。開業費に入れられない10万円以上の備品や仕入れも整理しました。
 - [電子帳簿保存法のスキャナ保存｜個人事業主のスキャナーの選び方](https://nagai-cpu.github.io/ai-tools-jp/denchoho-scanner-choice/): 領収書の紙を捨てるためのスキャナ保存の条件を、国税庁の資料で確認。200dpi・カラー・7営業日などのルールと、個人事業主がスキャナーを選ぶ順番をまとめました。
 - [レシート・領収書スキャナーの選び方｜個人事業主の確定申告向け](https://nagai-cpu.github.io/ai-tools-jp/receipt-scanner-sole-proprietor/): 個人事業主がレシートや領収書を読み取るスキャナーを、公式サイトの価格・枚数・対応サイズで比較。スマホで足りる人と、買ったほうがよい人の境目も整理しました。
 - [やよいの青色申告オンライン 固定資産の登録と減価償却のやり方](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-depreciation-entry/): やよいの青色申告 オンラインでパソコンなどを固定資産に登録し、減価償却する手順を公式ページで確認。2026年4月から40万円未満に広がった特例の選び方も整理しました。
