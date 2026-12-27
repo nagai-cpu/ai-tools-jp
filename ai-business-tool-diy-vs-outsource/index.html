@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準｜AIツール実用ガイド</title>
+<meta name="description" content="個人事業主が業務ツールをAIで自作するか、Zapierなどの自動化サービスで済ませるか、外注するかを比較。公式ページで確認した上限と料金から、自作で足りる条件を整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/ai-business-tool-diy-vs-outsource/">
+<meta property="og:title" content="AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準｜AIツール実用ガイド">
+<meta property="og:description" content="個人事業主が業務ツールをAIで自作するか、Zapierなどの自動化サービスで済ませるか、外注するかを比較。公式ページで確認した上限と料金から、自作で足りる条件を整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準", "description": "個人事業主が業務ツールをAIで自作するか、Zapierなどの自動化サービスで済ませるか、外注するかを比較。公式ページで確認した上限と料金から、自作で足りる条件を整理しました。", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/ai-business-tool-diy-vs-outsource/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準</h1><p class="meta">2026-12-28 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、<strong>自分だけが使い、止まっても手作業に戻せるものは自作で足ります</strong>。すでに使っているサービス同士をつなぐだけなら自動化サービス、<strong>お客さんや従業員が毎日使い、止まると困るものは外注</strong>が向きます。AIに頼めばコードは書いてもらえますが、直す人は自分です。「作れるか」より「壊れた日に誰が直すか」で決めると、選び間違いが減ります。</p>
+<div class="cta"><div class="cta-h">テックリンクス<span class="pr">PR</span></div><p class="cta-b">業務ツール・自動化・API連携・Webサイト制作の受託開発。料金目安は業務ツール・自動化・API連携15万円〜、Webサイト・LP制作10万円〜（いずれも税込・規模と内容で変動。2026年12月・もしもアフィリエイトの案件情報で確認）</p><p class="cta-f">要件が固まっていない段階から相談できる</p><a class="btn" href="https://af.moshimo.com/af/c/click?a_id=6025149&p_id=7947&pc_id=23034&pl_id=99195" target="_blank" rel="sponsored nofollow noopener">テックリンクスに開発の相談をする（公式サイト）</a></div>
+<h2 id="自作・自動化サービス・外注の比較表">自作・自動化サービス・外注の比較表</h2>
+<p>2026年12月28日に、Google Apps Script の割り当てのページ、Zapierの料金ページ、<a class="aff" href="https://af.moshimo.com/af/c/click?a_id=6025149&p_id=7947&pc_id=23034&pl_id=99195" target="_blank" rel="sponsored nofollow noopener">テックリンクス</a>の公式サイトで確認しました。</p>
+<div class="tw"><table><thead><tr><th>項目</th><th>AIで自作（Google Apps Script）</th><th>自動化サービス（Zapier）</th><th>外注（テックリンクス）</th></tr></thead><tbody><tr><td>費用</td><td>自分の作業時間（AIの利用料は別）</td><td>無料プランは0ドル、有料は年払いで月19.99ドルから</td><td>業務ツール・自動化・API連携は15万円〜（税込）</td></tr><tr><td>主な上限</td><td>1回の実行は6分まで。自動実行は合計で1日90分まで（gmail.comなど一般向けアカウント）</td><td>無料プランは月100タスク、月19.99ドルのプランは750タスクから</td><td>規模と内容で見積もりが変わる</td></tr><tr><td>作る人</td><td>自分</td><td>自分（画面で設定）</td><td>開発会社</td></tr><tr><td>直す人</td><td>自分</td><td>つなぎ方は自分、サービス本体は提供元</td><td>依頼先。範囲は契約で決める</td></tr><tr><td>向いている用途</td><td>集計、転記、自分用の通知</td><td>使っているサービス同士の連携</td><td>複数人が毎日使う道具、お客さんが触る画面</td></tr></tbody></table></div>
+<p>外注の15万円〜は目安の金額です。公式サイトにも料金目安として載っており、実際の額は頼む内容で変わります。</p>
+<h2 id="決める基準は3つ">決める基準は3つ</h2>
+<h3 id="1-止まったとき-手作業に戻せるか">1. 止まったとき、手作業に戻せるか</h3>
+<p>最初に考えるのは、便利さではなく止まった日のことです。</p>
+<p>売上の集計が止まっても、その日だけ手で計算すれば済みます。こういう仕事は自作に向いています。反対に、予約の受付や請求書の発行が止まると、お客さんに迷惑がかかります。直せる人が自分しかいない状態で動かすのは危険です。</p>
+<p>作る前に、「これが丸1日止まったら何が起きるか」を1行で書いてみてください。答えが「少し面倒」なら自作、「お客さんに謝る」なら外注を考える場面です。</p>
+<h3 id="2-上限の中に収まる量か">2. 上限の中に収まる量か</h3>
+<p>自作にも自動化サービスにも、使える量の上限があります。</p>
+<p>Google Apps Script は、スプレッドシートやGmailを自動で動かせる仕組みです。公式の割り当ての表では、gmail.comなどの一般向けアカウントの場合、メールの宛先は1日100件まで、自動実行の合計は1日90分までです。1回の実行は6分で止まります。毎朝の集計や、数十件の通知なら収まりやすい量です。数百人へのメール配信には向きません。</p>
+<p>Zapierの無料プランは月100タスクです。問い合わせ1件につき2つの処理を動かすと、50件で使い切る計算になります。有料は年払いで月19.99ドルからなので、1年で約240ドルです。</p>
+<p>まず1か月に何件あるかを数えてください。件数が分からないまま道具を選ぶと、月の途中で止まります。</p>
+<h3 id="3-減らせる時間で-元が取れるか">3. 減らせる時間で、元が取れるか</h3>
+<p>外注の費用は、減る時間と比べると判断しやすくなります。</p>
+<p>15万円の道具で、月に5時間の作業が減るとします。自分の1時間を2,000円と置くと、減るのは月1万円分です。15か月で元が取れる計算になります。月10時間減るなら7.5か月、月1時間なら75か月かかります。</p>
+<p>月1時間しか減らない作業に外注は合いません。自作するか、作業そのものをやめられないかを先に考えたほうが得です。</p>
+<h2 id="自作で足りる人の進め方">自作で足りる人の進め方</h2>
+<p>次の3つに当てはまるなら、外注せずに自作から始めてください。</p>
+<ul><li>使うのは自分だけ</li><li>元のデータがスプレッドシートにある</li><li>間違っていても、自分ですぐ気づける</li></ul>
+<p>進め方は、小さく区切るのがこつです。「請求の管理を全部自動にして」と頼むと、AIの答えは長くなり、どこが間違っているか分からなくなります。「この列の合計を、毎朝8時に自分へメールする」のように、1つの動きだけを頼みます。動いたら次を足します。</p>
+<p>試すときは、本物の顧客名簿を使わないでください。名前や電話番号を適当なものに置き換えた、10行ほどの表で十分です。元の表は必ず複製してから動かします。</p>
+<p>ChatGPTに頼んでも思った答えが返ってこない人は、<a href="../chatgpt-not-using-well/">ChatGPTを使いこなせない原因</a>も参考になります。頼み方を直すだけで進むことがあります。</p>
+<h2 id="外注したほうがよい人と-相談の前に書いておくこと">外注したほうがよい人と、相談の前に書いておくこと</h2>
+<p>従業員やお客さんが使う、個人情報を扱う、いくつものサービスをまたぐ。このどれかに当てはまるなら、外注を検討する価値があります。</p>
+<p>相談の前に、専門用語は要りません。次の4行だけ書いておきます。</p>
+<ul><li>今、誰が、何を、週に何分やっているか</li><li>使っているサービスの名前</li><li>自動にしたい所と、人が確かめたい所</li><li>出せる予算の上限</li></ul>
+<p>テックリンクスは、業務ツール・自動化・API連携を15万円〜（税込）の目安で受けており、「要件が固まっていなくてもOK」「ご予算に合わせた提案が可能」と案内しています。問い合わせの種別に個人事業主の選択肢もあります。自作では不安が残る道具を、いくらで作れるか聞いてみたい人に向く窓口です。</p>
+<div class="cta"><div class="cta-h">テックリンクス<span class="pr">PR</span></div><p class="cta-b">業務ツール・自動化・API連携・Webサイト制作の受託開発。料金目安は業務ツール・自動化・API連携15万円〜、Webサイト・LP制作10万円〜（いずれも税込・規模と内容で変動。2026年12月・もしもアフィリエイトの案件情報で確認）</p><p class="cta-f">要件が固まっていない段階から相談できる</p><a class="btn" href="https://af.moshimo.com/af/c/click?a_id=6025149&p_id=7947&pc_id=23034&pl_id=99195" target="_blank" rel="sponsored nofollow noopener">テックリンクスに開発の相談をする（公式サイト）</a></div>
+<p>費用の内訳や、見積もりを抑える方法は<a href="../gyomu-jidoka-gaichu-cost/">業務自動化を外注する費用の目安</a>にまとめました。</p>
+<h2 id="正直な短所">正直な短所</h2>
+<ul><li><strong>自作（Google Apps Script）</strong>：直せるのは自分だけです。半年後に仕様を忘れていると、直すのに作ったときより時間がかかることがあります。割り当ては予告なく変わる可能性がある、と公式ページに書かれています。</li><li><strong>自動化サービス（Zapier）</strong>：件数が増えると料金も上がります。料金はドルなので、円での支払額は為替で動きます。</li><li><strong>外注（テックリンクス）</strong>：会社概要によると、設立は2025年9月と新しい会社です。公式サイトのトップと会社概要のページでは、開発の実績を確認できませんでした。似た事例があるかは、相談のときに聞いておくと安心です。</li><li><strong>年末年始の返信</strong>：同社は2026年12月29日から2027年1月3日まで休業で、開発の相談への返信は1月4日以降になると案内しています。</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="プログラミングを知らなくても-AIで業務ツールを作れますか">プログラミングを知らなくても、AIで業務ツールを作れますか？</h3>
+<p>簡単な集計や通知なら、AIに書いてもらったコードを貼って動かせることがあります。ただし、エラーが出たときに画面の文をAIに渡し、直してもらう作業は自分で行います。その時間を取れない人は、自動化サービスか外注のほうが早く済みます。</p>
+<h3 id="自作した後で-外注に切り替えられますか">自作した後で、外注に切り替えられますか？</h3>
+<p>切り替えられます。自作で試した表や手順は、そのまま「何をしたいか」の説明に使えます。先に小さく作っておくと、外注する範囲をしぼりやすくなります。</p>
+<h3 id="既製品のサービスを契約するのとは-どう違いますか">既製品のサービスを契約するのとは、どう違いますか？</h3>
+<p>日報、予約、会計のように多くの会社が同じ形で使う仕事は、既製品のほうが安く早く始められます。たとえば日報なら<a href="../ai-daily-report-tool-compare/">AIで日報を分析するツールの比較</a>で、無料から使えるものも紹介しています。作るのは、既製品を2つ3つ見て合わなかった後で十分です。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>自分だけが使い、止まっても手作業に戻せるものは自作で足りる</li><li>サービス同士をつなぐだけなら自動化サービス。月の件数を先に数える</li><li>お客さんや従業員が毎日使うものは外注。減る時間で何か月で元が取れるかを計算してから相談する</li></ul></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../gyomu-jidoka-gaichu-cost/">業務自動化・API連携の外注費用はいくら？小さな会社の目安と抑え方</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../ai-business-tool-diy-vs-outsource/">AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準</a></li><li><a href="../gyomu-jidoka-gaichu-cost/">業務自動化・API連携の外注費用はいくら？小さな会社の目安と抑え方</a></li><li><a href="../yayoi-white-receipt-import/">やよいの白色申告オンライン スマホのレシート取り込み手順と注意点</a></li><li><a href="../houkago-day-billing-software-compare/">放課後等デイサービス 請求ソフト比較 小規模な事業所の料金</a></li><li><a href="../kobetsu-shien-keikaku-ai-software/">個別支援計画のAI作成ソフト 放デイ・児発が無料体験で見る所</a></li><li><a href="../yayoi-blue-opening-cost-entry/">やよいの青色申告オンライン 開業費の登録と償却 0円にする方法</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
