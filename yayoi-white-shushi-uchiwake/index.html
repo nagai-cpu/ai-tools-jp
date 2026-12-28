@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ｜AIツール実用ガイド</title>
+<meta name="description" content="やよいの白色申告オンラインで収支内訳書を作る手順を弥生公式で確認。Step1を飛ばせない理由、在庫と家事按分を入れる場所、作った後に直すときの注意点をまとめました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-shushi-uchiwake/">
+<meta property="og:title" content="やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ｜AIツール実用ガイド">
+<meta property="og:description" content="やよいの白色申告オンラインで収支内訳書を作る手順を弥生公式で確認。Step1を飛ばせない理由、在庫と家事按分を入れる場所、作った後に直すときの注意点をまとめました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ", "description": "やよいの白色申告オンラインで収支内訳書を作る手順を弥生公式で確認。Step1を飛ばせない理由、在庫と家事按分を入れる場所、作った後に直すときの注意点をまとめました。", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-shushi-uchiwake/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ</h1><p class="meta">2026-12-29 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、収支内訳書は<strong>帳簿への入力が終わっていれば、質問に答えていくだけで作れます</strong>。場所はメニューの［確定申告］にある「Step2 収支内訳書の作成」です。迷いやすいのは画面の操作より、<strong>年末の在庫と家事按分の割合を先に決めていないこと</strong>です。この2つを紙に書き出してから始めると、途中で止まらずに済みます。</p>
+<div class="cta"><div class="cta-h">やよいの白色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">白色申告の帳簿づけと申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">フリープランはすべての機能がずっと無料（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhiteshushiuchiwake" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンラインのフリープラン（ずっと無料）を公式サイトで見る</a></div>
+<h2 id="収支内訳書とは何か">収支内訳書とは何か</h2>
+<p>1年間の売上と経費をまとめて、いくら残ったかを示す書類です。国税庁は、白色申告の人が確定申告書を出すときに、収入と経費の内容を書いた書類（収支内訳書など）を付ける必要があると説明しています。確定申告書だけを出しても足りません。</p>
+<h2 id="全体の流れと-収支内訳書の位置">全体の流れと、収支内訳書の位置</h2>
+<p>2026年12月29日に、<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhiteshushiuchiwake" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンライン</a>の公式サイトとサポートページで確認しました。</p>
+<div class="tw"><table><thead><tr><th>順番</th><th>やること</th><th>先に用意するもの</th></tr></thead><tbody><tr><td>Step1 減価償却費の計算</td><td>登録した固定資産を確かめて［完了］を押す</td><td>高額な備品の購入日と金額</td></tr><tr><td>Step2 収支内訳書の作成</td><td>質問に答えて①から⑧まで進む</td><td>年末の在庫、家事按分の割合、取引先の情報</td></tr><tr><td>Step3 確定申告書の作成</td><td>収支内訳書をもとに所得税を計算する</td><td>控除の証明書など</td></tr><tr><td>Step4 電子申告（e-Tax）</td><td>作った書類を送る</td><td>マイナンバーカードなど</td></tr></tbody></table></div>
+<p>印刷して郵送や持参で出す設定にすると、Step4は表示されません。</p>
+<h2 id="始める前の準備3つ">始める前の準備3つ</h2>
+<h3 id="1-12月31日時点の在庫を数える">1. 12月31日時点の在庫を数える</h3>
+<p>商品や材料を仕入れている人は、年末に残っている分の金額が要ります。1月に入って売ったり使ったりすると、後から数えるのが難しくなります。<strong>年内か年明けすぐに、品名・数・仕入れた値段をメモしておく</strong>のが安全です。</p>
+<p>在庫の無い仕事なら、この準備は要りません。</p>
+<h3 id="2-家事按分の割合を決める">2. 家事按分の割合を決める</h3>
+<p>自宅の家賃や電気代、スマートフォン代を仕事にも使っている人は、仕事で使った割合を決めます。面積や使った時間など、説明できる決め方を1つ選んで残しておきます。</p>
+<h3 id="3-入力漏れを探す">3. 入力漏れを探す</h3>
+<p>12月の売上で、入金が1月になるものを確かめます。レシートが残っている人は、<a href="../yayoi-white-receipt-import/">スマホでのレシート取り込み手順</a>で先に片付けます。</p>
+<h2 id="収支内訳書を作る手順">収支内訳書を作る手順</h2>
+<ol><li>メニューの［確定申告］を押す</li><li>申告する年と、申告の方法を選ぶ</li><li>「Step1 減価償却費の計算」を開き、［完了］を押す</li><li>「Step2 収支内訳書の作成」の［開始］を押す</li><li>①から順に、質問に答えていく</li><li>［最終確認］で［完了］を押す</li><li>できた収支内訳書をダウンロードして、中身を見る</li></ol>
+<p><strong>Step1は、固定資産が無い人も飛ばせません。</strong> 弥生のサポートページは、計算が必要ないことを確定するために、必ず手順に従うよう案内しています。何も無ければ、［完了］を押すだけです。</p>
+<p>分からない言葉が出たら、項目の横の「？」を押すと説明が出ます。途中で保存もできるので、1日で終わらせなくても大丈夫です。</p>
+<div class="cta"><div class="cta-h">やよいの白色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">白色申告の帳簿づけと申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">フリープランはすべての機能がずっと無料（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhiteshushiuchiwake" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンラインのフリープラン（ずっと無料）を公式サイトで見る</a></div>
+<h2 id="入れる場所を間違えやすい3つ">入れる場所を間違えやすい3つ</h2>
+<h3 id="1-在庫は-ふだんの取引入力に入れない">1. 在庫は、ふだんの取引入力に入れない</h3>
+<p>［売上・仕入］の画面で、年の初めと終わりの在庫の金額を入れます。すると売上原価が自動で計算され、必要な仕訳も登録されます。［かんたん取引入力］では入力しない、とサポートページに明記されています。両方に入れると、数字がずれます。</p>
+<h3 id="2-家事按分する支払いは-全額を入力しておく">2. 家事按分する支払いは、全額を入力しておく</h3>
+<p>ふだんの入力では、家賃や電気代を<strong>支払った全額</strong>で入れます。仕事の割合は、Step2の画面で設定します。先に自分で半分にして入力し、Step2でも50%にすると、経費が4分の1になってしまいます。</p>
+<p>設定する場所は費目で分かれています。</p>
+<ul><li>電気代や通信費など：［家事按分］の画面</li><li>家賃（地代家賃）、借入金の利子、税理士への報酬：［その他の経費］の画面</li><li>車やパソコンなどの減価償却費：［固定資産の登録］の画面</li></ul>
+<h3 id="3-減価償却費を手で入れない">3. 減価償却費を手で入れない</h3>
+<p>Step1を終えると、減価償却費は自動で登録されます。前の年までのくせで手入力していると、同じ経費が2回入ります。見つけたら、手で入れたほうを消します。</p>
+<h2 id="作った後に直すとき">作った後に直すとき</h2>
+<p>収支内訳書は、何度でも作り直せます。直したいところのワークフローを押せば、そこから再開できます。</p>
+<p>気をつけたいのは、<strong>作った後にふだんの取引を直した場合</strong>です。画面にエラーを知らせる通知とアイコンが出ます。アイコンの付いた画面を開いて変わった金額を確かめ、もう一度［完了］まで進めてください。取引だけ直して終わると、前の数字のまま残ります。</p>
+<h2 id="自分で作るか-人に頼むか">自分で作るか、人に頼むか</h2>
+<p>判断の軸は3つです。</p>
+<ul><li><strong>取引の種類</strong>：売上と経費が中心で、在庫や固定資産が少ないなら、自分で作りやすい形です</li><li><strong>不動産の収入があるか</strong>：事業と不動産の両方の所得がある人は、「一般用」と「不動産所得用」の2種類が必要です。手間が増えます</li><li><strong>消費税の申告があるか</strong>：インボイスの登録をした人は、Step2の中で消費税の設定も行います。2割特例の選び方は<a href="../yayoi-blue-invoice-20percent/">やよいの青色申告オンラインで2割特例を使う手順</a>にまとめました。画面の進み方は白色でもほぼ同じです</li></ul>
+<p>税金の判断に迷うことは、ソフトではなく税務署か税理士に確かめてください。</p>
+<h2 id="正直な短所">正直な短所</h2>
+<ul><li><strong>入力がたまっていると、すぐには作れない。</strong> 1年分の帳簿ができて、初めて使える機能です</li><li><strong>無料のフリープランは、人に聞けない。</strong> すべての機能を使えますが、サポートはWebFAQだけです。2月や3月に詰まりそうな人は、電話やチャットで操作を聞けるベーシックプランも候補になります。違いは<a href="../yayoi-white-free-plan/">フリープランはどこまで無料か</a>で確認できます</li><li><strong>パソコンが要る。</strong> 収支内訳書はスマートフォンの申告アプリでは作れません</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="赤字でも収支内訳書は必要ですか">赤字でも収支内訳書は必要ですか？</h3>
+<p>確定申告書を出すなら、赤字の年でも収入と経費の内容を書いた書類を付けます。国税庁の説明では、金額による例外は見当たりませんでした。</p>
+<h3 id="フリープランでも最後まで作れますか">フリープランでも最後まで作れますか？</h3>
+<p>作れます。弥生の公式ページは、3つのプランで使える機能はすべて同じだと説明しています。違うのはサポートの内容です。</p>
+<h3 id="いつまでに出せばよいですか">いつまでに出せばよいですか？</h3>
+<p>所得税の確定申告は、翌年の2月16日から3月15日までと定められています。2026年分は、2027年3月15日が期限です。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>年末の在庫、家事按分の割合、入力漏れの3つを先に片付ける</li><li>Step1は固定資産が無くても［完了］を押す。在庫と家事按分はStep2で入れる</li><li>作った後に取引を直したら、Step2をもう一度［完了］まで進める</li></ul></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../yayoi-white-receipt-import/">やよいの白色申告オンライン スマホのレシート取り込み手順と注意点</a></li><li><a href="../yayoi-white-to-blue-switch/">やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点</a></li><li><a href="../kakutei-software-free-compare/">確定申告ソフト 無料で使うなら白色か青色か｜個人事業主の比較と選び方</a></li><li><a href="../yayoi-white-free-plan/">やよいの白色申告オンライン フリープランはどこまで無料か</a></li><li><a href="../freelance-benefits-compare/">フリーランスの福利厚生サービス比較｜優待・賠償保険・年額で3つを選ぶ</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../socialdog-instagram-schedule/">SocialDogでInstagramの予約投稿を設定する手順｜無料は10件まで</a></li><li><a href="../yayoi-blue-invoice-20percent/">やよいの青色申告オンライン 2割特例の選び方｜消費税申告の手順</a></li><li><a href="../yayoi-white-shushi-uchiwake/">やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ</a></li><li><a href="../ai-business-tool-diy-vs-outsource/">AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準</a></li><li><a href="../gyomu-jidoka-gaichu-cost/">業務自動化・API連携の外注費用はいくら？小さな会社の目安と抑え方</a></li><li><a href="../yayoi-white-receipt-import/">やよいの白色申告オンライン スマホのレシート取り込み手順と注意点</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
