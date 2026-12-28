@@ -166,7 +166,7 @@
 - [Chatwork AIの要約は学習される？法人が見る送信先と保持30日](https://nagai-cpu.github.io/ai-tools-jp/chatwork-ai-training/): Chatwork AIの要約や下書きが学習に使われるかを規約とヘルプで確認。送信先のLLM事業者、生成結果の保持30日、利用禁止のプラン差、会議音声の扱いまで法人向けに整理。
 - [HubSpotの通話文字起こしはAI学習に使われる？規約と設定の確認点3つ](https://nagai-cpu.github.io/ai-tools-jp/hubspot-call-transcription-training/): HubSpotで商談の通話を録音・文字起こしする営業責任者向け。顧客規約と公式ヘルプを読み、学習に関わる3つの設定と、止めても残るものをNottaの条件と並べて整理しました。
 - [NottaとNotionの連携で議事録を自動同期｜無料は手動、自動はビジネス以上](https://nagai-cpu.github.io/ai-tools-jp/notta-notion-integration/): NottaからNotionへ議事録を送りたい人向け。手動・自動化ルール・Zapierの対象プラン、設定手順、同期される項目、音声が送れない点を公式ヘルプで整理しました。
-- [文字起こしの端末内処理とオフラインAI｜機密で確かめるNottaの条件](https://nagai-cpu.github.io/ai-tools-jp/on-device-offline-transcription/): 機密の録音を端末内やオフラインで文字起こししたい人向け。Nottaのプライバシーモードの通信・要約・保存の条件を公式で読み、ScribeAssistやWhisperと比べました。
+- [Nottaのプライバシーモードはオフラインで使える？条件と対象プランを確認](https://nagai-cpu.github.io/ai-tools-jp/on-device-offline-transcription/): Nottaのプライバシーモードをオフラインで使う条件を知りたい人向け。通信・要約・保存の扱いと対象プランを公式で読み、ScribeAssistやWhisperと比べました。
 - [取引先のAI議事録ボットを断る社内ルール｜Zoom・Teams・Meetの制御](https://nagai-cpu.github.io/ai-tools-jp/other-party-ai-notetaker-refuse/): 取引先のAI議事録ボットを断りたい企業向け。Zoom・Teams・Meetの公式ヘルプで主催者の制御を比べ、相手主催の場合の断り方と社内ルールの書き方を整理しました。
 - [学校のいじめ聞き取りを録音しAI文字起こしする前に｜個人情報と記録の3点](https://nagai-cpu.github.io/ai-tools-jp/school-bullying-hearing-recording/): いじめの聞き取りを録音しAIで文字にしたい教員・管理職向け。いじめ防止対策推進法と文科省の重大事態ガイドラインから、同意の説明、保存年限、預け先とNottaの条件を整理しました。
 - [文字起こしツールの業務委託契約、条項の確認点｜再委託・学習・削除](https://nagai-cpu.github.io/ai-tools-jp/transcription-outsourcing-contract-clause/): 議事録や文字起こしの業務委託で、受託者がAIツールを使う場合に契約書へ何を書くか。民法と個人情報保護委員会の資料、Nottaの公開条件を6つの条項で突き合わせました。
