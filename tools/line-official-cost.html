@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LINE公式アカウントの料金計算機｜友だちの人数と配信回数から月額を出す｜AIツール実用ガイド</title>
+<meta name="description" content="LINE公式アカウントの月額を、友だちの人数と月の配信回数から計算します。無料の200通で足りるか、ライトとスタンダードのどちらが安いか、追加メッセージ料金も公式の税別価格で出します。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/tools/line-official-cost.html">
+<meta property="og:title" content="LINE公式アカウントの料金計算機">
+<meta property="og:description" content="友だちの人数と月の配信回数を入れると、足りるプランと1か月の支払いが出ます。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"LINE公式アカウントの料金計算機","url":"https://nagai-cpu.github.io/ai-tools-jp/tools/line-official-cost.html","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"dateModified":"2026-12-30"}</script>
+<style>
+:root{
+--bg:#ffffff;--panel:#ffffff;--soft:#f6f8fa;--fg:#1a1d21;--muted:#5c6570;
+--line:#e4e7eb;--accent:#0f6fd6;--accent-fg:#ffffff;
+--ok:#2f6b4f;--ok-soft:#e8f2ec;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--no:#6b7280;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--panel:#15181d;--soft:#1b1f24;--fg:#e8eaed;--muted:#9aa4b0;
+--line:#2a2f35;--accent:#63a9ee;--accent-fg:#0b1116;
+--ok:#69ae87;--ok-soft:#13211a;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+--no:#8b95a1;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--panel:#15181d;--soft:#1b1f24;--fg:#e8eaed;--muted:#9aa4b0;
+--line:#2a2f35;--accent:#63a9ee;--accent-fg:#0b1116;
+--ok:#69ae87;--ok-soft:#13211a;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+--no:#8b95a1;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.8;font-size:16.5px;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-variant-numeric:tabular-nums;overflow-x:hidden}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem;text-wrap:balance}
+.lead{color:var(--muted);font-size:.95rem;margin-bottom:1.6rem}
+h2{font-size:1.2rem;margin:2.4rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+p{margin:0 0 1.05rem}
+a{color:var(--accent)}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+form{background:var(--soft);border:1px solid var(--line);border-radius:11px;
+padding:1.2rem 1.15rem;display:flex;flex-direction:column;gap:1.3rem}
+fieldset{border:0;display:flex;flex-direction:column;gap:.45rem}
+legend{font-weight:700;font-size:.92rem;margin-bottom:.45rem}
+.opt{display:flex;align-items:flex-start;gap:.55rem;background:var(--panel);border:1px solid var(--line);
+border-radius:8px;padding:.6rem .75rem;cursor:pointer;font-size:.93rem;line-height:1.6}
+.opt input{margin-top:.32rem;accent-color:var(--accent);flex:none}
+.opt:has(input:checked){border-color:var(--accent)}
+.hint{font-size:.78rem;color:var(--muted);line-height:1.6}
+#out{margin-top:1.9rem}
+.verdict{border:1px solid var(--line);border-left:4px solid var(--accent);
+background:var(--panel);border-radius:0 9px 9px 0;padding:1.05rem 1.15rem;margin-bottom:1.3rem}
+.verdict h3{font-size:1.05rem;margin-bottom:.4rem}
+.verdict .sub{font-size:.88rem;color:var(--muted)}
+.card{border:1px solid var(--line);border-radius:10px;padding:.95rem 1.05rem;margin-bottom:.8rem;background:var(--panel)}
+.card h4{font-size:1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.35rem}
+.badge{font-size:.72rem;font-weight:700;border-radius:4px;padding:.08rem .45rem;border:1px solid currentColor;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-soft)}
+.b-cond{color:var(--warn);background:var(--warn-bg)}
+.b-no{color:var(--no)}
+.card.no{opacity:.72}
+.card .why{font-size:.88rem;margin-bottom:.45rem}
+.card blockquote{border-left:3px solid var(--line);padding:.1rem 0 .1rem .8rem;color:var(--muted);font-size:.83rem;margin:0 0 .4rem}
+.card .src{font-size:.75rem;color:var(--muted)}
+.card .src a{color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.93rem;padding:.6rem 1.15rem;border-radius:7px;margin-top:.3rem}
+.ctabox{border:1px solid var(--line);border-radius:11px;padding:1rem 1.1rem;margin:1.4rem 0;background:var(--soft)}
+.ctabox .h{font-weight:700;display:flex;align-items:center;gap:.5rem;margin-bottom:.35rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:.05rem .3rem;background:var(--bg)}
+.ctabox p{font-size:.88rem;color:var(--muted);margin-bottom:.6rem}
+.note{font-size:.88rem;line-height:1.85}
+.note li{margin:0 0 .5rem 1.2rem}
+.small{font-size:.8rem;color:var(--muted)}
+footer.site{margin-top:3.5rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+@media(max-width:600px){body{font-size:16px}h1{font-size:1.42rem}}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field label{font-weight:700;font-size:.92rem}
+.row{display:flex;align-items:center;gap:.6rem}
+input[type=number],select{flex:1;min-width:0;font:inherit;font-size:1.05rem;padding:.55rem .7rem;
+border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--fg)}
+input[type=number]:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.unit{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.tw{overflow-x:auto;margin:0 0 1.3rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:30rem;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+td.n{white-space:nowrap}
+tr.pick td{background:var(--ok-soft);font-weight:600}
+h3.h3{font-size:1.02rem;margin:1.6rem 0 .7rem}
+.verdict.free{border-left-color:var(--ok)}
+.verdict.free h3{color:var(--ok)}
+.chk{display:flex;align-items:flex-start;gap:.55rem;font-size:.93rem;line-height:1.6;cursor:pointer}
+td.why{min-width:11rem}
+.chk input{margin-top:.32rem;accent-color:var(--accent);flex:none}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+
+<div class="wrap">
+<h1>LINE公式アカウントの料金計算機</h1>
+<p class="lead">友だちの人数と、月に何回配信するかを入れると、コミュニケーション（無料）・ライト・スタンダードのどれで足りるかと、1か月の支払い（税別）が出ます。</p>
+
+<div class="pr-note">このページにはアフィリエイト広告（PR）を含みます。判定は公式ページの通数と税別価格だけで決めていて、報酬額で結果を変えることはしていません。入力した数字はブラウザの中で計算し、どこにも送信しません。</div>
+
+<form id="f" autocomplete="off">
+  <div class="field">
+    <label for="fr">1回の配信で送る友だちの人数</label>
+    <div class="row"><input id="fr" type="number" min="0" max="1000000" step="1" value="300" inputmode="numeric"><span class="unit">人</span></div>
+    <span class="hint">絞り込んで配信するときは、実際に送る人数を入れてください。</span>
+  </div>
+  <div class="field">
+    <label for="tm">1か月に配信する回数</label>
+    <div class="row"><input id="tm" type="number" min="0" max="200" step="1" value="4" inputmode="numeric"><span class="unit">回 / 月</span></div>
+    <span class="hint">吹き出しは3つまでなら1回と数えます。チャットの返信と自動応答メッセージは入れないでください。</span>
+  </div>
+  <fieldset>
+    <legend>オプション</legend>
+    <label class="chk"><input type="checkbox" id="pro"><span>チャットProオプションを付ける（月3,000円・税別）</span></label>
+  </fieldset>
+</form>
+
+<div id="out" aria-live="polite"></div>
+
+<h2>この計算機の使い方と計算の前提</h2>
+<p class="note">
+LINE公式アカウントの通数は、「メッセージを送った回数」×「送った友だちの数」で数えます。300人に月4回送ると1,200通です。1回に送れる吹き出しは最大3つで、3つ並べても1人につき1通と数えます。チャットの送受信や自動応答メッセージは、通数に入りません。
+</p>
+<p class="note">
+無料で送れるのは、コミュニケーションプランが月200通、ライトプランが月5,000通、スタンダードプランが月30,000通です。上限を超えて送れるのはスタンダードだけで、超えた分には追加メッセージ料金がかかります。2026年10月1日の改定後の単価は、追加分の20万通までが1通3円、それを超えた分が1通2.5円です。この計算機は、入れた通数を送り切れるプランだけを比べて、いちばん安いものを選びます。
+</p>
+<p class="note">
+金額はすべて税別です。月の途中で上のプランに変えるときの差額や、アプリの中で買う場合の価格は計算に入れていません。配信ツールを別に契約する場合は、その料金も加わります。
+</p>
+
+<h2>出典（2026年12月30日に公式ページで確認）</h2>
+<ul class="note small">
+<li>LINEヤフー for Business「LINE公式アカウントの料金プラン」（各プランの月額と無料メッセージ通数、通数の数え方、チャットProオプション 月3,000円）：<a href="https://www.lycbiz.com/jp/service/line-official-account/plan/" target="_blank" rel="noopener">lycbiz.com</a></li>
+<li>LINEヤフー for Business「追加メッセージ料金改定のお知らせ」（2026年10月1日改定。20万通まで1通3円、超えた分は1通2.5円）：<a href="https://www.lycbiz.com/jp/news/line-official-account/20261001/" target="_blank" rel="noopener">lycbiz.com</a></li>
+</ul>
+
+<h2>関連する記事とツール</h2>
+<p class="note">
+・<a href="../lai-line-ai-pricing/">Laiの料金プランの選び方｜LINE側の料金を足した月額で比べる</a><br>
+・<a href="../line-official-ai-tool-compare/">LINE公式アカウントのAI自動応答ツール比較</a><br>
+・<a href="../sns-scheduling-tool-free-compare/">SNS予約投稿ツールの無料プラン比較</a><br>
+・<a href="catchy-plan.html">Catchyのプラン選び計算機</a>（配信文をAIで作る人向け）
+</p>
+</div>
+
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="transcription-cost.html">文字起こしコスト計算機</a></p>
+</div></footer>
+
+<script>
+(function(){
+  var AFF = "https://af.moshimo.com/af/c/click?a_id=5904266&p_id=7830&pc_id=22708&pl_id=97526";
+  // LINEヤフー for Business 料金プラン・2026-10-01改定のお知らせ（2026-12-30確認）。金額は税別。
+  var PLANS = [
+    {n:"コミュニケーション", yen:0, free:200, extra:false},
+    {n:"ライト", yen:5000, free:5000, extra:false},
+    {n:"スタンダード", yen:15000, free:30000, extra:true}
+  ];
+  var PRO = 3000;
+  var num = function(id){ var v = Number(document.getElementById(id).value); return isFinite(v) && v >= 0 ? Math.floor(v) : 0; };
+  var fmt = function(n){ return Math.round(n).toLocaleString("ja-JP"); };
+  var yen = function(n){ return fmt(n) + "円"; };
+  var extraCost = function(n){ return Math.min(n, 200000) * 3 + Math.max(n - 200000, 0) * 2.5; };
+
+  function render(){
+    var fr = num("fr"), tm = num("tm"), need = fr * tm;
+    var opt = document.getElementById("pro").checked ? PRO : 0;
+    var rows = PLANS.map(function(p){
+      var over = Math.max(need - p.free, 0), ok = over === 0 || p.extra;
+      return {p:p, over:over, ok:ok, add:ok ? extraCost(over) : 0, cost:p.yen + (ok ? extraCost(over) : 0) + opt};
+    });
+    var pick = null;
+    rows.forEach(function(r){ if (r.ok && (!pick || r.cost < pick.cost)) pick = r; });
+    var optTxt = opt ? "（チャットProオプション3,000円を含む）" : "";
+    var max = fr > 0 ? Math.floor(pick.p.free / fr) : 0;
+    var h = "";
+    if (pick.p.yen === 0) {
+      h += '<div class="verdict free"><h3>無料のコミュニケーションプランで足ります。1か月' + yen(pick.cost) + optTxt + 'です</h3>'
+         + '<p class="sub">1か月に送るのは' + fmt(need) + '通で、無料の200通に収まります。' + (fr > 0 ? 'この人数なら月' + max + '回まで送れます。' : '') + '</p></div>';
+    } else {
+      h += '<div class="verdict"><h3>' + pick.p.n + 'プランで、1か月' + yen(pick.cost) + '（税別）です</h3>'
+         + '<p class="sub">1か月に送るのは' + fmt(need) + '通です。' + optTxt
+         + (pick.add ? '無料の' + fmt(pick.p.free) + '通を' + fmt(pick.over) + '通超えるので、追加メッセージ料金が' + yen(pick.add) + 'かかります。'
+                     : 'この人数なら、追加料金なしで月' + max + '回まで送れます。');
+      if (pick.p.yen === 5000 && fr > 0 && fr <= 200) h += '月' + Math.floor(200 / fr) + '回までに減らすと、無料プランに収まります。';
+      if (pick.p.yen === 15000 && fr > 0 && fr <= 5000) h += '月' + Math.floor(5000 / fr) + '回までに減らすと、ライトプラン（月5,000円）に収まります。';
+      h += '</p></div>';
+    }
+    h += '<h3 class="h3">プランごとの判定（' + fmt(fr) + '人×' + fmt(tm) + '回＝' + fmt(need) + '通）</h3>'
+       + '<div class="tw"><table><thead><tr><th>プラン</th><th>無料で送れる通数</th><th>1か月の支払い（税別）</th><th>判定</th></tr></thead><tbody>';
+    rows.forEach(function(r){
+      h += '<tr' + (r === pick ? ' class="pick"' : '') + '><td>' + r.p.n + '</td><td class="n">' + fmt(r.p.free) + '通</td>'
+         + '<td class="n">' + (r.ok ? yen(r.cost) : '—') + '</td><td class="why">'
+         + (r.ok ? (r.add ? '足りる（追加' + fmt(r.over) + '通・' + yen(r.add) + '）' : '足りる') : fmt(r.over) + '通足りない。追加の配信はできない') + '</td></tr>';
+    });
+    h += '</tbody></table></div>';
+    if (pick.p.yen === 0) {
+      h += '<p class="note">この条件なら、有料プランも配信ツールも急いで契約する必要はありません。友だちが増えて200通を超えそうになったら、もう一度計算してください。</p>';
+    } else {
+      h += '<div class="ctabox"><div class="h">Lai（LINE運用ツール）<span class="pr">PR</span></div>'
+         + '<p>配信文やシナリオの下書きをAIに任せたい人向けのツールです。料金は上の金額とは別にかかります。配信を月に数回、自分で書けているなら、LINE公式アカウントの管理画面だけで足ります。</p>'
+         + '<a class="btn" href="' + AFF + '" target="_blank" rel="sponsored nofollow noopener">Laiの公式サイトで料金を確認する</a></div>';
+    }
+    document.getElementById("out").innerHTML = h;
+  }
+  document.getElementById("f").addEventListener("input", render);
+  document.getElementById("f").addEventListener("change", render);
+  render();
+})();
+</script>
+</body>
+</html>
