@@ -11,6 +11,8 @@
 
 ## 記事
 
+- [簡易課税と3割特例はどっちが得？個人事業主の2027年分を業種別に比較](https://nagai-cpu.github.io/ai-tools-jp/kani-kazei-vs-3wari/): 2027年分の消費税で、簡易課税と3割特例のどちらが少なく済むかを業種別に比較。卸売・小売は簡易課税、サービス業は3割特例が目安。届出の期限も国税庁の資料で確認しました。
+- [SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件](https://nagai-cpu.github.io/ai-tools-jp/socialdog-threads-schedule/): SocialDogでThreadsを連携し、予約投稿するまでの手順を公式ヘルプで確認。500文字の上限、連投の予約、60日の連携期限、Androidで連携できないときの直し方も整理しました。
 - [SocialDogでInstagramの予約投稿を設定する手順｜無料は10件まで](https://nagai-cpu.github.io/ai-tools-jp/socialdog-instagram-schedule/): SocialDogでInstagramを連携し、予約投稿するまでの手順を公式ヘルプで確認。個人事業主が迷うログイン方法の選び方、画像と動画の条件、投稿されない原因も整理しました。
 - [やよいの青色申告オンライン 2割特例の選び方｜消費税申告の手順](https://nagai-cpu.github.io/ai-tools-jp/yayoi-blue-invoice-20percent/): やよいの青色申告オンラインで2割特例を使って消費税申告書を作る手順を公式で確認。選択肢が出ない原因、2026年分が最後になる点、来年からの3割特例も国税庁の資料で整理しました。
 - [やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ](https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-shushi-uchiwake/): やよいの白色申告オンラインで収支内訳書を作る手順を弥生公式で確認。Step1を飛ばせない理由、在庫と家事按分を入れる場所、作った後に直すときの注意点をまとめました。

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件｜AIツール実用ガイド</title>
+<meta name="description" content="SocialDogでThreadsを連携し、予約投稿するまでの手順を公式ヘルプで確認。500文字の上限、連投の予約、60日の連携期限、Androidで連携できないときの直し方も整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/socialdog-threads-schedule/">
+<meta property="og:title" content="SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件｜AIツール実用ガイド">
+<meta property="og:description" content="SocialDogでThreadsを連携し、予約投稿するまでの手順を公式ヘルプで確認。500文字の上限、連投の予約、60日の連携期限、Androidで連携できないときの直し方も整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件", "description": "SocialDogでThreadsを連携し、予約投稿するまでの手順を公式ヘルプで確認。500文字の上限、連投の予約、60日の連携期限、Androidで連携できないときの直し方も整理しました。", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/socialdog-threads-schedule/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件</h1><p class="meta">2026-12-30 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、SocialDogでThreadsを予約するには、<strong>「SNSアカウント」からThreadsを連携し、投稿を書いて「投稿を予約」を選ぶ</strong>だけです。無料のFreeプランでも使え、同時に予約しておけるのは10件までです。ただし、<strong>Threadsだけを使っていて、数週間先まで置ければ足りる人は、Threads本体の予約機能で間に合います</strong>。SocialDogが役に立つのは、XやInstagramと一緒に出したい人です。</p>
+<div class="cta"><div class="cta-h">SocialDog<span class="pr">PR</span></div><p class="cta-b">X・Instagramなどの予約投稿・フォロワー管理・分析をまとめて行える国産のSNS運用ツール</p><p class="cta-f">Freeプランあり（有料プランは7日間無料トライアル）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGS19+7SF7H6+3VAG+5YRHE&amp;id1=socialdogthreadsschedule" target="_blank" rel="sponsored nofollow noopener">SocialDogのFreeプランを公式サイトで見る</a></div>
+<h2 id="Threads本体の予約とSocialDogの違い">Threads本体の予約とSocialDogの違い</h2>
+<p>2026年12月30日に、<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BGS19+7SF7H6+3VAG+5YRHE&amp;id1=socialdogthreadsschedule" target="_blank" rel="sponsored nofollow noopener">SocialDog</a>の公式ヘルプと料金ページで確認しました。Threads本体の欄は、予約機能の提供開始を伝えた報道（ゴリミー）の内容です。</p>
+<div class="tw"><table><thead><tr><th>比べる点</th><th>Threads本体の予約</th><th>SocialDog（Freeプラン）</th></tr></thead><tbody><tr><td>費用</td><td>0円</td><td>0円</td></tr><tr><td>どこまで先に置けるか</td><td>最大75日先</td><td>最長1年6か月先</td></tr><tr><td>同時に置ける数</td><td>報道に記載なし</td><td>10件</td></tr><tr><td>連投（スレッド形式）</td><td>報道に記載なし</td><td>予約できる。同時に1件まで</td></tr><tr><td>XやInstagramへの同時予約</td><td>できるという記載なし</td><td>できる。連携は合計2アカウントまで</td></tr><tr><td>向いている人</td><td>Threadsだけで発信している人</td><td>2つのSNSに同じ告知を出す個人・小さな店</td></tr></tbody></table></div>
+<p>Freeプランで連携できるSNSアカウントは合計2つです。ThreadsとInstagram、ThreadsとX、という組み合わせで使えます。3つとも管理したいときは、Professional（年額払いで月4,980円・税抜）からになります。</p>
+<h2 id="手順1-Threadsを連携する">手順1：Threadsを連携する</h2>
+<ol><li>SocialDogの画面左下のチームアイコンから「SNSアカウント」を開く</li><li>「SNSアカウントを連携」を押し、「Threadsアカウント」を選ぶ</li><li>Threadsのログイン画面で、連携したいアカウントにログインする</li><li>認証画面の内容を読み、「（ユーザー名）として続行」を押す</li></ol>
+<p>Instagramのときのような、プロアカウントへの切り替えの案内は、Threadsの連携ページにはありませんでした。スマートフォンで連携したときは、SocialDogの画面に戻ってページを再読み込みします。</p>
+<h3 id="Androidで連携できないとき">Androidで連携できないとき</h3>
+<p>Androidでは、途中でThreadsアプリが開いてしまい、連携が進まないことがあります。公式ヘルプは、パソコンかiPhone・iPadから試すよう案内しています。</p>
+<p>Androidしか手元にないなら、設定の「アプリ」から「Threads」→「デフォルトで開く」と進み、リンクの設定を「開かない」か「ブラウザ内」に変えてから、もう一度試します。</p>
+<h2 id="手順2-投稿を予約する">手順2：投稿を予約する</h2>
+<ol><li>メニューの「投稿」ボタンを押す</li><li>投稿先にThreadsのアカウントを選び、文章と画像を入れる</li><li>日時を指定し、「▼」から「投稿を予約」を選んでボタンを押す</li></ol>
+<p>毎週同じ曜日に出すなら、先に曜日と時間だけを登録する「予約枠」が便利です。予約枠はThreadsにも対応しています。作り方は<a href="../socialdog-scheduled-post-setup/">SocialDogでXの予約投稿を設定する手順</a>で説明しました。</p>
+<h3 id="連投を予約するときは-共通-タブを使わない">連投を予約するときは「共通」タブを使わない</h3>
+<p>長い話を分けて出したいときは、文章の入力欄の右下にある「＋」を押すと、続きの投稿を足せます。1件の予約に足せるのは最大50件です。</p>
+<p>迷いやすいのが作る場所です。投稿先を2つ以上選ぶと「共通」タブが出ますが、<strong>連投はこのタブでは作れません</strong>。Threadsのアカウントのタブを開いてから「＋」を押します。連投の途中だけ時間をずらすこともできません。</p>
+<div class="cta"><div class="cta-h">SocialDog<span class="pr">PR</span></div><p class="cta-b">X・Instagramなどの予約投稿・フォロワー管理・分析をまとめて行える国産のSNS運用ツール</p><p class="cta-f">Freeプランあり（有料プランは7日間無料トライアル）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGS19+7SF7H6+3VAG+5YRHE&amp;id1=socialdogthreadsschedule" target="_blank" rel="sponsored nofollow noopener">SocialDogのFreeプランを公式サイトで見る</a></div>
+<h2 id="予約の前に確かめる文字数と画像の条件">予約の前に確かめる文字数と画像の条件</h2>
+<div class="tw"><table><thead><tr><th>種類</th><th>SocialDogで投稿できる条件</th></tr></thead><tbody><tr><td>文章</td><td>最大500文字</td></tr><tr><td>画像</td><td>JPEGかPNG・1枚8MBまで・1投稿に最大20枚</td></tr><tr><td>動画</td><td>MOVかMP4・1GBまで・最大300秒</td></tr><tr><td>1日の投稿数</td><td>250件まで</td></tr></tbody></table></div>
+<p>InstagramやXと一緒に出す人が引っかかりやすいのは、文章の長さです。Instagramのフィードは2,200文字まで書けますが、Threadsは500文字で止まります。同じ文章を「共通」タブで作ると、長いほうに合わせた文章がThreadsでは入りません。</p>
+<p>公式ヘルプによると、内容にエラーがあるときは、そのアカウントのタブに警告のアイコンが付きます。予約のボタンを押す前に、タブを1つずつ見てください。</p>
+<h2 id="無料で足りるかを決める3つの軸">無料で足りるかを決める3つの軸</h2>
+<h3 id="1-何件先までためるか">1. 何件先までためるか</h3>
+<p>Freeの10件は、同時に置いておける数です。1件投稿されれば、次を足せます。週に2回なら5週間先まで用意できます。毎日1本を月初にまとめて入れたい人は、30件のPersonal（年額払いで月1,480円・税抜）が候補です。</p>
+<h3 id="2-連投を何本ためるか">2. 連投を何本ためるか</h3>
+<p>Freeで同時に予約できる連投は、アカウントごとに1件です。連投を週に何本も用意する人は、10件より先にこちらの上限に当たります。有料プランでは無制限です。</p>
+<h3 id="3-いくつのSNSに出すか">3. いくつのSNSに出すか</h3>
+<p>1つだけなら、SNS本体の予約機能で足ります。2つならFreeで試せます。ほかの無料ツールも含めて比べたい人は、<a href="../sns-scheduling-tool-free-compare/">SNS予約投稿ツールの無料プラン比較</a>を見てください。</p>
+<h2 id="連携の期限は60日-非公開アカウントは要注意">連携の期限は60日。非公開アカウントは要注意</h2>
+<p>Threadsの連携には60日の期限があります。ふだんは自動で延びるので、気にする場面は多くありません。</p>
+<p>例外が、<strong>非公開のアカウント</strong>です。公式ヘルプは、期限が延びない例として非公開アカウントを挙げ、切れる前に連携し直すよう案内しています。店のアカウントを非公開で試運転している人は、2か月以内に連携し直す日を予定に入れておくと安心です。</p>
+<p>Threadsを2つ以上持っている人は、連携し直す前にThreadsアプリを開き、つなぎたいほうに切り替えておきます。</p>
+<h2 id="予約したのに投稿されないとき">予約したのに投稿されないとき</h2>
+<p>「投稿予定」の画面を開くと、エラーの内容が出ます。Threadsについて公式ヘルプが挙げているのは、投稿に必要な権限が足りない場合です。「SNSアカウント」の画面でThreadsを連携し直し、もう一度投稿します。</p>
+<p>時間がずれて投稿されるときは、タイムゾーンの設定も確かめてください。</p>
+<h2 id="正直な短所">正直な短所</h2>
+<ul><li><strong>Threadsだけの人には、利点が少ない。</strong> 先の日付まで置けることと連投の予約を除けば、本体の予約機能で足ります</li><li><strong>無料の連投は同時に1件まで。</strong> 連投で読ませるアカウントには窮屈です</li><li><strong>対応してから日が浅い。</strong> Threadsの連携は2026年4月、投稿の分析は2026年8月に加わった機能です。XやInstagramより、公式ヘルプのエラーの説明が少なめです</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="InstagramとThreadsに同時に予約できますか">InstagramとThreadsに同時に予約できますか？</h3>
+<p>できます。両方を連携し、投稿先に2つとも選びます。文章は500文字までにするか、Threadsのタブだけ短く書き直してください。</p>
+<h3 id="Threadsの投稿の反応も見られますか">Threadsの投稿の反応も見られますか？</h3>
+<p>2026年8月に、Threadsの投稿分析に対応したと案内されています。Freeプランで見られる期間は、直近の最大2週間です。</p>
+<h3 id="無料プランでどこまでできますか">無料プランでどこまでできますか？</h3>
+<p>予約のほかに、投稿文の下書きを作るAIも使えます。全体は<a href="../socialdog-free-plan-review/">SocialDogの無料プランでできること</a>に、Instagramの設定は<a href="../socialdog-instagram-schedule/">こちらの手順</a>にまとめています。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>「SNSアカウント」からThreadsを連携し、「投稿を予約」を選ぶ。無料は同時に10件まで</li><li>文章は500文字まで。連投は「共通」ではなくThreadsのタブで作る</li><li>Threadsだけなら本体の予約で足りる。XやInstagramにも出すならSocialDogを試す</li></ul></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../socialdog-instagram-schedule/">SocialDogでInstagramの予約投稿を設定する手順｜無料は10件まで</a></li><li><a href="../socialdog-scheduled-post-setup/">SocialDogでXの予約投稿を設定する手順｜無料は同時に10件まで</a></li><li><a href="../socialdog-free-plan-review/">SocialDogの無料プランでできること｜予約10件・分析2週間の使い方</a></li><li><a href="../sns-scheduling-tool-free-compare/">SNS予約投稿ツールの無料プラン比較｜予約できる件数とXの扱い</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../kani-kazei-vs-3wari/">簡易課税と3割特例はどっちが得？個人事業主の2027年分を業種別に比較</a></li><li><a href="../socialdog-threads-schedule/">SocialDogでThreadsの予約投稿を設定する手順｜無料は同時に10件</a></li><li><a href="../socialdog-instagram-schedule/">SocialDogでInstagramの予約投稿を設定する手順｜無料は10件まで</a></li><li><a href="../yayoi-blue-invoice-20percent/">やよいの青色申告オンライン 2割特例の選び方｜消費税申告の手順</a></li><li><a href="../yayoi-white-shushi-uchiwake/">やよいの白色申告オンライン 収支内訳書の作り方｜始める前の準備3つ</a></li><li><a href="../ai-business-tool-diy-vs-outsource/">AIで業務ツールを自作か外注か比較｜個人事業主が決める3つの基準</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
