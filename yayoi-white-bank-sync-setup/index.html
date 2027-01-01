@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>やよいの白色申告オンライン 銀行の口座連携のやり方｜二重登録に注意｜AIツール実用ガイド</title>
+<meta name="description" content="やよいの白色申告 オンラインに銀行口座をつなぐ手順を弥生の公式ヘルプで確認。白色申告だけにある資産管理の設定と、売上が二重に入るのを防ぐ見方も整理しました。">
+<meta name="google-site-verification" content="hrTlczHzXnwYngNpwp67TjFV6S7zgr3ubihHszqzjJY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G40EQQELDY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G40EQQELDY');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var h='';try{h=new URL(a.href).hostname}catch(_){}gtag('event','aff_click',{link_domain:h,link_text:(a.textContent||'').trim().slice(0,80),transport_type:'beacon'})},true);</script>
+<link rel="canonical" href="https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-bank-sync-setup/">
+<meta property="og:title" content="やよいの白色申告オンライン 銀行の口座連携のやり方｜二重登録に注意｜AIツール実用ガイド">
+<meta property="og:description" content="やよいの白色申告 オンラインに銀行口座をつなぐ手順を弥生の公式ヘルプで確認。白色申告だけにある資産管理の設定と、売上が二重に入るのを防ぐ見方も整理しました。">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "やよいの白色申告オンライン 銀行の口座連携のやり方｜二重登録に注意", "description": "やよいの白色申告 オンラインに銀行口座をつなぐ手順を弥生の公式ヘルプで確認。白色申告だけにある資産管理の設定と、売上が二重に入るのを防ぐ見方も整理しました。", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nagai-cpu.github.io/ai-tools-jp/yayoi-white-bank-sync-setup/"}, "author": {"@type": "Person", "@id": "https://nagai-cpu.github.io/ai-tools-jp/about/#person", "name": "Maji", "url": "https://nagai-cpu.github.io/ai-tools-jp/about/"}, "publisher": {"@type": "Organization", "name": "AIツール実用ガイド"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#ffffff;--fg:#1a1d21;--muted:#5c6570;--line:#e4e7eb;--soft:#f6f8fa;
+--accent:#0f6fd6;--accent-fg:#ffffff;--warn:#8a5a00;--warn-bg:#fff8e6;--warn-line:#f0dca8;
+--max:44rem;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}}
+:root[data-theme="dark"]{
+--bg:#14171a;--fg:#e8eaed;--muted:#9aa4b0;--line:#2a2f35;--soft:#1b1f24;
+--accent:#63a9ee;--accent-fg:#0b1116;--warn:#e0bf74;--warn-bg:#241f14;--warn-line:#4a3f22;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);line-height:1.85;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+font-size:16.5px;overflow-x:hidden}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+header.site{border-bottom:1px solid var(--line);padding:1.1rem 0;margin-bottom:2.2rem}
+header.site .wrap{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+header.site a.logo{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;letter-spacing:.01em}
+header.site .tag{color:var(--muted);font-size:.8rem}
+h1.title{font-size:1.72rem;line-height:1.45;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.meta{color:var(--muted);font-size:.82rem;margin-bottom:1.6rem}
+article h2{font-size:1.28rem;line-height:1.5;margin:2.6rem 0 .9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+article h3{font-size:1.08rem;margin:1.9rem 0 .6rem}
+article h4{font-size:1rem;margin:1.4rem 0 .5rem;color:var(--muted)}
+article p{margin:0 0 1.05rem}
+article ul,article ol{margin:0 0 1.15rem 1.35rem}
+article li{margin-bottom:.4rem}
+article a{color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding:.2rem 0 .2rem 1rem;color:var(--muted);margin:0 0 1.15rem}
+code{background:var(--soft);padding:.12em .38em;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.tw{overflow-x:auto;margin:0 0 1.4rem;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;white-space:nowrap}
+.vwrap{margin:0 auto 1.9rem;max-width:17rem;border:1px solid var(--line);
+border-radius:10px;overflow:hidden;background:var(--soft)}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.vcap{font-size:.76rem;color:var(--muted);padding:.5rem .75rem;line-height:1.6;text-align:center}
+.pr-note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+font-size:.79rem;padding:.55rem .8rem;border-radius:7px;margin:0 0 1.7rem;line-height:1.6}
+.cta{border:1px solid var(--line);border-radius:11px;padding:1.05rem 1.15rem;margin:1.9rem 0;background:var(--soft)}
+.cta-h{font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem}
+.pr{font-size:.65rem;font-weight:600;color:var(--muted);border:1px solid var(--line);
+border-radius:3px;padding:.05rem .3rem;letter-spacing:.05em;background:var(--bg)}
+.cta-b{font-size:.93rem;margin:0 0 .35rem !important;color:var(--fg)}
+.cta-f{font-size:.82rem;color:var(--muted);margin:0 0 .85rem !important}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;
+font-weight:600;font-size:.92rem;padding:.6rem 1.15rem;border-radius:7px}
+a.aff{color:var(--accent);font-weight:600}
+a.aff.tl{display:inline-block;font-size:.82rem;padding:.35rem 0;white-space:nowrap}
+.note-follow{margin-top:2.4rem;border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.note-follow p{margin:.3rem 0}
+.note-follow a{color:var(--accent);font-weight:700}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.related h2{font-size:1.02rem;border:0;padding:0;margin:0 0 .8rem}
+.related ul{list-style:none;margin:0}
+.related li{margin-bottom:.55rem}
+.related a{color:var(--accent);text-decoration:none}
+.plist{list-style:none;margin:0}
+.plist li{border-bottom:1px solid var(--line);padding:1rem 0}
+.plist a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1.04rem;line-height:1.55}
+.plist .d{color:var(--muted);font-size:.87rem;margin-top:.3rem;line-height:1.7}
+.plist .dt{color:var(--muted);font-size:.75rem}
+footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;
+color:var(--muted);font-size:.8rem;line-height:1.9}
+footer.site a{color:var(--muted)}
+.fnav{margin-top:.5rem}
+@media(max-width:600px){body{font-size:16px}h1.title{font-size:1.45rem}article h2{font-size:1.17rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../">AIツール実用ガイド</a>
+<span class="tag">公式情報を確かめた記録</span>
+</div></header>
+<div class="wrap">
+<h1 class="title">やよいの白色申告オンライン 銀行の口座連携のやり方｜二重登録に注意</h1><p class="meta">2027-01-02 公開</p><div class="pr-note">この記事にはアフィリエイト広告（PR）を含みます。料金や機能は公式サイトで確認した内容をもとにしており、報酬額で順位を変えることはしていません。</div><article><p>結論から言うと、やよいの白色申告 オンラインに銀行口座をつなぐには、<strong>金融機関を登録したあとに「サービスの取得設定」まで済ませる</strong>必要があります。登録だけで終えると、明細は取り込まれません。もう1つの注意は売上です。請求のときに売上を入力している人が、入金の明細もそのまま登録すると、<strong>同じ売上が2回入ります</strong>。つなぐ前に、売上をどちらで入れるのかを決めてください。</p>
+<div class="cta"><div class="cta-h">やよいの白色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">白色申告の帳簿づけと申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">フリープランはすべての機能がずっと無料（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhitebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンラインのフリープラン（ずっと無料）を公式サイトで見る</a></div>
+<h2 id="自分はつなぐべきか">自分はつなぐべきか</h2>
+<p>2027年1月2日に、<a class="aff" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhitebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンライン</a>のサポートページで確認した内容をもとに整理しました。</p>
+<div class="tw"><table><thead><tr><th>あなたの状況</th><th>口座連携</th><th>理由</th></tr></thead><tbody><tr><td>仕事用の口座が1つあり、毎月の取引が多い</td><td>向いている</td><td>明細の確認が記帳の代わりになる</td></tr><tr><td>取引が月に数件だけ</td><td>手入力で足りる</td><td>設定と確認の時間のほうが長くなりやすい</td></tr><tr><td>生活費と同じ口座を使っている</td><td>先に口座を分けたい</td><td>私用の明細を毎回よける作業が出る</td></tr><tr><td>ネットバンキングを使っていない</td><td>申し込みが先</td><td>残高と明細を見られるIDが要る</td></tr><tr><td>定期預金や外貨預金だけをつなぎたい</td><td>向いていない</td><td>残高だけで、明細は取れない</td></tr></tbody></table></div>
+<h2 id="つなぐ前に用意するもの">つなぐ前に用意するもの</h2>
+<ul><li><strong>ネットバンキングのID</strong>。ログインして、残高と入出金の明細が見られることを確かめます</li><li><strong>普通口座か当座口座</strong>。明細を取れるのは、この2種類です</li><li><strong>銀行ごとの専用ID</strong>。個人の口座でも、千葉銀行、伊予銀行、群馬銀行などは専用のIDが必要です。名古屋銀行は、キャッシュカードの暗証番号を入力します</li></ul>
+<p>必要なものは銀行ごとに違います。弥生の「金融機関と連携するための準備」のページに、銀行の名前で一覧があります。</p>
+<h2 id="やり方-3つの段階">やり方：3つの段階</h2>
+<h3 id="1-金融機関を登録する">1. 金融機関を登録する</h3>
+<ol><li>［スマート取引取込］を開き、［口座連携の設定］へ進む</li><li>［新規口座登録］を押して、銀行を探す</li><li>「クラウド版（金融機関公式連携）」が選べるなら、それを選ぶ</li><li>銀行の画面でログインして認証する</li><li>使う口座を選んで［口座登録］を押し、［明細取得開始］を押す</li></ol>
+<p>公式連携では、ネットバンキングのIDとパスワードは弥生側のサーバーに保存されません。もう一方の「クラウド版」では保存されます。この違いが気になる人は、自分の銀行がどちらに対応しているかを先に見てください。</p>
+<h3 id="2-サービスの取得設定をする">2. サービスの取得設定をする</h3>
+<p>［スマート取引取込］の設定メニューから［サービスの連携］を開き、口座ごとに次の3つを決めます。</p>
+<ul><li><strong>取引手段</strong>：帳簿で使う科目</li><li><strong>取得開始取引日</strong>：いつの取引から取り込むか</li><li><strong>主な用途</strong>：事業用か個人用か</li></ul>
+<p>取得開始取引日は、一度取り込むと変更できません。直すには、連携を解除してデータを消し、つなぎ直すことになります。すでに手入力した月がある人は、「日付指定」で、入力が終わった次の日を選びます。「すべて」を選んだ場合も、取り込まれるのは前の年の1月1日以降の取引です。</p>
+<h3 id="3-明細を確かめて登録する">3. 明細を確かめて登録する</h3>
+<p>取り込んだ明細は［未確定の取引］に入ります。まだ帳簿には載っていません。科目を見て、1件ずつ「する」「未定」「しない」を選び、確定します。</p>
+<ul><li><strong>する</strong>：帳簿に登録する</li><li><strong>未定</strong>：今は決めず、画面に残す</li><li><strong>しない</strong>：帳簿に入れない。あとから登録し直すこともできる</li></ul>
+<p>科目が「選択してください」になっているものは、自動で判断できなかった取引です。自分で選びます。</p>
+<h2 id="売上が二重になるのを防ぐ">売上が二重になるのを防ぐ</h2>
+<p>銀行の明細で分かるのは、「いつ、いくら入ったか」です。その入金が、もう帳簿に入れた売上なのかどうかは、自分で確かめます。</p>
+<div class="tw"><table><thead><tr><th>売上の入れ方</th><th>入金の明細をどうするか</th></tr></thead><tbody><tr><td>入金の明細から売上を登録している</td><td>「する」で登録する。12月分だけは別に確かめる</td></tr><tr><td>請求のときに売上を入力している（資産管理なし）</td><td>「しない」にして、帳簿に入れない</td></tr><tr><td>請求のときに売掛金で入力している（資産管理あり）</td><td>売上ではなく、売掛金の回収として登録する</td></tr></tbody></table></div>
+<p>1月に入った前の年の代金も、ここで間違えやすい所です。12月に売上を入れてあるなら、1月の入金は売上にしません。詳しくは<a href="../yayoi-white-year-end-sales-entry/">年またぎの売上の入力</a>で説明しています。</p>
+<p>間違えて登録したときは、［かんたん取引入力］の［取引の一覧］で、登録元を「スマート取引取込」に絞り込むと探しやすくなります。そこから削除や修正ができます。</p>
+<h2 id="白色申告だけにある-資産管理-の設定">白色申告だけにある「資産管理」の設定</h2>
+<p>やよいの白色申告 オンラインでは、口座の残高を管理する機能を使うかどうかを選べます。場所は［設定］→［全体の設定］→［資産管理の設定］です。</p>
+<p>使う設定にすると、［口座・カードの設定］で銀行ごとの名前を付けたり、年の初めの残高を入れたりできます。通帳と帳簿の残高を合わせたい人は、つなぐ前に切り替えておくと、取引手段を選ぶときに迷いません。</p>
+<p>売上と経費だけをまとめたい人は、使わなくても構いません。ただし、使わない設定のときに取引手段の欄がどう表示されるかは、確認したページに説明がありませんでした。</p>
+<h2 id="つなぐかどうかの判断軸">つなぐかどうかの判断軸</h2>
+<ul><li><strong>さかのぼれる期間</strong>：取れる明細は、金融機関が残している期間に左右されます。去年の分を今から取り込みたい人は、まずネットバンキングで、いちばん古い明細の日付を見てください。足りない月は、CSVファイルの取り込みか手入力で補います</li><li><strong>口座を分けているか</strong>：分けていない人は、連携より先に仕事用の口座を決めたほうが、後の作業が減ります</li><li><strong>現金の買い物が多いか</strong>：現金で払った分は銀行の明細に出ません。<a href="../yayoi-white-receipt-import/">スマホでのレシート取り込み</a>と組み合わせます</li></ul>
+<p>口座連携を試すなら、0円のフリープランからで十分です。1つの口座だけつないで、1か月分の確認にかかる時間を見てから決められます。</p>
+<div class="cta"><div class="cta-h">やよいの白色申告 オンライン<span class="pr">PR</span></div><p class="cta-b">白色申告の帳簿づけと申告書の作成をクラウドで行う弥生の会計ソフト</p><p class="cta-f">フリープランはすべての機能がずっと無料（2026年12月18日・弥生公式の料金表で確認）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNJ+CL2WWQ+35XE+601S2&amp;id1=yayoiwhitebanksyncsetup" target="_blank" rel="sponsored nofollow noopener">やよいの白色申告 オンラインのフリープラン（ずっと無料）を公式サイトで見る</a></div>
+<h2 id="正直な短所">正直な短所</h2>
+<ul><li><strong>確認の手間は残る</strong>：科目の自動判断は間違うことがあります。つないだら終わり、ではありません</li><li><strong>自動更新に対応しない金融機関がある</strong>：その場合は、自分で明細を取りに行く操作が要ります</li><li><strong>フリープランでは相談先が少ない</strong>：明細が取れないときも、自分でFAQを調べることになります。範囲は<a href="../yayoi-white-free-plan/">フリープランはどこまで無料か</a>で確かめられます</li></ul>
+<h2 id="よくある質問">よくある質問</h2>
+<h3 id="つないだのに-明細が出てきません-なぜですか">つないだのに、明細が出てきません。なぜですか？</h3>
+<p>まず、2段階目の取得設定が終わっているかを見てください。金融機関の登録だけでは、［未確定の取引］に入りません。設定が終わっていないと、画面の右下に警告が出ます。</p>
+<h3 id="個人用の口座をつないでも大丈夫ですか">個人用の口座をつないでも大丈夫ですか？</h3>
+<p>つなげます。取得設定の「主な用途」で「個人用」を選びます。私用の明細は「しない」にして、帳簿に入れないようにします。</p>
+<h3 id="クレジットカードも同じ手順ですか">クレジットカードも同じ手順ですか？</h3>
+<p>流れは同じです。カードで気をつける点は、<a href="../yayoi-blue-bank-sync-setup/">青色申告オンラインの口座とカードの連携</a>にまとめています。白色申告でも、登録と取得設定の順番は変わりません。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul><li>金融機関の登録、サービスの取得設定、明細の確認の3段階で進める</li><li>請求のときに売上を入れている人は、入金の明細を売上として登録しない</li><li>手入力した月があるなら、取得開始取引日を翌日にする。あとから変えるには、つなぎ直しが要る</li></ul></article><div class="note-follow"><p><strong>契約してから気づく落とし穴を、noteで毎日1つずつ書いています。</strong>料金表やヘルプを読んでいて引っかかった点を、3分で読める長さにまとめています。</p><p><a href="https://note.com/life_lab_jp" rel="noopener" target="_blank">noteの「AIツールの落とし穴ノート」を見る →</a></p></div><div class="related"><h2>あわせて読む</h2><ul><li><a href="../yayoi-white-to-blue-switch/">やよいの白色申告から青色申告への切り替え｜手続きと戻せない注意点</a></li><li><a href="../yayoi-white-depreciation-entry/">やよいの白色申告オンライン 減価償却のやり方｜パソコンの固定資産登録</a></li><li><a href="../yayoi-white-year-end-sales-entry/">やよいの白色申告オンライン 年またぎの売上の入力｜12月の仕事が1月入金のとき</a></li><li><a href="../yayoi-blue-cancel-data/">やよいの青色申告オンラインの解約方法｜無料期間後と白色への変更・データ</a></li><li><a href="../yayoi-white-home-expense-allocation/">やよいの白色申告オンライン 家事按分の入力とやり方｜50％以下でも経費にできる？</a></li></ul></div><div class="related"><h2>新しい記事</h2><ul><li><a href="../yayoi-white-bank-sync-setup/">やよいの白色申告オンライン 銀行の口座連携のやり方｜二重登録に注意</a></li><li><a href="../yayoi-white-depreciation-entry/">やよいの白色申告オンライン 減価償却のやり方｜パソコンの固定資産登録</a></li><li><a href="../yayoi-white-year-end-sales-entry/">やよいの白色申告オンライン 年またぎの売上の入力｜12月の仕事が1月入金のとき</a></li><li><a href="../sole-proprietor-website-outsource-cost/">個人事業主のホームページ制作 外注10万円と自作を比較｜3年の総額</a></li><li><a href="../yayoi-blue-cancel-data/">やよいの青色申告オンラインの解約方法｜無料期間後と白色への変更・データ</a></li><li><a href="../yayoi-white-home-expense-allocation/">やよいの白色申告オンライン 家事按分の入力とやり方｜50％以下でも経費にできる？</a></li></ul></div>
+</div>
+<footer class="site"><div class="wrap">
+<p>AIツール実用ガイド｜小さな会社と個人事業主のための、AIツールの選び方と使い方。料金は公式サイトで確認した実数だけを載せます。</p>
+<p>本サイトはアフィリエイトプログラムを利用しており、記事内の一部リンクから登録・購入があった場合に運営者が報酬を受け取ります。報酬の有無は評価順位や記載内容に影響させていません。料金・機能は各公式サイトの情報を優先してください。<br>Amazonのアソシエイトとして、AIツール実用ガイドは適格販売により収入を得ています。</p>
+<p class="fnav"><a href="../">トップ</a> ・ <a href="../about/">運営者情報</a> ・ <a href="../privacy/">プライバシーポリシー</a> ・ <a href="../tools/transcription-cost.html">文字起こしの料金計算機</a> ・ <a href="../tools/minutes-time.html">議事録作成時間の計算機</a> ・ <a href="../tools/ai-training-check.html">AI文字起こし 学習させない設定チェッカー</a> ・ <a href="../tools/recording-consent.html">録音・AI文字起こしの同意文ジェネレータ</a> ・ <a href="../tools/irusiru-plan.html">イルシルの料金プラン計算機</a> ・ <a href="../tools/ai-training-subsidy.html">AI研修の実質負担計算機</a> ・ <a href="../tools/minutes-template.html">議事録テンプレート作成ツール</a> ・ <a href="../tools/ic-recorder-capacity.html">ICレコーダーの録音時間・容量の計算機</a> ・ <a href="../tools/ai-transcription-policy-checklist.html">AI文字起こし 社内導入チェックリスト</a> ・ <a href="../tools/catchy-plan.html">Catchyのプラン選び計算機</a> ・ <a href="../tools/value-ai-writer-plan.html">Value AI Writerの記事単価計算機</a> ・ <a href="../tools/line-official-cost.html">LINE公式アカウントの料金計算機</a> ・ <a href="../doc-quiz.html">マニュアルから理解度テストを自動作成（無料お試し）</a></p>
+</div></footer>
+</body>
+</html>
